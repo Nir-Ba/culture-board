@@ -12,11 +12,12 @@ const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return Math.a
 
 // ---------- local storage (this device only) ----------
 const LS="culture-board-v2";const COVERS_V=2;
-let prefs={topics:[],custom:[],langs:["en","he"],saved:{}};
+let prefs={topics:[],custom:[],langs:["en","he"],saved:{},seen:{},view:"books"};
 let coverCache={};
 try{const v=JSON.parse(localStorage.getItem(LS)||"null");if(v){prefs=Object.assign(prefs,v.prefs);coverCache=v.coversV===COVERS_V?(v.covers||{}):{}}}catch(e){}
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify({prefs,covers:coverCache,coversV:COVERS_V}))}catch(e){}};
 let feed={updated:"",items:[]},filter="All",lang="all";
+let shows={updated:"",items:[]},view=prefs.view==="theatre"?"theatre":"books",stage="All";
 
 // ---------- interests ----------
 const allTopics=()=>[...TOPICS,...prefs.custom];
@@ -91,6 +92,7 @@ async function runExplore(){
 }
 function renderBoard(){
   renderRope();
+  if(view==="theatre")return renderTheatre();
   const items=mine(),savedList=Object.values(prefs.saved||{});
   $("status").textContent=since?`${items.length} books from ${since} on`:feed.updated?`${items.length} new books for you · updated ${feed.updated}`:"New books, picked for you";
   $("bar").hidden=!items.length&&!savedList.length;
@@ -110,22 +112,24 @@ function renderBoard(){
 // ---------- "want to read" laundry rope ----------
 let lastSaved=null;
 function renderRope(){
-  const list=Object.values(prefs.saved||{});
+  const th=view==="theatre",list=Object.values((th?prefs.seen:prefs.saved)||{});
+  $("rope").setAttribute("aria-label",th?"Want to see":"Want to read");
   $("rope").hidden=!list.length;if(!list.length)return;
   const box=$("ropeIn"),n=list.length,step=118;
   box.style.minWidth=Math.max(n*step+60,0)+"px";
   const W=Math.max(box.clientWidth,n*step+60),sag=Math.min(46,10+n*4);
   const xs=list.map((_,i)=>(i+0.5)*W/n),yAt=x=>14+sag*4*(x/W)*(1-x/W);
   box.innerHTML=`<svg viewBox="0 0 ${W} 236" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 Q ${W/2} ${14+sag*2} ${W} 14"/></svg>`+
-   list.map((b,i)=>{const k=keyOf(b),c=coverCache[k]||{},cover=safeUrl(c.cover||b.cover),r=(hash(k)%9)-4;
-     return `<button class="peg${k===lastSaved?" new":""}" data-peg="${esc(k)}" style="left:${xs[i]}px;top:${yAt(xs[i])-6}px;--r:${r}deg;transform:rotate(${r}deg)" title="${esc(b.title)}"><span class="pin"></span><span class="bk"><span class="cv" style="background:${COLORS[hash(k)%COLORS.length]}" dir="auto">${imgTag(b,b.title)||esc(b.title)}</span><span class="tt" dir="auto">${esc(b.title)}</span></span></button>`}).join("")+
-   `<h2>Want to read</h2>`;
+   list.map((b,i)=>{const k=th?showKey(b):keyOf(b),r=(hash(k)%9)-4;
+     return `<button class="peg${k===lastSaved?" new":""}" data-peg="${esc(k)}" style="left:${xs[i]}px;top:${yAt(xs[i])-6}px;--r:${r}deg;transform:rotate(${r}deg)" title="${esc(b.title)}"><span class="pin"></span><span class="bk"><span class="cv" style="background:${COLORS[hash(k)%COLORS.length]}" dir="auto">${(th?posterTag(b,b.title):imgTag(b,b.title))||esc(b.title)}</span><span class="tt" dir="auto">${esc(b.title)}</span></span></button>`}).join("")+
+   `<h2>${th?"Want to see":"Want to read"}</h2>`;
   lastSaved=null;
 }
 $("ropeIn").addEventListener("click",e=>{
   const p=e.target.closest("[data-peg]");if(!p)return;
-  filter="Saved";lang="all";renderBoard();
-  const card=document.querySelector(`[data-save="${CSS.escape(p.dataset.peg)}"]`)?.closest(".card");
+  if(view==="theatre")stage="Saved";else{filter="Saved";lang="all"}
+  renderBoard();
+  const card=document.querySelector(`[data-save="${CSS.escape(p.dataset.peg)}"],[data-see="${CSS.escape(p.dataset.peg)}"]`)?.closest(".card");
   if(card){card.scrollIntoView({behavior:"smooth",block:"center"});card.classList.add("flash");setTimeout(()=>card.classList.remove("flash"),1600)}
 });
 let ropeW=0;const ropeRO=new ResizeObserver(()=>{const w=$("rope").clientWidth;if(w&&w!==ropeW){ropeW=w;renderRope()}});ropeRO.observe($("rope"));
@@ -152,10 +156,64 @@ function cardHtml(b){
 }
 $("filters").addEventListener("click",e=>{const g=e.target.closest("[data-lang]");if(g){lang=g.dataset.lang;renderBoard();return}const b=e.target.closest("[data-f]");if(!b)return;filter=b.dataset.f;renderBoard()});
 $("grid").addEventListener("click",e=>{
+  const v=e.target.closest("[data-see]");
+  if(v){const k=v.dataset.see,s=prefs.seen;if(s[k])delete s[k];else{const it=shows.items.find(x=>showKey(x)===k);if(it){s[k]=it;lastSaved=k}}save();renderBoard();return}
   const b=e.target.closest("[data-save]");if(!b)return;const k=b.dataset.save,s=prefs.saved;
   if(s[k])delete s[k];else{const it=(since?explore.items:feed.items).find(x=>keyOf(x)===k);if(it){s[k]=Object.assign({},it,coverCache[k]||{});lastSaved=k}}
   save();renderBoard();
 });
+
+// ---------- theatre: shows.json (Habima, Cameri, Gesher), written weekly by a Claude job ----------
+const THEATRES=[["habima","הבימה"],["cameri","הקאמרי"],["gesher","גשר"]];
+const theatreName=t=>(THEATRES.find(x=>x[0]===t)||[t,t])[1];
+const showKey=s=>(s.theatre+"|"+s.title).toLowerCase();
+function posterTag(s,alt){const u=safeUrl(s.image);return u?`<img src="${esc(u)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}
+const fmtDate=d=>{if(!d)return "";const [y,m,dd]=d.split("-");return `${+dd}.${+m}.${y.slice(2)}`};
+function showCard(s){
+  const k=showKey(s),on=!!prefs.seen[k],rec=s.rec&&s.rec.text?s.rec:null,recUrl=rec&&safeUrl(rec.url),url=safeUrl(s.url);
+  const credits=[s.by&&`מאת ${s.by}`,s.director&&`בימוי ${s.director}`].filter(Boolean).join(" · ");
+  return `<article class="card" dir="rtl" lang="he">
+  <div class="head">
+    <div class="cov" style="background:${COLORS[hash(k)%COLORS.length]}">${posterTag(s,"פוסטר "+s.title)||esc(s.title)}</div>
+    <div>
+      <h3>${esc(s.title)}</h3>
+      ${credits?`<div class="au">${esc(credits)}</div>`:""}
+      <div class="meta"><span class="tag">${esc(theatreName(s.theatre))}</span>${s.genre?`<span>${esc(s.genre)}</span>`:""}${s.next?`<span>הצגה קרובה: ${esc(fmtDate(s.next))}</span>`:""}</div>
+    </div>
+  </div>
+  ${s.about?`<p class="about">${esc(s.about)}</p>`:""}
+  ${s.cast&&s.cast.length?`<p class="cast"><b>משתתפים:</b> ${esc(s.cast.join(", "))}</p>`:""}
+  ${rec?`<blockquote class="rec"><q>${esc(rec.text)}</q><span class="by">${recUrl?`<a href="${esc(recUrl)}" target="_blank" rel="noopener">${esc(rec.by)}</a>`:esc(rec.by)}${rec.via?` · מצוטט באתר התיאטרון`:""}</span></blockquote>`:`<p class="why"><b>ביקורת:</b> NA</p>`}
+  <div class="acts">
+    <button data-see="${esc(k)}" class="${on?"on":""}" aria-pressed="${on}">${on?"Saved":"Want to see"}</button>
+    ${url?`<a href="${esc(url)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:""}
+  </div></article>`;
+}
+function renderTheatre(){
+  const seenList=Object.values(prefs.seen||{});
+  $("status").textContent=shows.updated?`${shows.items.length} shows at Habima, Cameri and Gesher`:"Theatre in Tel Aviv";
+  $("bar").hidden=false;$("upd").hidden=false;$("updDate").textContent=shows.updated?fmtDay(shows.updated):"–";
+  const cats=[["All","All theatres"],...THEATRES];if(seenList.length)cats.push(["Saved",`Want to see (${seenList.length})`]);
+  if(!cats.some(c=>c[0]===stage))stage="All";
+  $("filters").innerHTML=cats.map(([c,n])=>`<button class="chip" data-stage="${esc(c)}" aria-pressed="${c===stage}">${esc(n)}</button>`).join("");
+  const list=stage==="Saved"?seenList:stage==="All"?shows.items:shows.items.filter(s=>s.theatre===stage);
+  const sorted=[...list].sort((a,b)=>(a.next||"9999").localeCompare(b.next||"9999"));
+  $("grid").innerHTML=sorted.length?sorted.map(showCard).join(""):`<div class="empty"><p>No shows loaded yet.</p></div>`;
+}
+$("filters").addEventListener("click",e=>{const b=e.target.closest("[data-stage]");if(!b)return;stage=b.dataset.stage;renderBoard()});
+function fmtDay(iso){const d=new Date(iso+"T12:00:00");return isNaN(d)?iso:d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
+$("reloadBtn").addEventListener("click",async()=>{const b=$("reloadBtn"),was=shows.updated;b.disabled=true;b.textContent="Checking…";await loadShows();b.disabled=false;b.textContent=shows.updated!==was?"Updated":"Reload";if(shows.updated===was)$("updDate").textContent=fmtDay(shows.updated)+" (no newer list yet)"});
+async function loadShows(){
+  try{const r=await fetch("shows.json",{cache:"no-cache"});if(r.ok){shows=await r.json();if(!Array.isArray(shows.items))shows.items=[]}}catch(e){}
+  if(view==="theatre")renderBoard();
+}
+function setView(v){
+  view=v;prefs.view=v;save();
+  document.querySelectorAll("[data-view]").forEach(t=>t.setAttribute("aria-selected",String(t.dataset.view===v)));
+  document.body.classList.toggle("theatre",v==="theatre");$("upd").hidden=v!=="theatre";
+  renderBoard();
+}
+document.querySelectorAll("[data-view]").forEach(t=>t.addEventListener("click",()=>setView(t.dataset.view)));
 
 // ---------- covers + publisher: Google Books, then Open Library ----------
 const OL="https://openlibrary.org/search.json?limit=1&fields=cover_i,publisher,isbn&";
@@ -195,6 +253,8 @@ async function lookup(b){
 // ---------- start ----------
 async function start(){
   renderPrefs();
+  loadShows();
+  if(view==="theatre"){setView("theatre")}
   if(!prefs.topics.length)$("prefs").open=true;
   msg(`<div class="ptxt"><span id="ptxt">Loading this week's books…</span></div><div class="prog" role="progressbar" aria-label="Loading books" aria-valuemin="0" aria-valuemax="100"><i id="pbar"></i></div>`);
   const bar=p=>{const b=$("pbar");if(b){b.style.width=p+"%";b.parentElement.setAttribute("aria-valuenow",Math.round(p))}};
@@ -203,7 +263,7 @@ async function start(){
     const r=await fetch("books.json",{cache:"no-cache"});
     if(!r.ok)throw new Error(r.status);
     feed=await r.json();if(!Array.isArray(feed.items))feed.items=[];
-  }catch(e){msg("Couldn't load this week's books. Check the internet connection and reopen the app.",true);renderBoard();return}
+  }catch(e){if(view!=="theatre")msg("Couldn't load this week's books. Check the internet connection and reopen the app.",true);renderBoard();return}
   bar(30);renderBoard();
   const todo=feed.items.filter(b=>!coverCache[keyOf(b)]);
   let done=0;const p=$("ptxt");if(p&&todo.length)p.textContent="Fetching covers…";
