@@ -20,3 +20,22 @@ Rules:
 - Keep books from the previous list that are still within 90 days if nothing newer is found for that topic.
 - `cover`: leave empty for books with an ISBN-13 (the app finds the cover by ISBN). For Hebrew books without an ISBN, use the Simania cover: `https://cdn.simania.co.il/bookimages/covers{floor(item_id/10000)}/{item_id}.jpg`, where item_id is from the book's simania.co.il/bookdetails.php?item_id= page.
 - `kind` stays "book"; theatre and exhibitions will be added later as other kinds.
+
+# Weekly update of shows.json (Theatre tab)
+
+`shows.json` is `{"updated":"YYYY-MM-DD","items":[...]}`; one item per production currently running at Habima, Cameri or Gesher:
+
+```json
+{"kind":"show","theatre":"habima|cameri|gesher","title":"","genre":"short tagline or empty","by":"playwright / source author",
+ "director":"","cast":["up to 6 actors"],"about":"1-2 sentences in Hebrew","next":"YYYY-MM-DD next performance within ~100 days, or empty",
+ "rec":{"text":"exact quote","by":"critic, outlet","url":"https://...","via":"theatre site domain if the quote was taken from the theatre's own page, else empty"} or null,
+ "url":"https://... the show's page on the theatre site","image":"https://... poster/photo, or empty","lang":"he"}
+```
+
+Sources: repertoire pages https://www.habima.co.il/ (show list on the home page), https://www.cameri.co.il/הצגות_הקאמרי/ , https://www.gesher-theatre.co.il/he/home/a/main/ (each show page links to more).
+Rules:
+- Adult productions only (skip children's shows, tributes, festivals, one-off events). Drop shows whose page says there are no upcoming performances.
+- Cameri and Gesher show pages have a "ביקורות" section quoting critics: those quotes may be used with "via" set to the theatre domain and "url" set to the show page. Prefer a quote from the press article itself (via empty, url = article) when you find one.
+- Habima pages have no reviews: search the press (Maariv, Ynet, Haaretz, Calcalist, Poenta, Walla, Time Out). If none, `rec: null` (the app shows "ביקורת: NA").
+- Never invent a quote, critic or URL. Quotes must be copied exactly.
+- `image`: keep the existing value for shows already in the file. For new shows use the Gesher gallery image (cdn77) or the Cameri `og:image`; for Habima the poster `img.thumb-img` on the show page. If you cannot read it, leave it empty (the app shows a coloured block).
