@@ -1,5 +1,5 @@
 // Culture board: shows books.json (written weekly by a Claude job) filtered by the interests ticked here.
-// Covers and missing publishers come from Google Books, then Open Library. No API keys.
+// Covers and missing publishers come from Open Library. No API keys.
 {
 const TOPICS=["Literary fiction","Thrillers & crime","Science fiction","Fantasy","Historical fiction","Romance","Biography & memoir","History","Science","Psychology","Philosophy","Politics & society","Business","Art & design","Poetry","Food & cooking","Travel","Israeli literature","Young adult"];
 const LANGS=[["en","English"],["he","Hebrew"]];
@@ -11,11 +11,11 @@ const keyOf=b=>(b.title+"|"+b.author).toLowerCase();
 const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)};
 
 // ---------- local storage (this device only) ----------
-const LS="culture-board-v2";
+const LS="culture-board-v2";const COVERS_V=2;
 let prefs={topics:[],custom:[],langs:["en","he"],saved:{}};
 let coverCache={};
-try{const v=JSON.parse(localStorage.getItem(LS)||"null");if(v){prefs=Object.assign(prefs,v.prefs);coverCache=v.covers||{}}}catch(e){}
-const save=()=>{try{localStorage.setItem(LS,JSON.stringify({prefs,covers:coverCache}))}catch(e){}};
+try{const v=JSON.parse(localStorage.getItem(LS)||"null");if(v){prefs=Object.assign(prefs,v.prefs);coverCache=v.coversV===COVERS_V?(v.covers||{}):{}}}catch(e){}
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify({prefs,covers:coverCache,coversV:COVERS_V}))}catch(e){}};
 let feed={updated:"",items:[]},filter="All",lang="all";
 
 // ---------- interests ----------
@@ -50,11 +50,11 @@ function msg(html,err){$("msg").innerHTML=html?`<div class="msg${err?" err":""}"
 const mine=()=>(since?explore.items:feed.items).filter(b=>prefs.topics.includes(b.interest)&&prefs.langs.includes(b.lang));
 
 // ---------- "published from year X on": live search in Google Books (keyless) ----------
-const SUBJECT={"Literary fiction":"fiction literary","Thrillers & crime":"fiction thrillers","Science fiction":"fiction science fiction","Fantasy":"fiction fantasy","Historical fiction":"fiction historical","Romance":"fiction romance","Biography & memoir":"biography autobiography","History":"history","Science":"science","Psychology":"psychology","Philosophy":"philosophy","Politics & society":"political science","Business":"business economics","Art & design":"art","Poetry":"poetry","Food & cooking":"cooking","Travel":"travel","Israeli literature":"fiction israel","Young adult":"young adult fiction"};
+const SUBJECT={"Literary fiction":'subject:"literary fiction"',"Thrillers & crime":"subject:thriller","Science fiction":'subject:"science fiction"',"Fantasy":"subject:fantasy","Historical fiction":'subject:"historical fiction"',"Romance":"subject:romance","Biography & memoir":"subject:biography","History":"subject:history -subject:fiction","Science":'subject:"popular science"',"Psychology":"subject:psychology","Philosophy":"subject:philosophy","Politics & society":"subject:politics","Business":"subject:business","Art & design":"subject:art -subject:fiction","Poetry":"subject:poetry","Food & cooking":"subject:cooking","Travel":"subject:travel -subject:fiction","Israeli literature":"subject:israel","Young adult":'subject:"young adult fiction"'};
 let since=0,explore={key:"",items:[]},exploreRun=0;
 const thisYear=new Date().getFullYear();
 $("since").innerHTML=`<option value="0">New this season (weekly list with reviews)</option>`+Array.from({length:27},(_,i)=>thisYear-i).map(y=>`<option value="${y}">From ${y} on</option>`).join("");
-function sinceHint(){$("sinceHint").textContent=since?"Searched live in Google Books. Reviews show Google Books reader ratings where they exist.":""}
+function sinceHint(){$("sinceHint").textContent=since?"Searched live in Open Library, best rated first. Reviews show Open Library reader ratings where they exist.":""}
 $("since").onchange=()=>{since=+$("since").value;prefs.since=since;save();sinceHint();since?runExplore():(msg(""),renderBoard())};
 const strip=h=>new DOMParser().parseFromString(String(h||""),"text/html").body.textContent||"";
 const clip=(t,n)=>t.length>n?t.slice(0,t.lastIndexOf(" ",n)>n*0.6?t.lastIndexOf(" ",n):n)+"…":t;
@@ -68,18 +68,16 @@ async function runExplore(){
   const found=new Map();let done=0;
   const one=async([topic,l])=>{
     try{
-      const subj=SUBJECT[topic]||topic;
-      const u="https://www.googleapis.com/books/v1/volumes?printType=books&orderBy=relevance&maxResults=40&langRestrict="+l+"&q="+encodeURIComponent(subj.split(" ").map(w=>"subject:"+w).join(" "));
+      const q=`${SUBJECT[topic]||'subject:"'+topic+'"'} language:${l==="he"?"heb":"eng"} first_publish_year:[${since} TO ${thisYear}]`;
+      const u="https://openlibrary.org/search.json?sort=rating&limit=8&fields=key,title,subtitle,author_name,first_publish_year,publisher,cover_i,isbn,ratings_average,ratings_count&q="+encodeURIComponent(q);
       const r=await fetch(u);if(!r.ok)return;
-      const d=await r.json();
-      const picks=(d.items||[]).map(x=>x.volumeInfo||{}).filter(v=>v.title&&parseInt(v.publishedDate)>=since&&(v.description||v.imageLinks))
-        .sort((a,b)=>(b.ratingsCount||0)-(a.ratingsCount||0)||String(b.publishedDate).localeCompare(String(a.publishedDate))).slice(0,6);
-      for(const v of picks){
-        const b={kind:"book",title:v.subtitle&&v.title.length<30?v.title+": "+v.subtitle:v.title,author:(v.authors||["Unknown"]).join(", "),publisher:v.publisher||"",
-          isbn:((v.industryIdentifiers||[]).find(x=>x.type==="ISBN_13")||{}).identifier||"",published:String(v.publishedDate||""),lang:l,interest:topic,
-          about:clip(strip(v.description),280),url:String(v.infoLink||"").replace(/^http:/,"https:"),
-          cover:String((v.imageLinks&&(v.imageLinks.thumbnail||v.imageLinks.smallThumbnail))||"").replace(/^http:/,"https:").replace("&edge=curl",""),
-          rec:v.averageRating?{text:`${v.averageRating} out of 5 from ${v.ratingsCount||1} reader rating${(v.ratingsCount||1)>1?"s":""}`,by:"Google Books readers",url:String(v.infoLink||"").replace(/^http:/,"https:")}:null};
+      const docs=((await r.json()).docs||[]).filter(v=>v.title&&v.cover_i).slice(0,6);
+      for(const v of docs){
+        const url="https://openlibrary.org"+v.key;
+        const b={kind:"book",title:v.subtitle&&v.title.length<30?v.title+": "+v.subtitle:v.title,author:(v.author_name||["Unknown"]).slice(0,2).join(", "),
+          publisher:(v.publisher||[])[0]||"",isbn:(v.isbn||[]).find(x=>x.length===13)||"",published:String(v.first_publish_year||""),lang:l,interest:topic,
+          about:"",url,cover:olCover(v.cover_i),
+          rec:v.ratings_count?{text:`${v.ratings_average.toFixed(1)} out of 5 from ${v.ratings_count} reader rating${v.ratings_count>1?"s":""}`,by:"Open Library readers",url}:null};
         const k=keyOf(b);if(!found.has(k))found.set(k,b);
       }
     }catch(e){}
@@ -146,7 +144,7 @@ function cardHtml(b){
       <div class="meta"><span class="tag">${esc(b.interest)}</span>${publisher?`<span dir="auto">${esc(publisher)}</span>`:""}<span>${esc(b.published)}</span><span>${b.lang==="he"?"Hebrew":"English"}</span></div>
     </div>
   </div>
-  <p class="about" dir="auto">${esc(b.about)}</p>
+  ${b.about?`<p class="about" dir="auto">${esc(b.about)}</p>`:""}
   ${rec?`<blockquote class="rec" dir="auto"><q>${esc(rec.text)}</q><span class="by">${recUrl?`<a href="${esc(recUrl)}" target="_blank" rel="noopener">${esc(rec.by)}</a>`:esc(rec.by)}</span></blockquote>`:`<p class="why"><b>Review:</b> NA</p>`}
   <div class="acts">
     <button data-save="${esc(k)}" class="${isSaved?"on":""}" aria-pressed="${isSaved}">${isSaved?"Saved":"Want to read"}</button>
@@ -163,17 +161,21 @@ $("grid").addEventListener("click",e=>{
 });
 
 // ---------- covers + publisher: Google Books, then Open Library ----------
+const OL="https://openlibrary.org/search.json?limit=1&fields=cover_i,publisher,isbn&";
+const olCover=id=>`https://covers.openlibrary.org/b/id/${id}-M.jpg`;
 async function lookup(b){
-  const k=keyOf(b);if(coverCache[k])return;
+  const k=keyOf(b);if(coverCache[k]&&coverCache[k].cover)return;
   const out={};
-  try{
-    const q=b.isbn?`isbn:${b.isbn}`:`intitle:"${b.title}" inauthor:"${String(b.author).split(",")[0]}"`;
-    const r=await fetch("https://www.googleapis.com/books/v1/volumes?maxResults=1&q="+encodeURIComponent(q));
-    if(r.ok){const d=await r.json(),v=d.items&&d.items[0]&&d.items[0].volumeInfo;
-      if(v){const img=v.imageLinks&&(v.imageLinks.thumbnail||v.imageLinks.smallThumbnail);
-        if(img)out.cover=img.replace(/^http:/,"https:").replace("&edge=curl","");
-        if(v.publisher)out.publisher=v.publisher;}}
-  }catch(e){}
+  const tries=[];
+  if(b.isbn)tries.push("isbn="+encodeURIComponent(b.isbn));
+  tries.push("title="+encodeURIComponent(b.title)+"&author="+encodeURIComponent(String(b.author).split(",")[0]));
+  for(const q of tries){
+    try{
+      const r=await fetch(OL+q);if(!r.ok)continue;
+      const d=(await r.json()).docs||[],v=d[0];
+      if(v&&v.cover_i){out.cover=olCover(v.cover_i);if(v.publisher&&v.publisher[0])out.publisher=v.publisher[0];break}
+    }catch(e){}
+  }
   if(!out.cover&&b.isbn)out.cover=`https://covers.openlibrary.org/b/isbn/${encodeURIComponent(b.isbn)}-M.jpg?default=false`;
   if(!out.cover&&safeUrl(b.cover))out.cover=b.cover;
   coverCache[k]=out;
