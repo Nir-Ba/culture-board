@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm i --no-save --no-package-lock linkedom
+      - run: npm i --no-save --no-package-lock linkedom@0.18.15
       - run: node tools/update-shows.js
       - name: Commit shows.json
         run: |
@@ -27,6 +27,7 @@ jobs:
           git add shows.json
           git diff --cached --quiet && { echo "No changes"; exit 0; }
           git commit -m "Update shows.json"
+          git pull --rebase
           git push
       - name: Rebuild the site
         env:

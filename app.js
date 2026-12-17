@@ -51,15 +51,13 @@ $("custom").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault(
 function msg(html,err){$("msg").innerHTML=html?`<div class="msg${err?" err":""}">${html}</div>`:""}
 const mine=()=>(since?explore.items:feed.items).filter(b=>prefs.topics.includes(b.interest)&&prefs.langs.includes(b.lang));
 
-// ---------- "published from year X on": live search in Google Books (keyless) ----------
+// ---------- "published from year X on": live search in Open Library (keyless) ----------
 const SUBJECT={"Literary fiction":'subject:"literary fiction"',"Thrillers & crime":"subject:thriller","Science fiction":'subject:"science fiction"',"Fantasy":"subject:fantasy","Historical fiction":'subject:"historical fiction"',"Romance":"subject:romance","Biography & memoir":"subject:biography","History":"subject:history -subject:fiction","Science":'subject:"popular science"',"Psychology":"subject:psychology","Philosophy":"subject:philosophy","Politics & society":"subject:politics","Business":"subject:business","Art & design":"subject:art -subject:fiction","Poetry":"subject:poetry","Food & cooking":"subject:cooking","Travel":"subject:travel -subject:fiction","Israeli literature":"subject:israel","Young adult":'subject:"young adult fiction"'};
 let since=0,explore={key:"",items:[]},exploreRun=0;
 const thisYear=new Date().getFullYear();
 $("since").innerHTML=`<option value="0">New this season (weekly list with reviews)</option>`+Array.from({length:27},(_,i)=>thisYear-i).map(y=>`<option value="${y}">From ${y} on</option>`).join("");
-function sinceHint(){$("sinceHint").textContent=since?"Searched live in Open Library, best rated first. Reviews show Open Library reader ratings where they exist.":""}
+function sinceHint(){$("sinceHint").textContent=since?"Searched live in Open Library, newest first. Reviews show Open Library reader ratings where they exist.":""}
 $("since").onchange=()=>{since=+$("since").value;prefs.since=since;save();sinceHint();since?runExplore():(msg(""),renderBoard())};
-const strip=h=>new DOMParser().parseFromString(String(h||""),"text/html").body.textContent||"";
-const clip=(t,n)=>t.length>n?t.slice(0,t.lastIndexOf(" ",n)>n*0.6?t.lastIndexOf(" ",n):n)+"…":t;
 async function runExplore(){
   const key=[since,prefs.topics.join("|"),prefs.langs.join("|")].join("#");
   if(explore.key===key){renderBoard();return}
@@ -79,7 +77,7 @@ async function runExplore(){
         const b={kind:"book",title:v.subtitle&&v.title.length<30?v.title+": "+v.subtitle:v.title,author:(v.author_name||["Unknown"]).slice(0,2).join(", "),
           publisher:(v.publisher||[])[0]||"",isbn:(v.isbn||[]).find(x=>x.length===13)||"",published:String(v.first_publish_year||""),lang:l,interest:topic,
           about:"",url,cover:olCover(v.cover_i),
-          rec:v.ratings_count?{text:`${v.ratings_average.toFixed(1)} out of 5 from ${v.ratings_count} reader rating${v.ratings_count>1?"s":""}`,by:"Open Library readers",url}:null};
+          rec:v.ratings_count&&v.ratings_average?{text:`${v.ratings_average.toFixed(1)} out of 5 from ${v.ratings_count} reader rating${v.ratings_count>1?"s":""}`,by:"Open Library readers",url}:null};
         const k=keyOf(b);if(!found.has(k))found.set(k,b);
       }
     }catch(e){}
@@ -138,7 +136,7 @@ let ropeW=0;const ropeRO=new ResizeObserver(()=>{const w=$("rope").clientWidth;i
 
 function cardHtml(b){
   const k=keyOf(b),isSaved=!!prefs.saved[k],col=COLORS[hash(k)%COLORS.length],c=coverCache[k]||{};
-  const cover=safeUrl(c.cover||b.cover),publisher=b.publisher||c.publisher||"";
+  const publisher=b.publisher||c.publisher||"";
   const rec=b.rec&&b.rec.text?b.rec:null,recUrl=rec&&safeUrl(rec.url),url=safeUrl(b.url);
   return `<article class="card">
   <div class="head">
@@ -171,7 +169,7 @@ $("grid").addEventListener("click",e=>{
 const THEATRES=[["habima","הבימה"],["cameri","הקאמרי"],["gesher","גשר"]];
 const theatreName=t=>(THEATRES.find(x=>x[0]===t)||[t,t])[1];
 const showKey=s=>(s.theatre+"|"+s.title).toLowerCase();
-function posterTag(s,alt){const u=safeUrl(s.image);return u?`<img src="${esc(u)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}
+function posterTag(s,alt){const u=safeUrl(s.image);return u?`<img src="${esc(u)}" alt="${esc(alt)}" loading="lazy" data-t="${esc(s.title)}" referrerpolicy="no-referrer" onerror="this.parentElement.textContent=this.dataset.t">`:""}
 const fmtDate=d=>{if(!d)return "";const [y,m,dd]=d.split("-");return `${+dd}.${+m}.${y.slice(2)}`};
 function showCard(s){
   const k=showKey(s),on=!!prefs.seen[k],rec=s.rec&&s.rec.text?s.rec:null,recUrl=rec&&safeUrl(rec.url),url=safeUrl(s.url);
@@ -202,12 +200,12 @@ function renderTheatre(){
   $("filters").innerHTML=cats.map(([c,n])=>`<button class="chip" data-stage="${esc(c)}" aria-pressed="${c===stage}">${esc(n)}</button>`).join("");
   const list=stage==="Saved"?seenList:stage==="All"?shows.items:shows.items.filter(s=>s.theatre===stage);
   const sorted=[...list].sort((a,b)=>(a.next||"9999").localeCompare(b.next||"9999"));
-  $("grid").innerHTML=sorted.length?sorted.map(showCard).join(""):`<div class="empty"><p>No shows loaded yet.</p></div>`;
+  $("grid").innerHTML=sorted.length?sorted.map(showCard).join(""):`<div class="empty"><p>${shows.failed&&!shows.items.length?"Couldn't load the shows. Check the internet connection and reopen the app.":"No shows loaded yet."}</p></div>`;
 }
 $("filters").addEventListener("click",e=>{const b=e.target.closest("[data-stage]");if(!b)return;stage=b.dataset.stage;renderBoard()});
 function fmtDay(iso){const d=new Date(iso+"T12:00:00");return isNaN(d)?iso:d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
 async function loadShows(){
-  try{const r=await fetch("shows.json",{cache:"no-cache"});if(r.ok){shows=await r.json();if(!Array.isArray(shows.items))shows.items=[]}}catch(e){}
+  try{const r=await fetch("shows.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();shows={...j,items:Array.isArray(j&&j.items)?j.items:[]}}catch(e){shows.failed=true}
   if(view==="theatre")renderBoard();
 }
 // ---------- exhibitions: exhibitions.json, written weekly by a GitHub Actions job (TAM, MUZA, Ein Harod) plus hand-picked museums ----------
@@ -250,11 +248,11 @@ function renderExhibitions(){
   $("filters").innerHTML=cats.map(([c,n])=>`<button class="chip" data-hall="${esc(c)}" aria-pressed="${c===hall}">${esc(n)}</button>`).join("");
   const list=hall==="Saved"?visitList:hall==="Soon"?soon:hall==="All"?long:long.filter(x=>x.museum===hall);
   const sorted=[...list].sort((a,b)=>(a.end||"9999").localeCompare(b.end||"9999"));
-  $("grid").innerHTML=sorted.length?sorted.map(exCard).join(""):`<div class="empty"><p>No exhibitions loaded yet.</p></div>`;
+  $("grid").innerHTML=sorted.length?sorted.map(exCard).join(""):`<div class="empty"><p>${exhibits.failed&&!exhibits.items.length?"Couldn't load the exhibitions. Check the internet connection and reopen the app.":"No exhibitions loaded yet."}</p></div>`;
 }
 $("filters").addEventListener("click",e=>{const b=e.target.closest("[data-hall]");if(!b)return;hall=b.dataset.hall;renderBoard()});
 async function loadExhibits(){
-  try{const r=await fetch("exhibitions.json",{cache:"no-cache"});if(r.ok){exhibits=await r.json();if(!Array.isArray(exhibits.items))exhibits.items=[]}}catch(e){}
+  try{const r=await fetch("exhibitions.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();exhibits={...j,items:Array.isArray(j&&j.items)?j.items:[]}}catch(e){exhibits.failed=true}
   if(view==="exhibitions")renderBoard();
 }
 function setView(v){
@@ -265,7 +263,7 @@ function setView(v){
 }
 document.querySelectorAll("[data-view]").forEach(t=>t.addEventListener("click",()=>setView(t.dataset.view)));
 
-// ---------- covers + publisher: Google Books, then Open Library ----------
+// ---------- covers + publisher: looked up in Open Library; images tried from Amazon, Google Books, then Open Library ----------
 const OL="https://openlibrary.org/search.json?limit=1&fields=cover_i,publisher,isbn&";
 const olCover=id=>`https://covers.openlibrary.org/b/id/${id}-M.jpg`;
 const isbn10=i=>{const b=i.slice(3,12);let t=0;for(let k=0;k<9;k++)t+=(10-k)*+b[k];const c=(11-t%11)%11;return b+(c===10?"X":c)};
@@ -291,13 +289,13 @@ document.addEventListener("load",e=>{const i=e.target;if(i.tagName==="IMG"&&i.da
 document.addEventListener("error",e=>{const i=e.target;if(i.tagName==="IMG"&&i.dataset.alts!==undefined)nextCover(i)},true);
 async function lookup(b){
   const k=keyOf(b);if(b.isbn||(coverCache[k]&&coverCache[k].cover))return;
-  const out={};
+  const out={};let ok=false;
   try{
     const r=await fetch(OL+"title="+encodeURIComponent(b.title)+"&author="+encodeURIComponent(String(b.author).split(",")[0]));
-    if(r.ok){const v=((await r.json()).docs||[])[0];
+    if(r.ok){const v=((await r.json()).docs||[])[0];ok=true;
       if(v){if(v.cover_i)out.cover=olCover(v.cover_i);if(v.publisher&&v.publisher[0])out.publisher=v.publisher[0];out.isbn=(v.isbn||[]).find(x=>/^978/.test(x))||""}}
   }catch(e){}
-  coverCache[k]=out;
+  if(ok)coverCache[k]=out; // a network error is not cached, so the next visit tries again
 }
 
 // ---------- start ----------
@@ -306,25 +304,27 @@ async function start(){
   loadShows();loadExhibits();
   if(view!=="books"){setView(view)}
   if(!prefs.topics.length)$("prefs").open=true;
-  msg(`<div class="ptxt"><span id="ptxt">Loading this week's books…</span></div><div class="prog" role="progressbar" aria-label="Loading books" aria-valuemin="0" aria-valuemax="100"><i id="pbar"></i></div>`);
-  const bar=p=>{const b=$("pbar");if(b){b.style.width=p+"%";b.parentElement.setAttribute("aria-valuenow",Math.round(p))}};
+  // a saved "from year X" search does not need books.json, so start it first
+  if(prefs.since&&prefs.since<=thisYear){since=prefs.since;$("since").value=String(since);sinceHint();runExplore()}
+  else msg(`<div class="ptxt"><span id="ptxt">Loading this week's books…</span></div><div class="prog" role="progressbar" aria-label="Loading books" aria-valuemin="0" aria-valuemax="100"><i id="pbar"></i></div>`);
+  // while a "from year X" search runs, the progress bar and message belong to it
+  const bar=p=>{const b=$("pbar");if(b&&!since){b.style.width=p+"%";b.parentElement.setAttribute("aria-valuenow",Math.round(p))}};
   bar(10);
   try{
     const r=await fetch("books.json",{cache:"no-cache"});
     if(!r.ok)throw new Error(r.status);
     feed=await r.json();if(!Array.isArray(feed.items))feed.items=[];
-  }catch(e){if(view==="books")msg("Couldn't load this week's books. Check the internet connection and reopen the app.",true);renderBoard();return}
+  }catch(e){if(view==="books"&&!since)msg("Couldn't load this week's books. Check the internet connection and reopen the app.",true);renderBoard();return}
   bar(30);renderBoard();
   const todo=feed.items.filter(b=>!coverCache[keyOf(b)]);
-  let done=0;const p=$("ptxt");if(p&&todo.length)p.textContent="Fetching covers…";
-  // a few at a time, so Google Books isn't flooded
+  let done=0;const p=$("ptxt");if(p&&todo.length&&!since)p.textContent="Fetching covers…";
+  // a few at a time, so Open Library isn't flooded
   for(let i=0;i<todo.length;i+=4){
     await Promise.all(todo.slice(i,i+4).map(b=>lookup(b).then(()=>{done++;bar(30+70*done/todo.length)})));
   }
   // forget covers of books no longer on the board
   const live=new Set(feed.items.map(keyOf));for(const k in coverCache)if(!live.has(k))delete coverCache[k];
-  save();bar(100);msg("");renderBoard();
-  if(prefs.since&&prefs.since<=thisYear){since=prefs.since;$("since").value=String(since);sinceHint();runExplore()}
+  save();bar(100);if(!since)msg("");renderBoard();
 }
 start();
 }

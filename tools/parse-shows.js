@@ -4,8 +4,9 @@ const CREW=/מאת|מחזה|בימוי|תפאור|תאור|תלבוש|מוסיק
 const clean=t=>String(t||"").replace(/[\u200b\u200e\u2068\u2069]/g,"").replace(/\s+/g," ").trim();
 const DAY=864e5;
 function nextISO(dates,today){
-  const lim=new Date(today.getTime()+365*DAY);let best="";
-  for(const d of dates){const t=new Date(d+"T12:00:00");if(t>=new Date(today.toISOString().slice(0,10)+"T00:00:00")&&t<=lim&&(!best||d<best))best=d}
+  // compare YYYY-MM-DD strings, so the machine's timezone does not matter
+  const from=today.toISOString().slice(0,10),lim=new Date(today.getTime()+365*DAY).toISOString().slice(0,10);let best="";
+  for(const d of dates)if(d>=from&&d<=lim&&(!best||d<best))best=d;
   return best;
 }
 // two sentences, at most ~260 characters
@@ -68,7 +69,16 @@ function gesher(doc,url,today){
 }
 // links to show pages on each theatre's listing page; children's and guest shows left out
 function habimaLinks(doc,base){return [...new Set([...doc.querySelectorAll('a[href*="/shows/"]')].map(a=>new URL(a.getAttribute("href"),base).href.split("#")[0]).filter(u=>/\/shows\/[^/]+\/?$/.test(u)&&!/\/en\//.test(u)))]}
-function cameriLinks(doc,base){return [...new Set([...doc.querySelectorAll("a")].filter(a=>/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99\/|הצגות_הקאמרי\//i.test(a.getAttribute("href")||"")&&!/הצגות ילדים|הצגה אורחת/.test(a.textContent)).map(a=>new URL(a.getAttribute("href"),base).href).filter(u=>!/הצגות_הקאמרי\/?$|%D7%99%D7%9D\/?$/.test(decodeURI(u))||/הצגות_הקאמרי\/[^/]+\/?$/.test(decodeURI(u))).filter(u=>/הצגות_הקאמרי\/[^/]+\/?$/.test(decodeURI(u))))]}
+function cameriLinks(doc,base){
+  const inShows=/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99\/|הצגות_הקאמרי\//i; // href points into the shows section
+  const showPage=/הצגות_הקאמרי\/[^/]+\/?$/; // one show, not the section itself
+  const skip=/הצגות ילדים|הצגה אורחת/; // children's and guest shows
+  const urls=[...doc.querySelectorAll("a")]
+    .filter(a=>inShows.test(a.getAttribute("href")||"")&&!skip.test(a.textContent))
+    .map(a=>new URL(a.getAttribute("href"),base).href)
+    .filter(u=>showPage.test(decodeURI(u)));
+  return [...new Set(urls)];
+}
 function gesherLinks(doc,base){
   const all=[...doc.querySelectorAll("a[href*='ContentID=']")].map(a=>({u:new URL(a.getAttribute("href").trim(),base),kid:/הצגת ילדים/.test(a.textContent)})).filter(x=>/\/repertoire\/a\/view\/$/.test(x.u.pathname));
   const id=x=>x.u.searchParams.get("ContentID"),kids=new Set(all.filter(x=>x.kid).map(id));
