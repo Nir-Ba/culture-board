@@ -1,0 +1,719 @@
+{
+ "updated": "2026-12-17",
+ "items": [
+  {
+   "kind": "book",
+   "title": "Partita",
+   "author": "Barbara Kingsolver",
+   "publisher": "Harper",
+   "isbn": "9780063577541",
+   "published": "2026-10-06",
+   "lang": "en",
+   "interest": "Literary fiction",
+   "about": "Livia Cable has made peace with a modest farm-country life until a call from an old lover, met decades ago at a music conservatory, pulls her back into the past.",
+   "rec": {
+    "text": "It drags in the middle",
+    "by": "Greg Londe, The Irish Times",
+    "url": "https://www.irishtimes.com/culture/books/review/2026/10/21/partita-by-barbara-kingsolver-what-keeps-people-from-their-birthright-in-beauty"
+   },
+   "url": "https://www.barbarakingsolver.com/books/partita",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The Brightness",
+   "author": "Chad Harbach",
+   "publisher": "Little, Brown",
+   "isbn": "9780316455695",
+   "published": "2026-10-27",
+   "lang": "en",
+   "interest": "Literary fiction",
+   "about": "Fifteen years after The Art of Fielding, Harbach returns to Westish College as its friends reunite for a wedding. A current student caught in a campus scandal joins the story.",
+   "rec": {
+    "text": "The Brightness brilliantly illuminates those hopes, loves, and fears.",
+    "by": "Malcolm Forbes, Christian Science Monitor",
+    "url": "https://www.csmonitor.com/Arts-Culture/Books/2026/1026/chad-harbach-brightness-book-review"
+   },
+   "url": "https://www.littlebrown.com/titles/chad-harbach/the-brightness/9780316455695",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Bleed",
+   "author": "Robin Cook",
+   "publisher": "G.P. Putnam's Sons",
+   "isbn": "9798217184125",
+   "published": "2026-12-01",
+   "lang": "en",
+   "interest": "Thrillers & crime",
+   "about": "Dr. Jack Stapleton helps a colleague facing a malpractice suit after a patient dies of sepsis. At a hospital just bought by private equity, one death becomes a pattern.",
+   "rec": {
+    "text": "No one does medical thrillers quite like Robin Cook.",
+    "by": "Ray Palen, Bookreporter",
+    "url": "https://www.bookreporter.com/reviews/bleed-by-robin-cook"
+   },
+   "url": "https://www.kirkusreviews.com/book-reviews/robin-cook/bleed-2",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The Swiss Agent",
+   "author": "Anna Pitoniak",
+   "publisher": "Simon & Schuster",
+   "isbn": "9781668066461",
+   "published": "2026-12-01",
+   "lang": "en",
+   "interest": "Thrillers & crime",
+   "about": "CIA officers Amanda Cole and Kath Frost untangle a global bribery scheme of oligarchs and Swiss bankers after a chef's body washes ashore on Capri.",
+   "rec": {
+    "text": "The Swiss Agent is a smart, character-driven spy thriller",
+    "by": "Novels Alive",
+    "url": "https://novelsalive.com/2026/12/02/4-5-star-review-the-swiss-agent-by-anna-pitoniak/"
+   },
+   "url": "https://www.simonandschuster.com/books/The-Swiss-Agent/Anna-Pitoniak/Amanda-Cole/9781668066461",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "A Wall Is Also a Road",
+   "author": "Annalee Newitz",
+   "publisher": "Tor Books",
+   "isbn": "9781250228031",
+   "published": "2026-10-06",
+   "lang": "en",
+   "interest": "Science fiction",
+   "about": "Gardenpath, a slime-mold graduate student from an ancient interstellar civilization, studies a remote planet and finds unexpected life, language and culture.",
+   "rec": {
+    "text": "It's a very strange combination, but it works.",
+    "by": "Gary K. Wolfe, Locus",
+    "url": "https://locusmag.com/review/a-wall-is-also-a-road-by-annalee-newitz-review-by-gary-k-wolfe"
+   },
+   "url": "https://us.macmillan.com/books/9781250228031/awallisalsoaroad",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The Strangers",
+   "author": "Naomi Alderman",
+   "publisher": "Little, Brown",
+   "isbn": "9780316594790",
+   "published": "2026-09-22",
+   "lang": "en",
+   "interest": "Science fiction",
+   "about": "A writer mourning her mother sees a wildlife camera capture a strange creature, and a new species forces humans to rethink sharing the planet.",
+   "rec": {
+    "text": "It is easily the strangest first-contact story I've read",
+    "by": "Emily H. Wilson, New Scientist",
+    "url": "https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant"
+   },
+   "url": "https://www.hachettebookgroup.com/titles/naomi-alderman/the-strangers/9780316594790",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The Fires of December",
+   "author": "Brandon Sanderson",
+   "publisher": "Tor Books",
+   "isbn": "9781250462657",
+   "published": "2026-12-08",
+   "lang": "en",
+   "interest": "Fantasy",
+   "about": "In a land fed by rivers of demon blood, a girl called December sails up the River Violet to warn the king's court of a coming plague.",
+   "rec": {
+    "text": "injecting just the right amount of humor, snark, and sage guidance",
+    "by": "Collider",
+    "url": "https://collider.com/fires-of-december-brandon-sanderson-book-review"
+   },
+   "url": "https://us.macmillan.com/books/9781250462657/thefiresofdecember",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The Shadow Queen",
+   "author": "Mark A. Latham",
+   "publisher": "Orbit",
+   "isbn": "9780316574471",
+   "published": "2026-12-01",
+   "lang": "en",
+   "interest": "Fantasy",
+   "about": "The sequel to The Last Vigilant: Enelda Drake and her guard Hawley face a noble strangled inside a vault locked from within.",
+   "rec": null,
+   "url": "https://www.hachettebookgroup.com/titles/mark-a-latham/the-shadow-queen/9780316574471",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Peregrine Hill",
+   "author": "Nina de Gramont",
+   "publisher": "Simon & Schuster",
+   "isbn": "9781668214732",
+   "published": "2026-11-10",
+   "lang": "en",
+   "interest": "Historical fiction",
+   "about": "In Gilded Age New York, a widow who lost her husband and children in a shipwreck fights to save her daughter from a forced marriage.",
+   "rec": {
+    "text": "PEREGRINE HILL reads not like historical fiction, but history itself.",
+    "by": "Rebecca Munro, Bookreporter",
+    "url": "https://www.bookreporter.com/reviews/peregrine-hill"
+   },
+   "url": "https://www.simonandschuster.com/books/Peregrine-Hill/Nina-de-Gramont/9781668214732",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Wild Aster",
+   "author": "Anna Hogeland",
+   "publisher": "Bloomsbury",
+   "isbn": "9781639739158",
+   "published": "2026-12-01",
+   "lang": "en",
+   "interest": "Historical fiction",
+   "about": "Kidnapped as a child by her birth mother and raised on the run, Mae reinvents herself through the Depression and the Second World War.",
+   "rec": {
+    "text": "This will stay with readers.",
+    "by": "Publishers Weekly",
+    "url": "https://www.bloomsbury.com/us/wild-aster-9781639739158"
+   },
+   "url": "https://www.bloomsbury.com/us/wild-aster-9781639739158",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Free Falling",
+   "author": "Lyla Sage",
+   "publisher": "Dial Press",
+   "isbn": "9780593977798",
+   "published": "2026-09-22",
+   "lang": "en",
+   "interest": "Romance",
+   "about": "Clarke, who can hear ghosts, fakes a relationship with her childhood crush Leith as secrets about his inheritance surface.",
+   "rec": {
+    "text": "such a cozy, atmospheric small-town romance with a paranormal twist.",
+    "by": "Harlequin Junkie",
+    "url": "https://harlequinjunkie.com/review-free-falling-by-lyla-sage"
+   },
+   "url": "https://harlequinjunkie.com/review-free-falling-by-lyla-sage",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "What Happens at Nightfall",
+   "author": "Lauren Willig",
+   "publisher": "Morrow",
+   "isbn": "9780063306172",
+   "published": "2026-10-06",
+   "lang": "en",
+   "interest": "Romance",
+   "about": "Separated from a tour in Brooklyn's Green-Wood Cemetery, Jess is drawn to the arborist Adam as a threat tied to the cemetery's past closes in.",
+   "rec": {
+    "text": "Lauren Willig expertly blends romance, mystery and history in this spooky love story.",
+    "by": "Alice Cary, BookPage",
+    "url": "https://www.bookpage.com/reviews/what-happens-at-nightfall-lauren-willig-book-review"
+   },
+   "url": "https://www.bookpage.com/reviews/what-happens-at-nightfall-lauren-willig-book-review",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Fictional Selves",
+   "author": "Kyle MacLachlan",
+   "publisher": "Crown",
+   "isbn": "9798217086320",
+   "published": "2026-09-29",
+   "lang": "en",
+   "interest": "Biography & memoir",
+   "about": "The actor looks back on David Lynch's mentorship and roles from Blue Velvet to Twin Peaks, and on the gap between his public image and himself.",
+   "rec": {
+    "text": "insightful and delightful memoir.",
+    "by": "Catherine Hollis, BookPage",
+    "url": "https://www.bookpage.com/reviews/fictional-selves-kyle-maclachlan-book-review"
+   },
+   "url": "https://www.kirkusreviews.com/book-reviews/kyle-maclachlan/fictional-selves",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Between the River and the Railroad Tracks",
+   "author": "Nicole R. Fleetwood",
+   "publisher": "Little, Brown",
+   "isbn": "9780316564304",
+   "published": "2026-11-17",
+   "lang": "en",
+   "interest": "Biography & memoir",
+   "about": "Fleetwood revisits her childhood in Hamilton, Ohio, and the Black neighborhood shaped by redlining that raised her family.",
+   "rec": {
+    "text": "A brilliant counternarrative to the 'Hillbilly Elegy' version of southwestern Ohio.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/nicole-r-fleetwood/between-the-river-and-the-railroad-tracks/"
+   },
+   "url": "https://www.kirkusreviews.com/book-reviews/nicole-r-fleetwood/between-the-river-and-the-railroad-tracks/",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "How Bright the Path Grows",
+   "author": "Marcia Chatelain",
+   "publisher": "Pantheon",
+   "isbn": "9780553387254",
+   "published": "2026-09-29",
+   "lang": "en",
+   "interest": "History",
+   "about": "The untold story of the women who organized the 1963 March on Washington, and how their work was pushed out of the record.",
+   "rec": {
+    "text": "A potent, emboldening expansion of what it looks like to fight for justice.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/marcia-chatelain/how-bright-the-path-grows"
+   },
+   "url": "https://www.kirkusreviews.com/book-reviews/marcia-chatelain/how-bright-the-path-grows",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "On the Street of the Hidden Shops",
+   "author": "Elizabeth Rodini",
+   "publisher": "University of Chicago Press",
+   "isbn": "9780226835068",
+   "published": "2026-11-26",
+   "lang": "en",
+   "interest": "History",
+   "about": "Two thousand years of Rome told through one city block, from ancient ruins to a Jewish family, a communist café and an assassination.",
+   "rec": {
+    "text": "Rodini is a vivid, elegant, and beguiling writer.",
+    "by": "Karen Heller, Washington Independent Review of Books",
+    "url": "https://www.washingtonindependentreviewofbooks.com/bookreview/on-the-street-of-the-hidden-shops-one-city-block-two-thousand-years-a-walk-through-the-layered-lives-of-rome"
+   },
+   "url": "https://press.uchicago.edu/ucp/books/book/chicago/O/bo277098878.html",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Bogland",
+   "author": "Merritt R. Turetsky",
+   "publisher": "W. W. Norton",
+   "isbn": "9781324086536",
+   "published": "2026-10-13",
+   "lang": "en",
+   "interest": "Science",
+   "about": "A scientist's tour of bogs and wetlands: their strange ecology, what they preserve, and the carbon they lock away.",
+   "rec": {
+    "text": "the book shines.",
+    "by": "Aimee Cunningham, Science News",
+    "url": "https://www.sciencenews.org/article/book-review-bogland-strange-ecosystems"
+   },
+   "url": "https://wwnorton.co.uk/books/9781324086536-bogland",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The AGI Chronicles",
+   "author": "Kevin Roose",
+   "publisher": "Farrar, Straus and Giroux",
+   "isbn": "9780374618759",
+   "published": "2026-10-06",
+   "lang": "en",
+   "interest": "Science",
+   "about": "The inside story of the AI companies racing to build artificial general intelligence, and the debates around it.",
+   "rec": {
+    "text": "an excellent historical read.",
+    "by": "Jacob Aron, New Scientist",
+    "url": "https://www.newscientist.com/article/2592292-dont-know-where-to-start-with-ai-kevin-rooses-new-book-has-answers"
+   },
+   "url": "https://www.newscientist.com/article/2592292-dont-know-where-to-start-with-ai-kevin-rooses-new-book-has-answers",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Artificial Intimacy",
+   "author": "Sherry Turkle",
+   "publisher": "Little, Brown",
+   "isbn": "9780316573962",
+   "published": "2026-09-29",
+   "lang": "en",
+   "interest": "Psychology",
+   "about": "Turkle examines people turning to AI for companionship, and argues human relationships are still worth the effort.",
+   "rec": {
+    "text": "A strong case for why we should resist the urge to replace human bonds with AI.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/sherry-turkle/artificial-intimacy"
+   },
+   "url": "https://www.kirkusreviews.com/book-reviews/sherry-turkle/artificial-intimacy",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Why Is the World So Beautiful?",
+   "author": "Nicholas Humphrey",
+   "publisher": "The MIT Press",
+   "isbn": "9780262056588",
+   "published": "2026-10-06",
+   "lang": "en",
+   "interest": "Philosophy",
+   "about": "Humphrey argues that beauty trains the mind to find patterns, and that our response to nature can feel like a response to an artist.",
+   "rec": null,
+   "url": "https://www.penguinrandomhouse.com/books/828089/why-is-the-world-so-beautiful-by-nicholas-humphrey/",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "All the Wrong Moves",
+   "author": "Anthony Scaramucci",
+   "publisher": "Bodley Head",
+   "isbn": "9781847929242",
+   "published": "2026-09-22",
+   "lang": "en",
+   "interest": "Politics & society",
+   "about": "Scaramucci traces the political decisions that led to Trump, mixing analysis with personal account and proposing reforms.",
+   "rec": {
+    "text": "Highly recommended for readers interested in the story behind national public policy initiatives",
+    "by": "Jerry Stephens, Library Journal",
+    "url": "https://www.libraryjournal.com/review/all-the-wrong-moves-how-three-catastrophic-decisions-led-to-the-rise-of-trump-100012136"
+   },
+   "url": "https://www.penguin.com.au/books/all-the-wrong-moves-9781847929242",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The Fall of the West",
+   "author": "Owen Jones",
+   "publisher": "Allen Lane",
+   "isbn": "9780241740644",
+   "published": "2026-10-01",
+   "lang": "en",
+   "interest": "Politics & society",
+   "about": "Jones blames Western decline on its own elites, tracing it through Iraq, Afghanistan, the 2008 crash and Gaza.",
+   "rec": {
+    "text": "it is bracing to see what was once the news cycle take its place in the sweep of history",
+    "by": "Houman Barekat, The Guardian",
+    "url": "https://www.theguardian.com/books/2026/sep/29/the-fall-of-the-west-by-owen-jones-review-a-bracing-history-of-the-changing-world-order"
+   },
+   "url": "https://www.penguin.co.uk/books/468587/the-fall-of-the-west-by-jones-owen/9780241740644",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Shop Different",
+   "author": "Ron Johnson, Zander Nethercutt",
+   "publisher": "Harper Business",
+   "isbn": "9780063456952",
+   "published": "2026-09-22",
+   "lang": "en",
+   "interest": "Business",
+   "about": "The creator of the Apple Store on how it was built, and on what went wrong when he tried to remake J.C. Penney.",
+   "rec": {
+    "text": "Mr. Johnson cuts the profile of the perfect retail executive",
+    "by": "Jason Snell, The Wall Street Journal",
+    "url": "https://www.wsj.com/business/retail/shop-different-review-the-genius-of-retail-e66f192b"
+   },
+   "url": "https://www.harpercollins.com/products/shop-different-ron-johnsonzander-nethercutt",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Lotus Leadership",
+   "author": "Kamini Ramani",
+   "publisher": "Harper Business",
+   "isbn": "9780063477810",
+   "published": "2026-09-22",
+   "lang": "en",
+   "interest": "Business",
+   "about": "Interviews with over thirty women of Indian heritage in American business, turned into a practical leadership framework.",
+   "rec": null,
+   "url": "https://www.harpercollins.com/products/lotus-leadership-kamini-ramani",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Textile Alchemy: The Art of Reiko Sudo & NUNO",
+   "author": "Sharon Sadako Takeda (ed.)",
+   "publisher": "DelMonico Books",
+   "isbn": "9781636811727",
+   "published": "2026-09-15",
+   "lang": "en",
+   "interest": "Art & design",
+   "about": "More than 100 fabrics by Reiko Sudo and NUNO, with the processes and collaborations behind them.",
+   "rec": null,
+   "url": "https://artbook.com/9781636811727.html",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Ferrari Design: Creative Journeys",
+   "author": "Flavio Manzoni and others",
+   "publisher": "Skira",
+   "isbn": "9788857255552",
+   "published": "2026-10-06",
+   "lang": "en",
+   "interest": "Art & design",
+   "about": "Sketches, photos and models from Ferrari's Styling Centre since 2010, from LaFerrari to the F80.",
+   "rec": null,
+   "url": "https://www.artbook.com/9788857255552.html",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Cloud Runner",
+   "author": "Joy Harjo",
+   "publisher": "W. W. Norton",
+   "isbn": "9781324123651",
+   "published": "2026-10-13",
+   "lang": "en",
+   "interest": "Poetry",
+   "about": "Harjo writes through the death of her daughter, joining grief and memory with myth and Indigenous history.",
+   "rec": {
+    "text": "poetry and its music can do some of the heavy carrying",
+    "by": "Sam Long, Chapter 16",
+    "url": "https://chapter16.org/grief-song/"
+   },
+   "url": "https://wwnorton.com/books/9781324123651",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Leap & Grow Feathers",
+   "author": "Yona Harvey",
+   "publisher": "Four Way Books",
+   "isbn": "9781961897960",
+   "published": "2026-09",
+   "lang": "en",
+   "interest": "Poetry",
+   "about": "Harvey's third collection attends to her predecessors, instincts and surroundings, bringing personal and historical experience together.",
+   "rec": null,
+   "url": "https://fourwaybooks.com/site/leap-grow-feathers/",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "All Hours",
+   "author": "Kwame Onwuachi, Joshua David Stein",
+   "publisher": "Knopf",
+   "isbn": "9780593802588",
+   "published": "2026-09-22",
+   "lang": "en",
+   "interest": "Food & cooking",
+   "about": "Recipes for any time of day, from bodega breakfast sandwiches to party snacks and weeknight dinners, with cross-cultural mash-ups.",
+   "rec": {
+    "text": "Written with great verve and a disarming sense of charm.",
+    "by": "John Charles, Library Journal",
+    "url": "https://www.libraryjournal.com/review/all-hours-crazy-good-food-for-whatever-whenever-100013230"
+   },
+   "url": "https://www.penguinrandomhouse.com/books/753009/all-hours-by-kwame-onwuachi-and-joshua-david-stein",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The Big Book of Dinner",
+   "author": "Melissa Clark",
+   "publisher": "Clarkson Potter",
+   "isbn": "9780593580363",
+   "published": "2026-11-17",
+   "lang": "en",
+   "interest": "Food & cooking",
+   "about": "175 dinner recipes and 150 variations, with the techniques behind them and encouragement to adapt.",
+   "rec": {
+    "text": "there's something for every cook.",
+    "by": "Sarah Tansley, Library Journal",
+    "url": "https://www.libraryjournal.com/review/the-big-book-of-dinner-recipes-and-rules-and-how-to-break-them-100014518"
+   },
+   "url": "https://www.penguinrandomhouse.com/books/720824/the-big-book-of-dinner-by-melissa-clark/",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The Wild Road Home",
+   "author": "Simon Parker",
+   "publisher": "Duckworth",
+   "isbn": "9780715656594",
+   "published": "2026-10-15",
+   "lang": "en",
+   "interest": "Travel",
+   "about": "Parker cycles through all 15 UK national parks, meeting the landscapes and communities that use and care for them.",
+   "rec": {
+    "text": "A lively portrait of our strange little island.",
+    "by": "Greg Dickinson, The Telegraph",
+    "url": "https://simonwparker.co.uk/testimonial/greg-dickinson-the-telegraph"
+   },
+   "url": "https://duckworthbooks.co.uk/products/the-wild-road-home",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "True North",
+   "author": "Paul Theroux",
+   "publisher": "Mariner Books",
+   "isbn": "9780241516003",
+   "published": "2026-09-22",
+   "lang": "en",
+   "interest": "Travel",
+   "about": "Theroux follows his Quebec roots on a road trip across Canada, asking what Canadian identity means beside its southern neighbour.",
+   "rec": {
+    "text": "Maybe he will, with this book.",
+    "by": "Blake Morrison, The Guardian",
+    "url": "https://www.theguardian.com/books/2026/nov/06/true-north-by-paul-theroux-review-an-americans-view-of-canada"
+   },
+   "url": "https://www.penguin.co.nz/books/true-north-9780241516003",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "The Queen of the Spirit Woods",
+   "author": "Sharon Choe",
+   "publisher": "Atheneum",
+   "isbn": "9798347106462",
+   "published": "2026-11-03",
+   "lang": "en",
+   "interest": "Young adult",
+   "about": "A royal kitchen maid becomes the vessel of ten thousand spirits and is pulled into palace intrigue to unmask a traitor.",
+   "rec": {
+    "text": "A striking and refreshingly entertaining blend of history and mythology.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/sharon-choe/the-queen-of-the-spirit-woods"
+   },
+   "url": "https://www.simonandschuster.com/books/The-Queen-of-the-Spirit-Woods/Sharon-Choe/9798347106462",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Everything New Again",
+   "author": "Renée Watson",
+   "publisher": "Bloomsbury YA",
+   "isbn": "9781547621668",
+   "published": "2026-10-13",
+   "lang": "en",
+   "interest": "Young adult",
+   "about": "Bliss, who works in her family's funeral home, finds first love with Solomon, visiting town to work at his mother's flower shop.",
+   "rec": {
+    "text": "An intensely emotional and beautifully written narrative.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/renee-watson/everything-new-again"
+   },
+   "url": "https://www.bloomsbury.com/us/everything-new-again-9781547621668/",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "לימבו",
+   "author": "אדר מירום",
+   "publisher": "מודן",
+   "isbn": "",
+   "published": "2026-11",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "יהודה, הייטקיסט תל אביבי, יורד לדרום, מקים אוהל בשמורה במדבר ומייסד מדינה חדשה. רומן משעשע ועוקצני על חיפוש משמעות, חברות ואולי אהבה.",
+   "rec": {
+    "text": "ספר מצחיק פרוע ומקורי שנכנס ישר ללב",
+    "by": "ביקורת קוראים, סימניה",
+    "url": "https://simania.co.il/showReview.php?reviewId=138126"
+   },
+   "url": "https://www.mendele.co.il/product/limbo_adarmwrom/",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "מילק אנד האני",
+   "author": "רון דהן",
+   "publisher": "ידיעות ספרים",
+   "isbn": "",
+   "published": "2026-11",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "מיכה, אב גרוש בשנות הארבעים, נע בין ההווה, נעוריו האלימים בהרצליה של 1994 ועתיד שבו בתו מחפשת אחריו.",
+   "rec": {
+    "text": "הרומן החדש של רון דהן, בהחלט הכניס אותי לתוך סיפור משפחתי מורכב",
+    "by": "ביקורת קוראים, סימניה",
+    "url": "https://simania.co.il/showReview.php?reviewId=138088"
+   },
+   "url": "https://simania.co.il/bookdetails.php?item_id=1028969",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "ארץ",
+   "author": "תמר וייס-גבאי",
+   "publisher": "לוקוס",
+   "isbn": "",
+   "published": "2026-11",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "סיפורים קצרים שממפים מחדש את הארץ מדרום לצפון, דרך בני אדם ויצורים אחרים החולקים אותה.",
+   "rec": {
+    "text": "איזה ספר נפלא!",
+    "by": "ביקורת קוראים, סימניה",
+    "url": "https://simania.co.il/showReview.php?reviewId=138249"
+   },
+   "url": "https://simania.co.il/bookdetails.php?item_id=1028511",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "משברים",
+   "author": "אריק גלסנר",
+   "publisher": "קתרזיס",
+   "isbn": "",
+   "published": "2026-11",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "יאיר קולמן, אינטלקטואל ספרותי לקראת גיל חמישים, מתמודד עם חרדות מוות ומעמד על רקע מגפה, מהפכה ומלחמה.",
+   "rec": {
+    "text": "זה אחד הספרים הכי מדויקים וכנים שקראתי על החיים שלנו כאן בשנים האחרונות",
+    "by": "ביקורת קוראים, סימניה",
+    "url": "https://simania.co.il/showReview.php?reviewId=138274"
+   },
+   "url": "https://simania.co.il/bookdetails.php?item_id=1029109",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "רוח פרצים - סקווזניאק",
+   "author": "רות קרא-איוונוב קניאל",
+   "publisher": "שתים",
+   "isbn": "",
+   "published": "2026-12",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "שישה דורות במסע ממוסקבה לירושלים דרך סופיה, פריז, בלגרד ובייג'ינג. רומן על הגירה, בגידה ותשוקה.",
+   "rec": {
+    "text": "הספר לוקח אותנו למסע סוחף ומרתק על פני שישה דורות",
+    "by": "ביקורת קוראים, סימניה",
+    "url": "https://www.simania.co.il/showReview.php?reviewId=138444"
+   },
+   "url": "https://simania.co.il/bookdetails.php?item_id=1029459",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "התלמיד",
+   "author": "מאיה בנבנישתי",
+   "publisher": "פטל",
+   "isbn": "",
+   "published": "2026-10",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "אודרי לא תכננה להתאהב בתלמיד החדש שלה. רומן על תשוקה ואיסור ביחסים בין מורים לתלמידים.",
+   "rec": {
+    "text": "ספר מעולה, המעלה שאלות מוסריות ובוחן את תפקידה של התשוקה בבית ספר תיכון",
+    "by": "ביקורת קוראים, סימניה",
+    "url": "https://simania.co.il/showReview.php?reviewId=137896"
+   },
+   "url": "https://simania.co.il/bookdetails.php?item_id=1028837",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "למה לקרוא",
+   "author": "יובל פלוטקין",
+   "publisher": "רדיקל",
+   "isbn": "",
+   "published": "2026-11",
+   "lang": "he",
+   "interest": "Philosophy",
+   "about": "ספר עיון על הסיבות לקרוא ספרים ועל ההשראה שאפשר למצוא בקריאה.",
+   "rec": {
+    "text": "בעיניי סגנון הכתיבה מאוד פשטני ומסבירני כאילו הוא פונה לילדים",
+    "by": "ביקורת קוראים, סימניה",
+    "url": "https://www.simania.co.il/showReview.php?reviewId=138237"
+   },
+   "url": "https://www.simania.co.il/showReview.php?reviewId=138237",
+   "cover": ""
+  }
+ ]
+}
