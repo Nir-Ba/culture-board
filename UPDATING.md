@@ -39,3 +39,10 @@ Rules:
 - Habima pages have no reviews: search the press (Maariv, Ynet, Haaretz, Calcalist, Poenta, Walla, Time Out). If none, `rec: null` (the app shows "ביקורת: NA").
 - Never invent a quote, critic or URL. Quotes must be copied exactly.
 - `image`: keep the existing value for shows already in the file. For new shows use the Gesher gallery image (cdn77) or the Cameri `og:image`; for Habima the poster `img.thumb-img` on the show page. If you cannot read it, leave it empty (the app shows a coloured block).
+
+## "Update shows" button (Theatre tab)
+The button opens the GitHub workflow `.github/workflows/update-shows.yml`; tapping "Run workflow" runs `tools/update-shows.js`
+(no API key, uses the automatic GitHub token). It reads the three theatre sites, keeps plays with a cast and an upcoming date,
+and writes `shows.json` with today's date in `updated`. Credits, text and reviews already in `shows.json` are kept;
+new shows get the review quoted on the theatre's own page, or "ביקורת: NA" (Habima pages have none). If a site can't be
+read, its shows from the last update are kept. Parsers: `tools/parse-shows.js` (works in Node with linkedom and in a browser).

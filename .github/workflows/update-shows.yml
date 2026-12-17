@@ -3,9 +3,6 @@
 name: Update shows
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-y1w1bl]
-    paths: [tools/**, .github/workflows/update-shows.yml]
 permissions:
   contents: write
   pages: write
