@@ -49,6 +49,7 @@ input[type=text],input[type=password],select{font:inherit;font-size:16px;padding
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:8px 0 16px}
 .filters{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .filters .chip{min-height:38px;padding:6px 12px;font-size:14px}
+.since{margin:0 0 14px}.since label{font-weight:700}.since .hint{margin:0}
 .sep{width:10px}
 .msg{padding:14px 16px;border-radius:12px;background:var(--card);margin-bottom:16px}
 .msg.err{border-inline-start:4px solid var(--acc)}
@@ -122,6 +123,10 @@ input[type=text],input[type=password],select{font:inherit;font-size:16px;padding
     <div class="row" id="langs"></div>
     <p class="hint">The board shows new books for the interests you tick. New interests you add get books from the next weekly update.</p>
   </details>
+  <div class="row since"><label for="since">Published</label>
+    <select id="since"></select>
+    <span class="hint" id="sinceHint"></span>
+  </div>
   <div id="msg"></div>
   <div class="bar" id="bar" hidden>
     <div class="filters" id="filters"></div>

@@ -25,7 +25,7 @@ function renderPrefs(){
     return `<button class="chip" data-t="${esc(t)}" aria-pressed="${prefs.topics.includes(t)}">${esc(t)}${custom?`<span class="x" data-del="${esc(t)}" aria-label="Remove">×</span>`:""}</button>`}).join("");
   $("langs").innerHTML=LANGS.map(([c,n])=>`<button class="chip" data-l="${c}" aria-pressed="${prefs.langs.includes(c)}">${n}</button>`).join("");
 }
-const changed=()=>{save();renderPrefs();renderBoard()};
+const changed=()=>{save();renderPrefs();if(since)runExplore();else renderBoard()};
 $("topics").addEventListener("click",e=>{
   const del=e.target.closest("[data-del]");
   if(del){const t=del.dataset.del;prefs.custom=prefs.custom.filter(x=>x!==t);prefs.topics=prefs.topics.filter(x=>x!==t);return changed()}
@@ -47,11 +47,54 @@ $("custom").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault(
 
 // ---------- board ----------
 function msg(html,err){$("msg").innerHTML=html?`<div class="msg${err?" err":""}">${html}</div>`:""}
-const mine=()=>feed.items.filter(b=>prefs.topics.includes(b.interest)&&prefs.langs.includes(b.lang));
+const mine=()=>(since?explore.items:feed.items).filter(b=>prefs.topics.includes(b.interest)&&prefs.langs.includes(b.lang));
+
+// ---------- "published from year X on": live search in Google Books (keyless) ----------
+const SUBJECT={"Literary fiction":"fiction literary","Thrillers & crime":"fiction thrillers","Science fiction":"fiction science fiction","Fantasy":"fiction fantasy","Historical fiction":"fiction historical","Romance":"fiction romance","Biography & memoir":"biography autobiography","History":"history","Science":"science","Psychology":"psychology","Philosophy":"philosophy","Politics & society":"political science","Business":"business economics","Art & design":"art","Poetry":"poetry","Food & cooking":"cooking","Travel":"travel","Israeli literature":"fiction israel","Young adult":"young adult fiction"};
+let since=0,explore={key:"",items:[]},exploreRun=0;
+const thisYear=new Date().getFullYear();
+$("since").innerHTML=`<option value="0">New this season (weekly list with reviews)</option>`+Array.from({length:27},(_,i)=>thisYear-i).map(y=>`<option value="${y}">From ${y} on</option>`).join("");
+function sinceHint(){$("sinceHint").textContent=since?"Searched live in Google Books. Reviews show Google Books reader ratings where they exist.":""}
+$("since").onchange=()=>{since=+$("since").value;prefs.since=since;save();sinceHint();since?runExplore():(msg(""),renderBoard())};
+const strip=h=>new DOMParser().parseFromString(String(h||""),"text/html").body.textContent||"";
+const clip=(t,n)=>t.length>n?t.slice(0,t.lastIndexOf(" ",n)>n*0.6?t.lastIndexOf(" ",n):n)+"…":t;
+async function runExplore(){
+  const key=[since,prefs.topics.join("|"),prefs.langs.join("|")].join("#");
+  if(explore.key===key){renderBoard();return}
+  const run=++exploreRun,jobs=[];
+  for(const t of prefs.topics)for(const l of prefs.langs)jobs.push([t,l]);
+  if(!jobs.length){explore={key,items:[]};renderBoard();return}
+  msg(`<div class="ptxt"><span id="ptxt">Looking for books from ${since} on…</span></div><div class="prog" role="progressbar" aria-label="Searching books" aria-valuemin="0" aria-valuemax="100"><i id="pbar"></i></div>`);
+  const found=new Map();let done=0;
+  const one=async([topic,l])=>{
+    try{
+      const subj=SUBJECT[topic]||topic;
+      const u="https://www.googleapis.com/books/v1/volumes?printType=books&orderBy=relevance&maxResults=40&langRestrict="+l+"&q="+encodeURIComponent(subj.split(" ").map(w=>"subject:"+w).join(" "));
+      const r=await fetch(u);if(!r.ok)return;
+      const d=await r.json();
+      const picks=(d.items||[]).map(x=>x.volumeInfo||{}).filter(v=>v.title&&parseInt(v.publishedDate)>=since&&(v.description||v.imageLinks))
+        .sort((a,b)=>(b.ratingsCount||0)-(a.ratingsCount||0)||String(b.publishedDate).localeCompare(String(a.publishedDate))).slice(0,6);
+      for(const v of picks){
+        const b={kind:"book",title:v.subtitle&&v.title.length<30?v.title+": "+v.subtitle:v.title,author:(v.authors||["Unknown"]).join(", "),publisher:v.publisher||"",
+          isbn:((v.industryIdentifiers||[]).find(x=>x.type==="ISBN_13")||{}).identifier||"",published:String(v.publishedDate||""),lang:l,interest:topic,
+          about:clip(strip(v.description),280),url:String(v.infoLink||"").replace(/^http:/,"https:"),
+          cover:String((v.imageLinks&&(v.imageLinks.thumbnail||v.imageLinks.smallThumbnail))||"").replace(/^http:/,"https:").replace("&edge=curl",""),
+          rec:v.averageRating?{text:`${v.averageRating} out of 5 from ${v.ratingsCount||1} reader rating${(v.ratingsCount||1)>1?"s":""}`,by:"Google Books readers",url:String(v.infoLink||"").replace(/^http:/,"https:")}:null};
+        const k=keyOf(b);if(!found.has(k))found.set(k,b);
+      }
+    }catch(e){}
+    done++;const bar=$("pbar");if(bar&&run===exploreRun)bar.style.width=(100*done/jobs.length)+"%";
+  };
+  for(let i=0;i<jobs.length;i+=4){if(run!==exploreRun)return;await Promise.all(jobs.slice(i,i+4).map(one))}
+  if(run!==exploreRun)return;
+  const items=[...found.values()].sort((a,b)=>b.published.localeCompare(a.published));
+  explore={key,items};msg(items.length?"":`No books found from ${since} on for these interests. Try an earlier year.`,!items.length);
+  filter="All";renderBoard();
+}
 function renderBoard(){
   renderRope();
   const items=mine(),savedList=Object.values(prefs.saved||{});
-  $("status").textContent=feed.updated?`${items.length} new books for you · updated ${feed.updated}`:"New books, picked for you";
+  $("status").textContent=since?`${items.length} books from ${since} on`:feed.updated?`${items.length} new books for you · updated ${feed.updated}`:"New books, picked for you";
   $("bar").hidden=!items.length&&!savedList.length;
   const cats=["All",...new Set(items.map(b=>b.interest))];
   if(savedList.length)cats.push("Saved");
@@ -115,7 +158,7 @@ $("grid").addEventListener("error",e=>{const img=e.target;if(img.tagName!=="IMG"
 $("filters").addEventListener("click",e=>{const g=e.target.closest("[data-lang]");if(g){lang=g.dataset.lang;renderBoard();return}const b=e.target.closest("[data-f]");if(!b)return;filter=b.dataset.f;renderBoard()});
 $("grid").addEventListener("click",e=>{
   const b=e.target.closest("[data-save]");if(!b)return;const k=b.dataset.save,s=prefs.saved;
-  if(s[k])delete s[k];else{const it=feed.items.find(x=>keyOf(x)===k);if(it){s[k]=Object.assign({},it,coverCache[k]||{});lastSaved=k}}
+  if(s[k])delete s[k];else{const it=(since?explore.items:feed.items).find(x=>keyOf(x)===k);if(it){s[k]=Object.assign({},it,coverCache[k]||{});lastSaved=k}}
   save();renderBoard();
 });
 
@@ -158,6 +201,7 @@ async function start(){
   // forget covers of books no longer on the board
   const live=new Set(feed.items.map(keyOf));for(const k in coverCache)if(!live.has(k))delete coverCache[k];
   save();bar(100);msg("");renderBoard();
+  if(prefs.since&&prefs.since<=thisYear){since=prefs.since;$("since").value=String(since);sinceHint();runExplore()}
 }
 start();
 }
