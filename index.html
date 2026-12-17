@@ -92,6 +92,7 @@ input[type=text],input[type=password],select{font:inherit;font-size:16px;padding
 .peg:hover .bk,.peg:focus-visible .bk{box-shadow:0 0 0 3px rgba(167,174,240,.6),0 8px 20px rgba(40,40,90,.35)}
 @media(prefers-reduced-motion:no-preference){.peg.new{animation:swing 1.4s ease-out}@keyframes swing{0%{transform:translateY(-140px) rotate(var(--r))}35%{transform:translateY(0) rotate(calc(var(--r) + 10deg))}60%{transform:rotate(calc(var(--r) - 6deg))}80%{transform:rotate(calc(var(--r) + 3deg))}100%{transform:rotate(var(--r))}}}
 .cast{margin:0;font-size:14px;color:var(--mute)}.cast b{color:var(--ink)}
+.upd{align-items:center;gap:10px;margin:4px 0 12px}.upd .btn{text-decoration:none}
 body.theatre #prefs,body.theatre .since,body.theatre #msg,body.theatre .note{display:none}
 .card.flash{outline:3px solid var(--acc);outline-offset:2px}
 .empty{text-align:center;padding:50px 16px;color:var(--mute);grid-column:1/-1}
@@ -130,6 +131,12 @@ body.theatre #prefs,body.theatre .since,body.theatre #msg,body.theatre .note{dis
     <select id="since"></select>
     <span class="hint" id="sinceHint"></span>
   </div>
+  <div class="row upd" id="upd" hidden>
+    <span>Last updated: <b id="updDate">–</b></span>
+    <a class="btn ghost" id="updBtn" href="https://github.com/Nir-Ba/culture-board/actions/workflows/update-shows.yml" target="_blank" rel="noopener">Update shows</a>
+    <button class="btn ghost" id="reloadBtn">Reload</button>
+    <span class="hint">Update opens GitHub: tap “Run workflow”. After about 3 minutes, tap Reload.</span>
+  </div>
   <div id="msg"></div>
   <div class="bar" id="bar" hidden>
     <div class="filters" id="filters"></div>
@@ -137,6 +144,6 @@ body.theatre #prefs,body.theatre .since,body.theatre #msg,body.theatre .note{dis
   <div class="grid" id="grid"></div>
   <p class="note">Books and reviews are gathered weekly by Claude searching the web; covers and publishers come from Open Library. Quotes link to their source.</p>
 </main>
-<script type="module" src="app.js?v=8"></script>
+<script type="module" src="app.js?v=9"></script>
 </body>
 </html>

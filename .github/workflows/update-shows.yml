@@ -1,0 +1,35 @@
+# The "Update shows" button in the app opens this workflow. Tap "Run workflow" to refresh shows.json.
+# No API keys: it reads the public Habima, Cameri and Gesher websites and commits shows.json.
+name: Update shows
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-y1w1bl]
+    paths: [tools/**, .github/workflows/update-shows.yml]
+permissions:
+  contents: write
+  pages: write
+concurrency: update-shows
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm i --no-save --no-package-lock linkedom
+      - run: node tools/update-shows.js
+      - name: Commit shows.json
+        run: |
+          git config user.name "culture-board bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shows.json
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -m "Update shows.json"
+          git push
+      - name: Rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages rebuild request skipped"

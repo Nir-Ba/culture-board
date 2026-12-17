@@ -191,8 +191,8 @@ function showCard(s){
 }
 function renderTheatre(){
   const seenList=Object.values(prefs.seen||{});
-  $("status").textContent=shows.updated?`${shows.items.length} shows at Habima, Cameri and Gesher · updated ${shows.updated}`:"Theatre in Tel Aviv";
-  $("bar").hidden=false;
+  $("status").textContent=shows.updated?`${shows.items.length} shows at Habima, Cameri and Gesher`:"Theatre in Tel Aviv";
+  $("bar").hidden=false;$("upd").hidden=false;$("updDate").textContent=shows.updated?fmtDay(shows.updated):"–";
   const cats=[["All","All theatres"],...THEATRES];if(seenList.length)cats.push(["Saved",`Want to see (${seenList.length})`]);
   if(!cats.some(c=>c[0]===stage))stage="All";
   $("filters").innerHTML=cats.map(([c,n])=>`<button class="chip" data-stage="${esc(c)}" aria-pressed="${c===stage}">${esc(n)}</button>`).join("");
@@ -201,6 +201,8 @@ function renderTheatre(){
   $("grid").innerHTML=sorted.length?sorted.map(showCard).join(""):`<div class="empty"><p>No shows loaded yet.</p></div>`;
 }
 $("filters").addEventListener("click",e=>{const b=e.target.closest("[data-stage]");if(!b)return;stage=b.dataset.stage;renderBoard()});
+function fmtDay(iso){const d=new Date(iso+"T12:00:00");return isNaN(d)?iso:d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
+$("reloadBtn").addEventListener("click",async()=>{const b=$("reloadBtn"),was=shows.updated;b.disabled=true;b.textContent="Checking…";await loadShows();b.disabled=false;b.textContent=shows.updated!==was?"Updated":"Reload";if(shows.updated===was)$("updDate").textContent=fmtDay(shows.updated)+" (no newer list yet)"});
 async function loadShows(){
   try{const r=await fetch("shows.json",{cache:"no-cache"});if(r.ok){shows=await r.json();if(!Array.isArray(shows.items))shows.items=[]}}catch(e){}
   if(view==="theatre")renderBoard();
@@ -208,7 +210,7 @@ async function loadShows(){
 function setView(v){
   view=v;prefs.view=v;save();
   document.querySelectorAll("[data-view]").forEach(t=>t.setAttribute("aria-selected",String(t.dataset.view===v)));
-  document.body.classList.toggle("theatre",v==="theatre");
+  document.body.classList.toggle("theatre",v==="theatre");$("upd").hidden=v!=="theatre";
   renderBoard();
 }
 document.querySelectorAll("[data-view]").forEach(t=>t.addEventListener("click",()=>setView(t.dataset.view)));

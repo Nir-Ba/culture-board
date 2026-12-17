@@ -4,7 +4,7 @@ const CREW=/מאת|מחזה|בימוי|תפאור|תאור|תלבוש|מוסיק
 const clean=t=>String(t||"").replace(/[\u200b\u200e\u2068\u2069]/g,"").replace(/\s+/g," ").trim();
 const DAY=864e5;
 function nextISO(dates,today){
-  const lim=new Date(today.getTime()+100*DAY);let best="";
+  const lim=new Date(today.getTime()+365*DAY);let best="";
   for(const d of dates){const t=new Date(d+"T12:00:00");if(t>=new Date(today.toISOString().slice(0,10)+"T00:00:00")&&t<=lim&&(!best||d<best))best=d}
   return best;
 }
@@ -63,7 +63,7 @@ function gesher(doc,url,today){
   let rec=null;
   for(const q of doc.querySelectorAll(".repertoire-quotes__item")){const r=splitReview(q.querySelector(".quotes-text")?.textContent,q.querySelector(".quotes-author")?.textContent);if(r){rec={...r,url,via:"gesher-theatre.co.il"};break}}
   const img=[...doc.querySelectorAll('a[href*="cdn77"],img[src*="cdn77"]')].map(e=>e.getAttribute("href")||e.getAttribute("src")).find(u=>/\.(webp|jpe?g|png)$/i.test(u))||"";
-  return {kind:"show",theatre:"gesher",title,genre:sub!==title?sub:"",by:pick(/מאת|על פי|מחזה/),director:pick(/^בימוי/)||pick(/בימוי/),cast:[...new Set(cast)].slice(0,6),about:short(paras.slice(0,2).join(" ")),
+  return {kind:"show",theatre:"gesher",title,genre:sub!==title&&!/^(מאת|בימוי)/.test(sub)?sub:"",by:pick(/מאת|על פי|מחזה/),director:pick(/^בימוי/)||pick(/בימוי/),cast:[...new Set(cast)].slice(0,6),about:short(paras.slice(0,2).join(" ")),
     next:nextISO(dates,today),hasDates:dates.length>0,rec,url,image:img,lang:"he"};
 }
 // links to show pages on each theatre's listing page; children's and guest shows left out
