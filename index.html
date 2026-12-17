@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Culture board</title>
-<meta name="description" content="New books and current theatre shows, with covers, cast and real reviews.">
+<meta name="description" content="New books, current theatre shows and museum exhibitions, with real reviews.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Culture">
@@ -92,8 +92,8 @@ input[type=text],input[type=password],select{font:inherit;font-size:16px;padding
 .peg:hover .bk,.peg:focus-visible .bk{box-shadow:0 0 0 3px rgba(167,174,240,.6),0 8px 20px rgba(40,40,90,.35)}
 @media(prefers-reduced-motion:no-preference){.peg.new{animation:swing 1.4s ease-out}@keyframes swing{0%{transform:translateY(-140px) rotate(var(--r))}35%{transform:translateY(0) rotate(calc(var(--r) + 10deg))}60%{transform:rotate(calc(var(--r) - 6deg))}80%{transform:rotate(calc(var(--r) + 3deg))}100%{transform:rotate(var(--r))}}}
 .cast{margin:0;font-size:14px;color:var(--mute)}.cast b{color:var(--ink)}
-.upd{align-items:center;gap:10px;margin:4px 0 12px}.upd[hidden],body:not(.theatre) .upd{display:none}.upd .btn{text-decoration:none}
-body.theatre #prefs,body.theatre .since,body.theatre #msg,body.theatre .note{display:none}
+.upd{align-items:center;gap:10px;margin:4px 0 12px}.upd[hidden],body:not(.alt) .upd{display:none}.upd .btn{text-decoration:none}
+body.alt #prefs,body.alt .since,body.alt #msg,body.alt .note{display:none}
 .card.flash{outline:3px solid var(--acc);outline-offset:2px}
 .empty{text-align:center;padding:50px 16px;color:var(--mute);grid-column:1/-1}
 .empty h2{font-size:34px;color:var(--ink);margin-bottom:8px}
@@ -110,7 +110,7 @@ body.theatre #prefs,body.theatre .since,body.theatre #msg,body.theatre .note{dis
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" aria-selected="true" data-view="books">Books</button>
     <button class="tab" role="tab" aria-selected="false" data-view="theatre">Theatre</button>
-    <button class="tab" role="tab" aria-selected="false" disabled>Exhibitions <small>soon</small></button>
+    <button class="tab" role="tab" aria-selected="false" data-view="exhibitions">Exhibitions</button>
   </div>
 </header>
 <section class="rope" id="rope" aria-label="Want to read" hidden><div class="rope-in" id="ropeIn"></div></section>
@@ -133,7 +133,7 @@ body.theatre #prefs,body.theatre .since,body.theatre #msg,body.theatre .note{dis
   </div>
   <div class="row upd" id="upd" hidden>
     <span>Last updated: <b id="updDate">–</b></span>
-    <span class="hint">Shows update automatically every Thursday.</span>
+    <span class="hint" id="updHint">Shows update automatically every Thursday.</span>
   </div>
   <div id="msg"></div>
   <div class="bar" id="bar" hidden>
@@ -142,6 +142,6 @@ body.theatre #prefs,body.theatre .since,body.theatre #msg,body.theatre .note{dis
   <div class="grid" id="grid"></div>
   <p class="note">Books and reviews are gathered weekly by Claude searching the web; covers and publishers come from Open Library. Quotes link to their source.</p>
 </main>
-<script type="module" src="app.js?v=10"></script>
+<script type="module" src="app.js?v=11"></script>
 </body>
 </html>

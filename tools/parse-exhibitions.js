@@ -36,20 +36,20 @@ function tam(doc,url){
     .filter(t=>t.length>40&&!/^(התערוכה מוצגת ב|התערוכה כוללת עבודות המציגות|["“״])/.test(t));
   // the og:image link is signed and expires within days; the same file is public without the query string
   const image=meta(doc,"og:image").split("?")[0];
-  return {kind:"exhibition",museum:"tam",title,artists:"",curator,about:short(about.join(" ")),start,end,rec:null,url,image,lang:"he"};
+  return {kind:"exhibition",museum:"tam",title,sub:"",curator,about:short(about.join(" ")),start,end,rec:null,url,image,lang:"he"};
 }
 
 // ---------- MUZA, Eretz Israel Museum ----------
 function muzaLinks(doc,base){return [...new Set([...doc.querySelectorAll('a[href*="/exhibitions/"]')].map(a=>abs(a.getAttribute("href"),base).split(/[?#]/)[0]).filter(u=>/\/exhibitions\/[^/]+\/?$/.test(u)))]}
 function muza(doc,url){
   const h1=doc.querySelector("h1");
-  const artists=clean(h1?.querySelector("span")?.textContent);
+  const sub=clean(h1?.querySelector("span")?.textContent); // artist, or a tagline
   const title=clean([...(h1?.childNodes||[])].filter(n=>n.nodeType===3).map(n=>n.textContent).join(" "))||clean(meta(doc,"og:title").split(" - ")[0]);
   const det=label=>[...doc.querySelectorAll("ul.list-details li")].find(li=>letters(li.querySelector("span")?.textContent)===label);
   const val=li=>li?[...li.querySelectorAll(":scope > span")].slice(1).map(s=>s.innerHTML.split(/<br\s*\/?>/i).map(x=>clean(x.replace(/<[^>]+>/g," "))).filter(Boolean).join(", ")).join(" "):"";
   const {start,end}=dateRange(det("תאריכים")?.textContent);
   const about=[...doc.querySelectorAll(".wysiwyg-editor p")].map(p=>clean(p.textContent)).filter(t=>t.length>60);
-  return {kind:"exhibition",museum:"muza",title,artists,curator:val(det("אוצרת")),about:short(about.join(" ")),start,end,rec:null,url,image:meta(doc,"og:image"),lang:"he"};
+  return {kind:"exhibition",museum:"muza",title,sub,curator:val(det("אוצרת")),about:short(about.join(" ")),start,end,rec:null,url,image:meta(doc,"og:image"),lang:"he"};
 }
 
 // ---------- Mishkan Museum of Art, Ein Harod ----------
@@ -63,7 +63,7 @@ function einharodList(doc,url){
     const [artists,title]=clean(a.textContent).split(/\s*\/\/\s*/);
     const blurb=[...col.querySelectorAll("h4 a")].map(x=>clean(x.textContent)).find(t=>t.length>40&&!/לקריאה נוספת/.test(t))||"";
     const img=col.querySelector("img");
-    out.push({kind:"exhibition",museum:"einharod",title:clean(title).replace(/^["״“]|["״”]$/g,"")||clean(artists),artists:title?clean(artists):"",curator:"",about:short(blurb),
+    out.push({kind:"exhibition",museum:"einharod",title:clean(title).replace(/^["״“]|["״”]$/g,"")||clean(artists),sub:title?clean(artists):"",curator:"",about:short(blurb),
       start:season.start,end:season.end,rec:null,url:abs(a.getAttribute("href"),url),image:img?abs(img.getAttribute("src"),url):"",lang:"he"});
   }
   return out;

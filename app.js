@@ -12,12 +12,13 @@ const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return Math.a
 
 // ---------- local storage (this device only) ----------
 const LS="culture-board-v2";const COVERS_V=2;
-let prefs={topics:[],custom:[],langs:["en","he"],saved:{},seen:{},view:"books"};
+let prefs={topics:[],custom:[],langs:["en","he"],saved:{},seen:{},visit:{},view:"books"};
 let coverCache={};
 try{const v=JSON.parse(localStorage.getItem(LS)||"null");if(v){prefs=Object.assign(prefs,v.prefs);coverCache=v.coversV===COVERS_V?(v.covers||{}):{}}}catch(e){}
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify({prefs,covers:coverCache,coversV:COVERS_V}))}catch(e){}};
 let feed={updated:"",items:[]},filter="All",lang="all";
-let shows={updated:"",items:[]},view=prefs.view==="theatre"?"theatre":"books",stage="All";
+let shows={updated:"",items:[]},view=["theatre","exhibitions"].includes(prefs.view)?prefs.view:"books",stage="All",hall="All";
+if(!prefs.visit)prefs.visit={};
 
 // ---------- interests ----------
 const allTopics=()=>[...TOPICS,...prefs.custom];
@@ -93,6 +94,7 @@ async function runExplore(){
 function renderBoard(){
   renderRope();
   if(view==="theatre")return renderTheatre();
+  if(view==="exhibitions")return renderExhibitions();
   const items=mine(),savedList=Object.values(prefs.saved||{});
   $("status").textContent=since?`${items.length} books from ${since} on`:feed.updated?`${items.length} new books for you · updated ${feed.updated}`:"New books, picked for you";
   $("bar").hidden=!items.length&&!savedList.length;
@@ -112,7 +114,7 @@ function renderBoard(){
 // ---------- "want to read" laundry rope ----------
 let lastSaved=null;
 function renderRope(){
-  const th=view==="theatre",list=Object.values((th?prefs.seen:prefs.saved)||{});
+  const th=view!=="books",ex=view==="exhibitions",list=Object.values((ex?prefs.visit:th?prefs.seen:prefs.saved)||{}),kf=ex?exKey:th?showKey:keyOf;
   $("rope").setAttribute("aria-label",th?"Want to see":"Want to read");
   $("rope").hidden=!list.length;if(!list.length)return;
   const box=$("ropeIn"),n=list.length,step=118;
@@ -120,16 +122,16 @@ function renderRope(){
   const W=Math.max(box.clientWidth,n*step+60),sag=Math.min(46,10+n*4);
   const xs=list.map((_,i)=>(i+0.5)*W/n),yAt=x=>14+sag*4*(x/W)*(1-x/W);
   box.innerHTML=`<svg viewBox="0 0 ${W} 236" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 Q ${W/2} ${14+sag*2} ${W} 14"/></svg>`+
-   list.map((b,i)=>{const k=th?showKey(b):keyOf(b),r=(hash(k)%9)-4;
+   list.map((b,i)=>{const k=kf(b),r=(hash(k)%9)-4;
      return `<button class="peg${k===lastSaved?" new":""}" data-peg="${esc(k)}" style="left:${xs[i]}px;top:${yAt(xs[i])-6}px;--r:${r}deg;transform:rotate(${r}deg)" title="${esc(b.title)}"><span class="pin"></span><span class="bk"><span class="cv" style="background:${COLORS[hash(k)%COLORS.length]}" dir="auto">${(th?posterTag(b,b.title):imgTag(b,b.title))||esc(b.title)}</span><span class="tt" dir="auto">${esc(b.title)}</span></span></button>`}).join("")+
    `<h2>${th?"Want to see":"Want to read"}</h2>`;
   lastSaved=null;
 }
 $("ropeIn").addEventListener("click",e=>{
   const p=e.target.closest("[data-peg]");if(!p)return;
-  if(view==="theatre")stage="Saved";else{filter="Saved";lang="all"}
+  if(view==="theatre")stage="Saved";else if(view==="exhibitions")hall="Saved";else{filter="Saved";lang="all"}
   renderBoard();
-  const card=document.querySelector(`[data-save="${CSS.escape(p.dataset.peg)}"],[data-see="${CSS.escape(p.dataset.peg)}"]`)?.closest(".card");
+  const card=document.querySelector(`[data-save="${CSS.escape(p.dataset.peg)}"],[data-see="${CSS.escape(p.dataset.peg)}"],[data-visit="${CSS.escape(p.dataset.peg)}"]`)?.closest(".card");
   if(card){card.scrollIntoView({behavior:"smooth",block:"center"});card.classList.add("flash");setTimeout(()=>card.classList.remove("flash"),1600)}
 });
 let ropeW=0;const ropeRO=new ResizeObserver(()=>{const w=$("rope").clientWidth;if(w&&w!==ropeW){ropeW=w;renderRope()}});ropeRO.observe($("rope"));
@@ -156,6 +158,8 @@ function cardHtml(b){
 }
 $("filters").addEventListener("click",e=>{const g=e.target.closest("[data-lang]");if(g){lang=g.dataset.lang;renderBoard();return}const b=e.target.closest("[data-f]");if(!b)return;filter=b.dataset.f;renderBoard()});
 $("grid").addEventListener("click",e=>{
+  const x=e.target.closest("[data-visit]");
+  if(x){const k=x.dataset.visit,s=prefs.visit;if(s[k])delete s[k];else{const it=exhibits.items.find(i=>exKey(i)===k);if(it){s[k]=it;lastSaved=k}}save();renderBoard();return}
   const v=e.target.closest("[data-see]");
   if(v){const k=v.dataset.see,s=prefs.seen;if(s[k])delete s[k];else{const it=shows.items.find(x=>showKey(x)===k);if(it){s[k]=it;lastSaved=k}}save();renderBoard();return}
   const b=e.target.closest("[data-save]");if(!b)return;const k=b.dataset.save,s=prefs.saved;
@@ -192,7 +196,7 @@ function showCard(s){
 function renderTheatre(){
   const seenList=Object.values(prefs.seen||{});
   $("status").textContent=shows.updated?`${shows.items.length} shows at Habima, Cameri and Gesher`:"Theatre in Tel Aviv";
-  $("bar").hidden=false;$("upd").hidden=false;$("updDate").textContent=shows.updated?fmtDay(shows.updated):"–";
+  $("bar").hidden=false;$("upd").hidden=false;$("updDate").textContent=shows.updated?fmtDay(shows.updated):"–";$("updHint").textContent="Shows update automatically every Thursday.";
   const cats=[["All","All theatres"],...THEATRES];if(seenList.length)cats.push(["Saved",`Want to see (${seenList.length})`]);
   if(!cats.some(c=>c[0]===stage))stage="All";
   $("filters").innerHTML=cats.map(([c,n])=>`<button class="chip" data-stage="${esc(c)}" aria-pressed="${c===stage}">${esc(n)}</button>`).join("");
@@ -206,10 +210,57 @@ async function loadShows(){
   try{const r=await fetch("shows.json",{cache:"no-cache"});if(r.ok){shows=await r.json();if(!Array.isArray(shows.items))shows.items=[]}}catch(e){}
   if(view==="theatre")renderBoard();
 }
+// ---------- exhibitions: exhibitions.json, written weekly by a GitHub Actions job (TAM, MUZA, Ein Harod) plus hand-picked museums ----------
+const MUSEUMS=[["tam","מוזיאון תל אביב"],["muza","מוז\"א"],["einharod","עין חרוד"],["imj","מוזיאון ישראל"],["hma","מוזיאון חיפה"],["ptm","מוזיאון פתח תקווה"]];
+const museumName=m=>(MUSEUMS.find(x=>x[0]===m)||[m,m])[1];
+const exKey=x=>(x.museum+"|"+x.title).toLowerCase();
+const LONG_DAYS=60;
+const isoDay=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+let exhibits={updated:"",items:[]};
+function exCard(x){
+  const k=exKey(x),on=!!prefs.visit[k],rec=x.rec&&x.rec.text?x.rec:null,recUrl=rec&&safeUrl(rec.url),url=safeUrl(x.url),today=isoDay(new Date());
+  const when=[x.start&&x.start>today?`נפתחת ${fmtDate(x.start)}`:"",x.end?`עד ${fmtDate(x.end)}`:"ללא תאריך סיום"].filter(Boolean).join(" · ");
+  return `<article class="card" dir="rtl" lang="he">
+  <div class="head">
+    <div class="cov" style="background:${COLORS[hash(k)%COLORS.length]}">${posterTag(x,x.title)||esc(x.title)}</div>
+    <div>
+      <h3>${esc(x.title)}</h3>
+      ${x.sub?`<div class="au">${esc(x.sub)}</div>`:""}
+      <div class="meta"><span class="tag">${esc(museumName(x.museum))}</span><span>${esc(when)}</span></div>
+      ${x.curator?`<div class="meta"><span>אוצרות: ${esc(x.curator)}</span></div>`:""}
+    </div>
+  </div>
+  ${x.about?`<p class="about">${esc(x.about)}</p>`:""}
+  ${rec?`<blockquote class="rec"><q>${esc(rec.text)}</q><span class="by">${recUrl?`<a href="${esc(recUrl)}" target="_blank" rel="noopener">${esc(rec.by)}</a>`:esc(rec.by)}</span></blockquote>`:`<p class="why"><b>ביקורת:</b> NA</p>`}
+  <div class="acts">
+    <button data-visit="${esc(k)}" class="${on?"on":""}" aria-pressed="${on}">${on?"Saved":"Want to see"}</button>
+    ${url?`<a href="${esc(url)}" target="_blank" rel="noopener">Museum page</a>`:""}
+  </div></article>`;
+}
+function renderExhibitions(){
+  const visitList=Object.values(prefs.visit||{}),now=new Date(),today=isoDay(now),far=isoDay(new Date(now.getTime()+LONG_DAYS*864e5));
+  const running=exhibits.items.filter(x=>!x.end||x.end>=today),long=running.filter(x=>!x.end||x.end>=far),soon=running.filter(x=>x.end&&x.end<far);
+  $("status").textContent=exhibits.updated?`${long.length} exhibitions open for at least 2 more months`:"Museum exhibitions in Israel";
+  $("bar").hidden=false;$("upd").hidden=false;$("updDate").textContent=exhibits.updated?fmtDay(exhibits.updated):"–";$("updHint").textContent="Exhibitions update automatically every Thursday.";
+  const here=new Set(long.map(x=>x.museum));
+  const cats=[["All","All museums"],...MUSEUMS.filter(m=>here.has(m[0]))];
+  if(soon.length)cats.push(["Soon",`Closing soon (${soon.length})`]);
+  if(visitList.length)cats.push(["Saved",`Want to see (${visitList.length})`]);
+  if(!cats.some(c=>c[0]===hall))hall="All";
+  $("filters").innerHTML=cats.map(([c,n])=>`<button class="chip" data-hall="${esc(c)}" aria-pressed="${c===hall}">${esc(n)}</button>`).join("");
+  const list=hall==="Saved"?visitList:hall==="Soon"?soon:hall==="All"?long:long.filter(x=>x.museum===hall);
+  const sorted=[...list].sort((a,b)=>(a.end||"9999").localeCompare(b.end||"9999"));
+  $("grid").innerHTML=sorted.length?sorted.map(exCard).join(""):`<div class="empty"><p>No exhibitions loaded yet.</p></div>`;
+}
+$("filters").addEventListener("click",e=>{const b=e.target.closest("[data-hall]");if(!b)return;hall=b.dataset.hall;renderBoard()});
+async function loadExhibits(){
+  try{const r=await fetch("exhibitions.json",{cache:"no-cache"});if(r.ok){exhibits=await r.json();if(!Array.isArray(exhibits.items))exhibits.items=[]}}catch(e){}
+  if(view==="exhibitions")renderBoard();
+}
 function setView(v){
   view=v;prefs.view=v;save();
   document.querySelectorAll("[data-view]").forEach(t=>t.setAttribute("aria-selected",String(t.dataset.view===v)));
-  document.body.classList.toggle("theatre",v==="theatre");$("upd").hidden=v!=="theatre";
+  document.body.classList.toggle("alt",v!=="books");$("upd").hidden=v==="books";
   renderBoard();
 }
 document.querySelectorAll("[data-view]").forEach(t=>t.addEventListener("click",()=>setView(t.dataset.view)));
@@ -252,8 +303,8 @@ async function lookup(b){
 // ---------- start ----------
 async function start(){
   renderPrefs();
-  loadShows();
-  if(view==="theatre"){setView("theatre")}
+  loadShows();loadExhibits();
+  if(view!=="books"){setView(view)}
   if(!prefs.topics.length)$("prefs").open=true;
   msg(`<div class="ptxt"><span id="ptxt">Loading this week's books…</span></div><div class="prog" role="progressbar" aria-label="Loading books" aria-valuemin="0" aria-valuemax="100"><i id="pbar"></i></div>`);
   const bar=p=>{const b=$("pbar");if(b){b.style.width=p+"%";b.parentElement.setAttribute("aria-valuenow",Math.round(p))}};
@@ -262,7 +313,7 @@ async function start(){
     const r=await fetch("books.json",{cache:"no-cache"});
     if(!r.ok)throw new Error(r.status);
     feed=await r.json();if(!Array.isArray(feed.items))feed.items=[];
-  }catch(e){if(view!=="theatre")msg("Couldn't load this week's books. Check the internet connection and reopen the app.",true);renderBoard();return}
+  }catch(e){if(view==="books")msg("Couldn't load this week's books. Check the internet connection and reopen the app.",true);renderBoard();return}
   bar(30);renderBoard();
   const todo=feed.items.filter(b=>!coverCache[keyOf(b)]);
   let done=0;const p=$("ptxt");if(p&&todo.length)p.textContent="Fetching covers…";
