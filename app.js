@@ -71,13 +71,13 @@ let lastSaved=null;
 function renderRope(){
   const list=Object.values(prefs.saved||{});
   $("rope").hidden=!list.length;if(!list.length)return;
-  const box=$("ropeIn"),n=list.length,step=104;
+  const box=$("ropeIn"),n=list.length,step=118;
   box.style.minWidth=Math.max(n*step+60,0)+"px";
   const W=Math.max(box.clientWidth,n*step+60),sag=Math.min(46,10+n*4);
   const xs=list.map((_,i)=>(i+0.5)*W/n),yAt=x=>14+sag*4*(x/W)*(1-x/W);
-  box.innerHTML=`<svg viewBox="0 0 ${W} 172" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 Q ${W/2} ${14+sag*2} ${W} 14"/></svg>`+
+  box.innerHTML=`<svg viewBox="0 0 ${W} 236" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 Q ${W/2} ${14+sag*2} ${W} 14"/></svg>`+
    list.map((b,i)=>{const k=keyOf(b),c=coverCache[k]||{},cover=safeUrl(c.cover||b.cover),r=(hash(k)%9)-4;
-     return `<button class="peg${k===lastSaved?" new":""}" data-peg="${esc(k)}" style="left:${xs[i]}px;top:${yAt(xs[i])-6}px;--r:${r}deg;transform:rotate(${r}deg)" title="${esc(b.title)}"><span class="pin"></span><span class="bk" style="background:${COLORS[hash(k)%COLORS.length]}" dir="auto">${cover?`<img src="${esc(cover)}" alt="${esc(b.title)}" referrerpolicy="no-referrer">`:esc(b.title)}</span></button>`}).join("")+
+     return `<button class="peg${k===lastSaved?" new":""}" data-peg="${esc(k)}" style="left:${xs[i]}px;top:${yAt(xs[i])-6}px;--r:${r}deg;transform:rotate(${r}deg)" title="${esc(b.title)}"><span class="pin"></span><span class="bk"><span class="cv" style="background:${COLORS[hash(k)%COLORS.length]}" dir="auto">${cover?`<img src="${esc(cover)}" alt="${esc(b.title)}" referrerpolicy="no-referrer">`:esc(b.title)}</span><span class="tt" dir="auto">${esc(b.title)}</span></span></button>`}).join("")+
    `<h2>Want to read</h2>`;
   lastSaved=null;
 }
