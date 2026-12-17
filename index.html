@@ -74,6 +74,19 @@ input[type=text],input[type=password],select{font:inherit;font-size:16px;padding
 .acts{display:flex;gap:8px;margin-top:auto;padding-top:4px;flex-wrap:wrap}
 .acts a,.acts button{font-size:14px;min-height:40px;display:inline-flex;align-items:center;padding:6px 12px;border-radius:9px;border:1.5px solid var(--line);color:var(--ink);background:transparent;text-decoration:none}
 .acts .on{background:var(--acc);border-color:var(--acc);color:#fff}
+.rope{position:relative;overflow-x:auto;overflow-y:hidden;background:var(--bg);border-bottom:1px solid var(--line)}
+.rope-in{position:relative;height:172px;margin:0 auto;max-width:1240px}
+.rope svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.rope path{fill:none;stroke:light-dark(#8a8a99,#6d6d88);stroke-width:2}
+.rope h2{position:absolute;right:16px;bottom:6px;font-size:18px;margin:0;color:var(--mute);pointer-events:none}
+.peg{position:absolute;width:84px;margin-left:-42px;transform-origin:50% 0;border:0;background:none;padding:0;cursor:pointer}
+.peg .pin{position:absolute;left:50%;top:-6px;width:12px;height:28px;margin-left:-6px;border-radius:3px;background:linear-gradient(90deg,#c9c9d2,#f4f4f8 45%,#a9a9b6);box-shadow:0 1px 2px rgba(0,0,0,.35);z-index:2}
+.peg .pin::after{content:"";position:absolute;left:1px;right:1px;top:13px;height:2px;background:#8a8a99}
+.peg .bk{display:block;width:84px;aspect-ratio:2/3;margin-top:8px;border-radius:5px;overflow:hidden;background:#1f3fbf;color:#fff;font:15px/1.05 "Instrument Serif",Georgia,serif;padding:6px;text-align:start;box-shadow:0 6px 14px rgba(0,0,0,.28)}
+.peg .bk img{display:block;width:calc(100% + 12px);height:calc(100% + 12px);margin:-6px;object-fit:cover}
+.peg:hover .bk,.peg:focus-visible .bk{box-shadow:0 8px 20px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:no-preference){.peg.new{animation:swing 1.4s ease-out}@keyframes swing{0%{transform:translateY(-140px) rotate(var(--r))}35%{transform:translateY(0) rotate(calc(var(--r) + 10deg))}60%{transform:rotate(calc(var(--r) - 6deg))}80%{transform:rotate(calc(var(--r) + 3deg))}100%{transform:rotate(var(--r))}}}
+.card.flash{outline:3px solid var(--acc);outline-offset:2px}
 .empty{text-align:center;padding:50px 16px;color:var(--mute);grid-column:1/-1}
 .empty h2{font-size:34px;color:var(--ink);margin-bottom:8px}
 .note{font-size:13px;color:var(--mute);margin-top:26px}
@@ -92,6 +105,7 @@ input[type=text],input[type=password],select{font:inherit;font-size:16px;padding
     <button class="tab" role="tab" aria-selected="false" disabled>Exhibitions <small>soon</small></button>
   </div>
 </header>
+<section class="rope" id="rope" aria-label="Want to read" hidden><div class="rope-in" id="ropeIn"></div></section>
 <main>
   <details class="panel" id="prefs">
     <summary>Your interests</summary>
