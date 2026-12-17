@@ -9,6 +9,7 @@ on:
   pull_request:
     paths:
       - "tools/*exhibitions*.js"
+      - "tools/common.js"
       - ".github/workflows/update-exhibitions.yml"
 permissions:
   contents: write
@@ -23,7 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm i --no-save --no-package-lock linkedom
+      - run: npm i --no-save --no-package-lock linkedom@0.18.15
       - if: github.event_name == 'pull_request'
         run: node tools/update-exhibitions.js --dry
       - if: github.event_name != 'pull_request'
