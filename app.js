@@ -55,6 +55,7 @@ const mine=()=>(since?explore.items:feed.items).filter(b=>prefs.topics.includes(
 const SUBJECT={"Literary fiction":'subject:"literary fiction"',"Thrillers & crime":"subject:thriller","Science fiction":'subject:"science fiction"',"Fantasy":"subject:fantasy","Historical fiction":'subject:"historical fiction"',"Romance":"subject:romance","Biography & memoir":"subject:biography","History":"subject:history -subject:fiction","Science":'subject:"popular science"',"Psychology":"subject:psychology","Philosophy":"subject:philosophy","Politics & society":"subject:politics","Business":"subject:business","Art & design":"subject:art -subject:fiction","Poetry":"subject:poetry","Food & cooking":"subject:cooking","Travel":"subject:travel -subject:fiction","Israeli literature":"subject:israel","Young adult":'subject:"young adult fiction"'};
 let since=0,explore={key:"",items:[]},exploreRun=0;
 const thisYear=new Date().getFullYear();
+const HEB=/[\u0590-\u05FF]/;
 $("since").innerHTML=`<option value="0">New this season (weekly list with reviews)</option>`+Array.from({length:27},(_,i)=>thisYear-i).map(y=>`<option value="${y}">From ${y} on</option>`).join("");
 function sinceHint(){$("sinceHint").textContent=since?"Searched live in Open Library, newest first. Reviews show Open Library reader ratings where they exist.":""}
 $("since").onchange=()=>{since=+$("since").value;prefs.since=since;save();sinceHint();since?runExplore():(msg(""),renderBoard())};
@@ -69,14 +70,16 @@ async function runExplore(){
   const one=async([topic,l])=>{
     try{
       const q=`${SUBJECT[topic]||'subject:"'+topic+'"'} language:${l==="he"?"heb":"eng"} first_publish_year:[${since} TO ${thisYear}]`;
-      const u="https://openlibrary.org/search.json?sort=rating&limit=8&fields=key,title,subtitle,author_name,first_publish_year,publisher,cover_i,isbn,ratings_average,ratings_count&q="+encodeURIComponent(q);
+      const u=`https://openlibrary.org/search.json?sort=rating&limit=${l==="he"?40:12}&fields=key,title,subtitle,author_name,first_publish_year,publisher,cover_i,isbn,ratings_average,ratings_count&q=`+encodeURIComponent(q);
       const r=await fetch(u);if(!r.ok)return;
-      const docs=((await r.json()).docs||[]).filter(v=>v.title&&v.cover_i).slice(0,6);
+      // Open Library's language:heb matches works with any Hebrew edition, so many come back with English titles.
+      // Keep only titles written in the chosen language's script.
+      const docs=((await r.json()).docs||[]).filter(v=>v.title&&(l==="he"?HEB.test(v.title):!HEB.test(v.title)&&v.cover_i)).slice(0,6);
       for(const v of docs){
         const url="https://openlibrary.org"+v.key;
         const b={kind:"book",title:v.subtitle&&v.title.length<30?v.title+": "+v.subtitle:v.title,author:(v.author_name||["Unknown"]).slice(0,2).join(", "),
-          publisher:(v.publisher||[])[0]||"",isbn:(v.isbn||[]).find(x=>x.length===13)||"",published:String(v.first_publish_year||""),lang:l,interest:topic,
-          about:"",url,cover:olCover(v.cover_i),
+          publisher:(v.publisher||[])[0]||"",isbn:l==="he"?"":(v.isbn||[]).find(x=>x.length===13)||"",published:String(v.first_publish_year||""),lang:l,interest:topic,
+          about:"",url,cover:v.cover_i?olCover(v.cover_i):"",
           rec:v.ratings_count&&v.ratings_average?{text:`${v.ratings_average.toFixed(1)} out of 5 from ${v.ratings_count} reader rating${v.ratings_count>1?"s":""}`,by:"Open Library readers",url}:null};
         const k=keyOf(b);if(!found.has(k))found.set(k,b);
       }
