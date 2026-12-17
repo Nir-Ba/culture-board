@@ -14,6 +14,7 @@ const SOURCES = [
   { theatre: "gesher", list: "https://www.gesher-theatre.co.il/he/repertoire/a/main/", links: P.gesherLinks, parse: P.gesher },
 ];
 const key = s => (s.theatre + "|" + s.title).toLowerCase();
+const urlKey = u => { try { return decodeURI(u).toLowerCase().replace(/\/$/, ""); } catch (e) { return u.toLowerCase(); } };
 const today = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Jerusalem" }));
 const isoToday = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
 
@@ -55,7 +56,7 @@ function merge(fresh, old) {
   return {
     ...fresh,
     genre: pick("genre"), by: pick("by"), director: pick("director"), cast: pick("cast"), about: pick("about"),
-    rec: old.rec && (!old.rec.via || !fresh.rec) ? old.rec : fresh.rec || old.rec || null,
+    rec: old.rec || fresh.rec || null, // a review already on the board stays
     image: fresh.image || old.image,
   };
 }
@@ -63,6 +64,7 @@ function merge(fresh, old) {
 (async () => {
   const prev = JSON.parse(fs.readFileSync(FILE, "utf8"));
   const oldBy = new Map(prev.items.map(s => [key(s), s]));
+  const oldByUrl = new Map(prev.items.map(s => [urlKey(s.url), s]));
   const items = [];
   const report = [];
   for (const src of SOURCES) {
@@ -77,11 +79,13 @@ function merge(fresh, old) {
     const seen = new Set();
     let added = 0;
     for (const f of fresh) {
+      const old = oldBy.get(key(f)) || oldByUrl.get(urlKey(f.url));
+      if (old) f.title = old.title; // same page, keep the title it already had
       const k = key(f);
       if (seen.has(k)) continue;
       seen.add(k);
-      if (!oldBy.has(k)) added++;
-      const { hasDates, ...clean } = merge(f, oldBy.get(k));
+      if (!old) added++;
+      const { hasDates, ...clean } = merge(f, old);
       items.push(clean);
     }
     report.push(`${src.theatre}: ${seen.size} shows (${added} new)`);
