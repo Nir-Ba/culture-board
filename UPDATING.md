@@ -46,3 +46,27 @@ It runs `tools/update-shows.js` (no API key, uses the automatic GitHub token). I
 and writes `shows.json` with today's date in `updated`. Credits, text and reviews already in `shows.json` are kept;
 new shows get the review quoted on the theatre's own page, or "ביקורת: NA" (Habima pages have none). If a site can't be
 read, its shows from the last update are kept. Parsers: `tools/parse-shows.js` (works in Node with linkedom and in a browser).
+
+# exhibitions.json (Exhibitions tab)
+
+`exhibitions.json` is `{"updated":"YYYY-MM-DD","items":[...]}`; one item per exhibition currently open:
+
+```json
+{"kind":"exhibition","museum":"tam|muza|einharod|imj|hma|ptm","title":"","sub":"artist or tagline, or empty","curator":"",
+ "about":"1-2 sentences in Hebrew","start":"YYYY-MM-DD","end":"YYYY-MM-DD, or empty if the museum gives no closing date",
+ "rec":{"text":"exact quote","by":"critic, outlet","url":"https://...","via":""} or null,
+ "url":"https://... the exhibition page on the museum site","image":"https://... or empty","lang":"he"}
+```
+
+The app shows by default exhibitions that close at least 60 days from today (or have no closing date), sorted by closing date;
+the rest are under "Closing soon". Saved exhibitions sit on the "Want to see" rope.
+
+## Weekly exhibitions update
+`.github/workflows/update-exhibitions.yml` runs every Thursday at 03:41 UTC (and by hand from the Actions tab).
+`tools/update-exhibitions.js` re-reads the Tel Aviv Museum of Art (its JSON API `api/v2/he/exhibitions/filter`), MUZA and Mishkan Ein Harod,
+adds new exhibitions and drops closed ones. Subtitles, curators, descriptions and reviews already in the file are kept (matched by page URL).
+Israel Museum, Haifa Museum and Petach Tikva Museum items were added by hand and are kept until they close.
+If a site can't be read, its items from the last update are kept. Parsers: `tools/parse-exhibitions.js` (Node with linkedom, or a browser).
+Notes: TAM `og:image` links are signed and expire in days, so the parser strips the query string (the plain URL works).
+TAM labels write "אוצרוּת" with the presentation-form letter U+FB35, so labels are matched on bare Hebrew letters.
+Reviews: never invent a quote, critic or URL; new items get `rec: null` (the app shows "ביקורת: NA") until a real review is added by hand.
