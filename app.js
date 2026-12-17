@@ -118,11 +118,10 @@ function renderRope(){
   const xs=list.map((_,i)=>(i+0.5)*W/n),yAt=x=>14+sag*4*(x/W)*(1-x/W);
   box.innerHTML=`<svg viewBox="0 0 ${W} 236" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 Q ${W/2} ${14+sag*2} ${W} 14"/></svg>`+
    list.map((b,i)=>{const k=keyOf(b),c=coverCache[k]||{},cover=safeUrl(c.cover||b.cover),r=(hash(k)%9)-4;
-     return `<button class="peg${k===lastSaved?" new":""}" data-peg="${esc(k)}" style="left:${xs[i]}px;top:${yAt(xs[i])-6}px;--r:${r}deg;transform:rotate(${r}deg)" title="${esc(b.title)}"><span class="pin"></span><span class="bk"><span class="cv" style="background:${COLORS[hash(k)%COLORS.length]}" dir="auto">${cover?`<img src="${esc(cover)}" alt="${esc(b.title)}" referrerpolicy="no-referrer">`:esc(b.title)}</span><span class="tt" dir="auto">${esc(b.title)}</span></span></button>`}).join("")+
+     return `<button class="peg${k===lastSaved?" new":""}" data-peg="${esc(k)}" style="left:${xs[i]}px;top:${yAt(xs[i])-6}px;--r:${r}deg;transform:rotate(${r}deg)" title="${esc(b.title)}"><span class="pin"></span><span class="bk"><span class="cv" style="background:${COLORS[hash(k)%COLORS.length]}" dir="auto">${imgTag(b,b.title)||esc(b.title)}</span><span class="tt" dir="auto">${esc(b.title)}</span></span></button>`}).join("")+
    `<h2>Want to read</h2>`;
   lastSaved=null;
 }
-$("ropeIn").addEventListener("error",e=>{const img=e.target;if(img.tagName==="IMG")img.parentElement.textContent=img.alt},true);
 $("ropeIn").addEventListener("click",e=>{
   const p=e.target.closest("[data-peg]");if(!p)return;
   filter="Saved";lang="all";renderBoard();
@@ -137,7 +136,7 @@ function cardHtml(b){
   const rec=b.rec&&b.rec.text?b.rec:null,recUrl=rec&&safeUrl(rec.url),url=safeUrl(b.url);
   return `<article class="card">
   <div class="head">
-    <div class="cov" style="background:${col}" dir="auto">${cover?`<img src="${esc(cover)}" alt="Cover of ${esc(b.title)}" loading="lazy" referrerpolicy="no-referrer">`:esc(b.title)}</div>
+    <div class="cov" style="background:${col}" dir="auto">${imgTag(b,"Cover of "+b.title)||esc(b.title)}</div>
     <div>
       <h3 dir="auto">${esc(b.title)}</h3>
       <div class="au" dir="auto">${esc(b.author)}</div>
@@ -151,8 +150,6 @@ function cardHtml(b){
     ${url?`<a href="${esc(url)}" target="_blank" rel="noopener">Book page</a>`:""}
   </div></article>`;
 }
-// a cover that fails to load falls back to the coloured title card
-$("grid").addEventListener("error",e=>{const img=e.target;if(img.tagName!=="IMG")return;img.parentElement.textContent=img.alt.replace(/^Cover of /,"")},true);
 $("filters").addEventListener("click",e=>{const g=e.target.closest("[data-lang]");if(g){lang=g.dataset.lang;renderBoard();return}const b=e.target.closest("[data-f]");if(!b)return;filter=b.dataset.f;renderBoard()});
 $("grid").addEventListener("click",e=>{
   const b=e.target.closest("[data-save]");if(!b)return;const k=b.dataset.save,s=prefs.saved;
@@ -163,21 +160,35 @@ $("grid").addEventListener("click",e=>{
 // ---------- covers + publisher: Google Books, then Open Library ----------
 const OL="https://openlibrary.org/search.json?limit=1&fields=cover_i,publisher,isbn&";
 const olCover=id=>`https://covers.openlibrary.org/b/id/${id}-M.jpg`;
+const isbn10=i=>{const b=i.slice(3,12);let t=0;for(let k=0;k<9;k++)t+=(10-k)*+b[k];const c=(11-t%11)%11;return b+(c===10?"X":c)};
+// cover image candidates, best first; the <img> moves to the next one if an image is missing
+function coverList(b){
+  const c=coverCache[keyOf(b)]||{},out=[],isbn=String(b.isbn||c.isbn||"").replace(/[^0-9X]/gi,"");
+  if(/^978\d{10}$/.test(isbn))out.push(`https://images-na.ssl-images-amazon.com/images/P/${isbn10(isbn)}.01.L.jpg`);
+  if(isbn.length===13)out.push(`https://books.google.com/books/content?vid=ISBN${isbn}&printsec=frontcover&img=1&zoom=1`);
+  for(const u of [c.cover,b.cover])if(safeUrl(u)&&!out.includes(u))out.push(u);
+  return out;
+}
+function imgTag(b,alt){
+  const l=coverList(b);if(!l.length)return "";
+  return `<img src="${esc(l[0])}" data-alts="${esc(JSON.stringify(l.slice(1)))}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer">`;
+}
+function nextCover(img){
+  let alts=[];try{alts=JSON.parse(img.dataset.alts||"[]")}catch(e){}
+  if(alts.length){img.dataset.alts=JSON.stringify(alts.slice(1));img.src=alts[0]}
+  else img.parentElement.textContent=img.dataset.title||img.alt.replace(/^Cover of /,"");
+}
+// Amazon answers a missing cover with a 1x1 image instead of an error
+document.addEventListener("load",e=>{const i=e.target;if(i.tagName==="IMG"&&i.dataset.alts!==undefined&&i.naturalWidth<10)nextCover(i)},true);
+document.addEventListener("error",e=>{const i=e.target;if(i.tagName==="IMG"&&i.dataset.alts!==undefined)nextCover(i)},true);
 async function lookup(b){
-  const k=keyOf(b);if(coverCache[k]&&coverCache[k].cover)return;
+  const k=keyOf(b);if(b.isbn||(coverCache[k]&&coverCache[k].cover))return;
   const out={};
-  const tries=[];
-  if(b.isbn)tries.push("isbn="+encodeURIComponent(b.isbn));
-  tries.push("title="+encodeURIComponent(b.title)+"&author="+encodeURIComponent(String(b.author).split(",")[0]));
-  for(const q of tries){
-    try{
-      const r=await fetch(OL+q);if(!r.ok)continue;
-      const d=(await r.json()).docs||[],v=d[0];
-      if(v&&v.cover_i){out.cover=olCover(v.cover_i);if(v.publisher&&v.publisher[0])out.publisher=v.publisher[0];break}
-    }catch(e){}
-  }
-  if(!out.cover&&b.isbn)out.cover=`https://covers.openlibrary.org/b/isbn/${encodeURIComponent(b.isbn)}-M.jpg?default=false`;
-  if(!out.cover&&safeUrl(b.cover))out.cover=b.cover;
+  try{
+    const r=await fetch(OL+"title="+encodeURIComponent(b.title)+"&author="+encodeURIComponent(String(b.author).split(",")[0]));
+    if(r.ok){const v=((await r.json()).docs||[])[0];
+      if(v){if(v.cover_i)out.cover=olCover(v.cover_i);if(v.publisher&&v.publisher[0])out.publisher=v.publisher[0];out.isbn=(v.isbn||[]).find(x=>/^978/.test(x))||""}}
+  }catch(e){}
   coverCache[k]=out;
 }
 
