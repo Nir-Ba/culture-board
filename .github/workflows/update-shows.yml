@@ -1,7 +1,9 @@
-# The "Update shows" button in the app opens this workflow. Tap "Run workflow" to refresh shows.json.
+# Refreshes shows.json every Thursday morning (Israel time). It can also be run by hand from the Actions tab.
 # No API keys: it reads the public Habima, Cameri and Gesher websites and commits shows.json.
 name: Update shows
 on:
+  schedule:
+    - cron: "23 3 * * 4"
   workflow_dispatch:
 permissions:
   contents: write

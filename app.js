@@ -202,7 +202,6 @@ function renderTheatre(){
 }
 $("filters").addEventListener("click",e=>{const b=e.target.closest("[data-stage]");if(!b)return;stage=b.dataset.stage;renderBoard()});
 function fmtDay(iso){const d=new Date(iso+"T12:00:00");return isNaN(d)?iso:d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
-$("reloadBtn").addEventListener("click",async()=>{const b=$("reloadBtn"),was=shows.updated;b.disabled=true;b.textContent="Checking…";await loadShows();b.disabled=false;b.textContent=shows.updated!==was?"Updated":"Reload";if(shows.updated===was)$("updDate").textContent=fmtDay(shows.updated)+" (no newer list yet)"});
 async function loadShows(){
   try{const r=await fetch("shows.json",{cache:"no-cache"});if(r.ok){shows=await r.json();if(!Array.isArray(shows.items))shows.items=[]}}catch(e){}
   if(view==="theatre")renderBoard();
