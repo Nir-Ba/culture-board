@@ -97,7 +97,7 @@ const running = e => !e.end || e.end >= today;
       if (seen.has(k)) continue;
       seen.add(k);
       const old = oldByUrl.get(k);
-      if (!old) added++;
+      if (!old) { added++; console.log(`  new: ${f.title} (until ${f.end})`); }
       items.push(merge(f, old));
     }
     report.push(`${museum}: ${seen.size} running (${added} new)`);
