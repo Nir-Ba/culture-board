@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-24",
  "items": [
   {
    "kind": "exhibition",
@@ -18,6 +18,20 @@
    },
    "url": "https://www.tamuseum.org.il/he/exhibition/alex-levac-black-box/",
    "image": "https://storage.googleapis.com/tama-static/images/Alex-Levac_Event-1.2e16d0ba.fill-1200x630.jpg",
+   "lang": "he"
+  },
+  {
+   "kind": "exhibition",
+   "museum": "tam",
+   "title": "נומה בר: מצד שני",
+   "sub": "",
+   "curator": "יובל סער",
+   "about": "מדי יום מתפרסם במקום כלשהו בעולם איור של נומה בר. ב־25 השנים האחרונות כיכבו עבודותיו על שערי עיתונים ומגזינים מובילים, בהם הניו יורקר, הגרדיאן, הניו יורק טיימס, האקונומיסט וטיים אאוט.",
+   "start": "2026-08-05",
+   "end": "2027-02-13",
+   "rec": null,
+   "url": "https://www.tamuseum.org.il/he/exhibition/noma-bar-look-again/",
+   "image": "https://storage.googleapis.com/tama-static/images/1.2e16d0ba.fill-1200x630.jpg",
    "lang": "he"
   },
   {
@@ -60,6 +74,34 @@
    "rec": null,
    "url": "https://www.tamuseum.org.il/he/exhibition/moment-birth-120-years-bezalel-arts-craft-school/",
    "image": "https://storage.googleapis.com/tama-static/images/120-Years-of-Bezalel_Main.2e16d0ba.fill-1200x630.jpg",
+   "lang": "he"
+  },
+  {
+   "kind": "exhibition",
+   "museum": "tam",
+   "title": "טום וסלמן: בגדול / מאוסף מרי וחוזה מוגרבי",
+   "sub": "",
+   "curator": "שחר מולכו",
+   "about": "טום וֶסֶלמן (2004–1931) , מדמויות המפתח של הפופ־ארט האמריקאי בשנות ה־60, יצר דימויים נועזים וישירים כמו התרבות שהם שיקפו. באמצעות תיאורי טבע דומם ועירום – מקוטעים, שטוחים ומונומנטליים – הוא דמיין מחדש את מסורת הציור בעידן רווי בפרסום ובמופעי מדיה.",
+   "start": "2026-06-11",
+   "end": "2026-12-26",
+   "rec": null,
+   "url": "https://www.tamuseum.org.il/he/exhibition/tom-wesselmann-all-out-marie-and-jose-mugrabi-collection/",
+   "image": "https://storage.googleapis.com/tama-static/images/Wesselmann_Main.2e16d0ba.fill-1200x630.jpg",
+   "lang": "he"
+  },
+  {
+   "kind": "exhibition",
+   "museum": "tam",
+   "title": "חזון העצמות החדשות: דמיונות וחזיונות יהודיים אחרי 1940",
+   "sub": "",
+   "curator": "אורי דרומר",
+   "about": "התערוכה מבקשת להרחיב את המבט על האמנות שנוצרה לאחר מלחמת העולם השנייה ולהצביע על תופעה שטרם זכתה להתייחסות מעמיקה: אמנים בעלי זיקה ליהדות שחוו את מוראות המלחמה והשואה בשנותיהם המעצבות, ושבעבודתם קיים מרכיב חזיוני הנושא עקבות של טראומה אישית ושל מציאות שבורה.",
+   "start": "2026-05-28",
+   "end": "2027-01-16",
+   "rec": null,
+   "url": "https://www.tamuseum.org.il/he/exhibition/vision-new-bones-jewish-imaginations-after-1940/",
+   "image": "https://storage.googleapis.com/tama-static/images/Michail-Grobman.2e16d0ba.fill-1200x630.jpg",
    "lang": "he"
   },
   {
