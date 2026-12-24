@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-24",
  "items": [
   {
    "kind": "book",
-   "title": "Partita",
-   "author": "Barbara Kingsolver",
-   "publisher": "Harper",
-   "isbn": "9780063577541",
-   "published": "2026-10-06",
+   "title": "Fabrications",
+   "author": "Zachary Mason",
+   "publisher": "Grove Press",
+   "isbn": "9780802168665",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "Literary fiction",
-   "about": "Livia Cable has made peace with a modest farm-country life until a call from an old lover, met decades ago at a music conservatory, pulls her back into the past.",
+   "about": "Linked cautionary tales told in the second person imagine a near future in which artificial intelligence has worked its way into everything. In one, a 68-year-old hedge fund manager in the Cayman Islands faces what the technology has made possible.",
    "rec": {
-    "text": "It drags in the middle",
-    "by": "Greg Londe, The Irish Times",
-    "url": "https://www.irishtimes.com/culture/books/review/2026/10/21/partita-by-barbara-kingsolver-what-keeps-people-from-their-birthright-in-beauty"
+    "text": "a chillingly effective collection of second-person stories",
+    "by": "Shelf Awareness",
+    "url": "https://www.shelf-awareness.com/readers/2026-12-11/fabrications.html"
    },
-   "url": "https://www.barbarakingsolver.com/books/partita",
+   "url": "https://groveatlantic.com/book/fabrications",
    "cover": ""
   },
   {
@@ -75,38 +75,38 @@
   },
   {
    "kind": "book",
-   "title": "A Wall Is Also a Road",
-   "author": "Annalee Newitz",
-   "publisher": "Tor Books",
-   "isbn": "9781250228031",
-   "published": "2026-10-06",
+   "title": "Fetal Position",
+   "author": "Carolyn Huynh",
+   "publisher": "Atria Books",
+   "isbn": "9781668094396",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "Science fiction",
-   "about": "Gardenpath, a slime-mold graduate student from an ancient interstellar civilization, studies a remote planet and finds unexpected life, language and culture.",
+   "about": "Burned-out Lena Do joins Hatch, a startup that offers women a home, security and a robot in exchange for motherhood. Then women start disappearing, and she begins to remember the truth about her own mother.",
    "rec": {
-    "text": "It's a very strange combination, but it works.",
-    "by": "Gary K. Wolfe, Locus",
-    "url": "https://locusmag.com/review/a-wall-is-also-a-road-by-annalee-newitz-review-by-gary-k-wolfe"
+    "text": "this is an ambitious and clever novel that doesn't always succeed in the execution",
+    "by": "Sarah Rachel Egelman, Bookreporter",
+    "url": "https://www.bookreporter.com/reviews/fetal-position"
    },
-   "url": "https://us.macmillan.com/books/9781250228031/awallisalsoaroad",
+   "url": "https://www.simonandschuster.com/books/Fetal-Position/Carolyn-Huynh/9781668094396",
    "cover": ""
   },
   {
    "kind": "book",
-   "title": "The Strangers",
-   "author": "Naomi Alderman",
-   "publisher": "Little, Brown",
-   "isbn": "9780316594790",
-   "published": "2026-09-22",
+   "title": "Line of Descent",
+   "author": "Adam Oyebanji",
+   "publisher": "DAW",
+   "isbn": "9780756420222",
+   "published": "2026-11-17",
    "lang": "en",
    "interest": "Science fiction",
-   "about": "A writer mourning her mother sees a wildlife camera capture a strange creature, and a new species forces humans to rethink sharing the planet.",
+   "about": "A century into its voyage to Tau Ceti, the generation ship Archimedes is shaken when a junior officer claims to have been abducted and released with no memory of it. Officer Faisal Vasconcelos investigates, and exposes deep cracks in the ship's society.",
    "rec": {
-    "text": "It is easily the strangest first-contact story I've read",
-    "by": "Emily H. Wilson, New Scientist",
-    "url": "https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant"
+    "text": "Oyebanji's handling of the scenario is deft, meticulous and colorful",
+    "by": "Paul Di Filippo, Locus",
+    "url": "https://locusmag.com/review/line-of-descent-by-adam-oyebanji-review-by-paul-di-filippo"
    },
-   "url": "https://www.hachettebookgroup.com/titles/naomi-alderman/the-strangers/9780316594790",
+   "url": "https://www.penguinrandomhouse.ca/books/827534/line-of-descent-by-adam-oyebanji/9780756420222",
    "cover": ""
   },
   {
@@ -137,7 +137,11 @@
    "lang": "en",
    "interest": "Fantasy",
    "about": "The sequel to The Last Vigilant: Enelda Drake and her guard Hawley face a noble strangled inside a vault locked from within.",
-   "rec": null,
+   "rec": {
+    "text": "The Shadow Queen is a solid sequel that expands the world and raises the stakes",
+    "by": "Kevin's Corner, reader review, Fable",
+    "url": "https://fable.co/book/the-shadow-queen-by-mark-a-latham-9780316574488"
+   },
    "url": "https://www.hachettebookgroup.com/titles/mark-a-latham/the-shadow-queen/9780316574471",
    "cover": ""
   },
@@ -179,20 +183,20 @@
   },
   {
    "kind": "book",
-   "title": "Free Falling",
-   "author": "Lyla Sage",
-   "publisher": "Dial Press",
-   "isbn": "9780593977798",
-   "published": "2026-09-22",
+   "title": "In Every Future, It's Us",
+   "author": "Katie Naymon",
+   "publisher": "Berkley",
+   "isbn": "9798217189946",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "Romance",
-   "about": "Clarke, who can hear ghosts, fakes a relationship with her childhood crush Leith as secrets about his inheritance surface.",
+   "about": "Every New Year's Eve, best friends Florence and Tom write secret predictions about each other's year ahead. After a letter ends in a year of silence, they have to plan their families' party together.",
    "rec": {
-    "text": "such a cozy, atmospheric small-town romance with a paranormal twist.",
-    "by": "Harlequin Junkie",
-    "url": "https://harlequinjunkie.com/review-free-falling-by-lyla-sage"
+    "text": "A triumphant sophomore novel with a burn that's slow and oh, so worth it.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/katie-naymon/in-every-future-its-us"
    },
-   "url": "https://harlequinjunkie.com/review-free-falling-by-lyla-sage",
+   "url": "https://www.penguinrandomhouse.com/books/811630/in-every-future-its-us-by-katie-naymon",
    "cover": ""
   },
   {
@@ -215,20 +219,20 @@
   },
   {
    "kind": "book",
-   "title": "Fictional Selves",
-   "author": "Kyle MacLachlan",
-   "publisher": "Crown",
-   "isbn": "9798217086320",
-   "published": "2026-09-29",
+   "title": "The Blue Hours",
+   "author": "Stephanie Krzywonos",
+   "publisher": "Washington Square Press",
+   "isbn": "9781668064320",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "Biography & memoir",
-   "about": "The actor looks back on David Lynch's mentorship and roles from Blue Velvet to Twin Peaks, and on the gap between his public image and himself.",
+   "about": "Krzywonos spent six summers and one winter working at McMurdo Station in Antarctica, starting at age 29. Her memoir sets life on the ice beside the loss of a close college friend.",
    "rec": {
-    "text": "insightful and delightful memoir.",
-    "by": "Catherine Hollis, BookPage",
-    "url": "https://www.bookpage.com/reviews/fictional-selves-kyle-maclachlan-book-review"
+    "text": "An electrifyingly original memoir of life in the extreme.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/stephanie-krzywonos/the-blue-hours"
    },
-   "url": "https://www.kirkusreviews.com/book-reviews/kyle-maclachlan/fictional-selves",
+   "url": "https://www.simonandschuster.com/books/The-Blue-Hours/Stephanie-Krzywonos/9781668064320",
    "cover": ""
   },
   {
@@ -251,20 +255,20 @@
   },
   {
    "kind": "book",
-   "title": "How Bright the Path Grows",
-   "author": "Marcia Chatelain",
-   "publisher": "Pantheon",
-   "isbn": "9780553387254",
-   "published": "2026-09-29",
+   "title": "Countdown Battle of the Bulge",
+   "author": "Chris Wallace, Mitch Weiss",
+   "publisher": "Dutton",
+   "isbn": "9780593852224",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "History",
-   "about": "The untold story of the women who organized the 1963 March on Washington, and how their work was pushed out of the record.",
+   "about": "A day-by-day account of Hitler's last great offensive in the west, launched on December 16, 1944, and the siege of Bastogne. It moves between the commanders and the GIs fighting in deep snow and frigid cold.",
    "rec": {
-    "text": "A potent, emboldening expansion of what it looks like to fight for justice.",
-    "by": "Kirkus Reviews",
-    "url": "https://www.kirkusreviews.com/book-reviews/marcia-chatelain/how-bright-the-path-grows"
+    "text": "this ably conveys the grim drama of one of the war's epic clashes",
+    "by": "Publishers Weekly",
+    "url": "https://www.publishersweekly.com/9780593852224"
    },
-   "url": "https://www.kirkusreviews.com/book-reviews/marcia-chatelain/how-bright-the-path-grows",
+   "url": "https://www.penguinrandomhouse.com/books/762758/countdown-battle-of-the-bulge-by-chris-wallace-with-mitch-weiss/",
    "cover": ""
   },
   {
@@ -287,56 +291,92 @@
   },
   {
    "kind": "book",
-   "title": "Bogland",
-   "author": "Merritt R. Turetsky",
-   "publisher": "W. W. Norton",
-   "isbn": "9781324086536",
-   "published": "2026-10-13",
+   "title": "The Co-Creation",
+   "author": "Olivia Judson",
+   "publisher": "Penguin Press",
+   "isbn": "9780593831045",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "Science",
-   "about": "A scientist's tour of bogs and wetlands: their strange ecology, what they preserve, and the carbon they lock away.",
+   "about": "An evolutionary biologist argues that life and the planet shaped each other. She follows five energy expansions, in which organisms learned to draw on rock, light, oxygen, flesh and fire.",
    "rec": {
-    "text": "the book shines.",
-    "by": "Aimee Cunningham, Science News",
-    "url": "https://www.sciencenews.org/article/book-review-bogland-strange-ecosystems"
+    "text": "an impressive study of the intermingled history of the evolution of organic life and Earth",
+    "by": "Publishers Weekly",
+    "url": "https://www.publishersweekly.com/9780593831045"
    },
-   "url": "https://wwnorton.co.uk/books/9781324086536-bogland",
+   "url": "https://www.penguinrandomhouse.com/books/746822/the-co-creation-by-olivia-judson",
    "cover": ""
   },
   {
    "kind": "book",
-   "title": "The AGI Chronicles",
-   "author": "Kevin Roose",
-   "publisher": "Farrar, Straus and Giroux",
-   "isbn": "9780374618759",
-   "published": "2026-10-06",
+   "title": "The Great Atom Debate",
+   "author": "Paul Halpern",
+   "publisher": "Basic Books",
+   "isbn": "9781541607224",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "Science",
-   "about": "The inside story of the AI companies racing to build artificial general intelligence, and the debates around it.",
+   "about": "In the late 19th century Ernst Mach held that atoms were fiction, while Ludwig Boltzmann thought physics could not do without them. Halpern shows how their quarrel shaped the physics we have today.",
    "rec": {
-    "text": "an excellent historical read.",
-    "by": "Jacob Aron, New Scientist",
-    "url": "https://www.newscientist.com/article/2592292-dont-know-where-to-start-with-ai-kevin-rooses-new-book-has-answers"
+    "text": "a solid account of two Austrian physicists who famously debated the existence of atoms",
+    "by": "Publishers Weekly",
+    "url": "https://www.publishersweekly.com/9781541607224"
    },
-   "url": "https://www.newscientist.com/article/2592292-dont-know-where-to-start-with-ai-kevin-rooses-new-book-has-answers",
+   "url": "https://www.hachettebookgroup.com/titles/paul-halpern/the-great-atom-debate/9781541607224",
    "cover": ""
   },
   {
    "kind": "book",
-   "title": "Artificial Intimacy",
-   "author": "Sherry Turkle",
-   "publisher": "Little, Brown",
-   "isbn": "9780316573962",
-   "published": "2026-09-29",
+   "title": "Good with Humans",
+   "author": "David Rock",
+   "publisher": "Harper Edge",
+   "isbn": "9780063463967",
+   "published": "2026-11-17",
    "lang": "en",
    "interest": "Psychology",
-   "about": "Turkle examines people turning to AI for companionship, and argues human relationships are still worth the effort.",
+   "about": "Rock explains social behavior through five drives: status, certainty, autonomy, relatedness and fairness. Each chapter contrasts a badly handled situation, usually at work, with a better version.",
    "rec": {
-    "text": "A strong case for why we should resist the urge to replace human bonds with AI.",
-    "by": "Kirkus Reviews",
-    "url": "https://www.kirkusreviews.com/book-reviews/sherry-turkle/artificial-intimacy"
+    "text": "Recommended for anyone interested in the brain and improving relationships",
+    "by": "Jaclyn Parrott, Library Journal",
+    "url": "https://www.libraryjournal.com/review/good-with-humans-the-neuroscience-of-what-makes-us-tick-and-what-ticks-us-off-100015574"
    },
-   "url": "https://www.kirkusreviews.com/book-reviews/sherry-turkle/artificial-intimacy",
+   "url": "https://www.harpercollins.com/products/good-with-humans-david-rock",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Jolt",
+   "author": "Ted Scheinman",
+   "publisher": "Scribner",
+   "isbn": "9781668075593",
+   "published": "2026-11-10",
+   "lang": "en",
+   "interest": "Psychology",
+   "about": "A first-person account of severe depression and of electroconvulsive therapy, the treatment the author turned to. He sets his own experience against the therapy's controversial reputation.",
+   "rec": {
+    "text": "an important contribution to our collective understanding of a controversial therapy",
+    "by": "Kirkus Reviews, via BookBrowse",
+    "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/26585/jolt"
+   },
+   "url": "https://www.simonandschuster.com/books/Jolt/Ted-Scheinman/9781668075593",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Everything You Need to Know",
+   "author": "Matthew Stewart",
+   "publisher": "W. W. Norton",
+   "isbn": "9781324105893",
+   "published": "2026-11-10",
+   "lang": "en",
+   "interest": "Philosophy",
+   "about": "An introduction to philosophy built around questions, such as what the self is and how we can be sure of what we know, instead of a timeline. Thinkers from different centuries and places are set in conversation, along with the lives they led.",
+   "rec": {
+    "text": "Stewart's lively jaunt through philosophical ideas and debates is recommended for academic libraries",
+    "by": "Amber Gray, Library Journal",
+    "url": "https://www.libraryjournal.com/review/everything-you-need-to-know-how-philosophy-can-set-you-free-100015322"
+   },
+   "url": "https://citylights.com/new-nonfiction-in-hardcover/everything-you-need-to-know-how-philos",
    "cover": ""
   },
   {
@@ -349,26 +389,30 @@
    "lang": "en",
    "interest": "Philosophy",
    "about": "Humphrey argues that beauty trains the mind to find patterns, and that our response to nature can feel like a response to an artist.",
-   "rec": null,
+   "rec": {
+    "text": "this creative work inspires the theological imagination",
+    "by": "Blaine Crawford, The Presbyterian Outlook",
+    "url": "https://pres-outlook.org/2026/11/why-is-the-world-so-beautiful/"
+   },
    "url": "https://www.penguinrandomhouse.com/books/828089/why-is-the-world-so-beautiful-by-nicholas-humphrey/",
    "cover": ""
   },
   {
    "kind": "book",
-   "title": "All the Wrong Moves",
-   "author": "Anthony Scaramucci",
-   "publisher": "Bodley Head",
-   "isbn": "9781847929242",
-   "published": "2026-09-22",
+   "title": "China Whisperers",
+   "author": "Robert D. Kaplan",
+   "publisher": "Scribner",
+   "isbn": "9781668087015",
+   "published": "2026-11-10",
    "lang": "en",
    "interest": "Politics & society",
-   "about": "Scaramucci traces the political decisions that led to Trump, mixing analysis with personal account and proposing reforms.",
+   "about": "The last hundred years of Chinese history through the eyes of America's China experts: missionaries, scholars, journalists, soldiers and diplomats. For nearly all of them, the calling began with affection for the country.",
    "rec": {
-    "text": "Highly recommended for readers interested in the story behind national public policy initiatives",
-    "by": "Jerry Stephens, Library Journal",
-    "url": "https://www.libraryjournal.com/review/all-the-wrong-moves-how-three-catastrophic-decisions-led-to-the-rise-of-trump-100012136"
+    "text": "Robert Kaplan's fine new book reminds us that China can be transformed from within",
+    "by": "Michael J. Totten, Quillette",
+    "url": "https://quillette.com/2026/12/22/the-last-cold-war-china-whisperers-robert-d-kaplan-review"
    },
-   "url": "https://www.penguin.com.au/books/all-the-wrong-moves-9781847929242",
+   "url": "https://www.simonandschuster.com/books/China-Whisperers/Robert-D-Kaplan/9781668087015",
    "cover": ""
   },
   {
@@ -391,62 +435,92 @@
   },
   {
    "kind": "book",
-   "title": "Shop Different",
-   "author": "Ron Johnson, Zander Nethercutt",
-   "publisher": "Harper Business",
-   "isbn": "9780063456952",
-   "published": "2026-09-22",
+   "title": "The Age of Confiscation",
+   "author": "Nicholas Mulder",
+   "publisher": "Little, Brown",
+   "isbn": "9780316464635",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "Business",
-   "about": "The creator of the Apple Store on how it was built, and on what went wrong when he tried to remake J.C. Penney.",
+   "about": "An economic history of how the seizure of property shaped the modern world's conflicts and social advances. Mulder follows the struggle between rulers and subjects over who owns what, up to neoliberalism.",
    "rec": {
-    "text": "Mr. Johnson cuts the profile of the perfect retail executive",
-    "by": "Jason Snell, The Wall Street Journal",
-    "url": "https://www.wsj.com/business/retail/shop-different-review-the-genius-of-retail-e66f192b"
+    "text": "A revelatory global history of struggle between rulers and subjects over who owns what.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/nicholas-mulder/the-age-of-confiscation"
    },
-   "url": "https://www.harpercollins.com/products/shop-different-ron-johnsonzander-nethercutt",
+   "url": "https://www.hachettebookgroup.com/titles/nicholas-mulder/the-age-of-confiscation/9780316464635/",
    "cover": ""
   },
   {
    "kind": "book",
-   "title": "Lotus Leadership",
-   "author": "Kamini Ramani",
-   "publisher": "Harper Business",
-   "isbn": "9780063477810",
-   "published": "2026-09-22",
+   "title": "What Could Possibly Go Right?",
+   "author": "Danny Meyer",
+   "publisher": "Random House",
+   "isbn": "9780593731772",
+   "published": "2026-09-29",
    "lang": "en",
    "interest": "Business",
-   "about": "Interviews with over thirty women of Indian heritage in American business, turned into a practical leadership framework.",
-   "rec": null,
-   "url": "https://www.harpercollins.com/products/lotus-leadership-kamini-ramani",
+   "about": "The founder of Shake Shack looks back on 27 restaurants opened and 10 closed. He sets out the principles for growing a company without losing its culture.",
+   "rec": {
+    "text": "Worthy reading for budding entrepreneurs.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/danny-meyer/what-could-possibly-go-right"
+   },
+   "url": "https://www.penguinrandomhouse.com/books/746504/what-could-possibly-go-right-by-danny-meyer",
    "cover": ""
   },
   {
    "kind": "book",
-   "title": "Textile Alchemy: The Art of Reiko Sudo & NUNO",
-   "author": "Sharon Sadako Takeda (ed.)",
-   "publisher": "DelMonico Books",
-   "isbn": "9781636811727",
-   "published": "2026-09-15",
+   "title": "The Girl in Blue: Renoir's Portrait of a Dynasty Erased",
+   "author": "Doreen Carvajal",
+   "publisher": "Grand Central Publishing",
+   "isbn": "9781538757550",
+   "published": "2026-10-20",
    "lang": "en",
    "interest": "Art & design",
-   "about": "More than 100 fabrics by Reiko Sudo and NUNO, with the processes and collaborations behind them.",
-   "rec": null,
-   "url": "https://artbook.com/9781636811727.html",
+   "about": "The parallel stories of Irène Cahen d'Anvers, a Parisian Jewish banking heiress, and the portrait Renoir painted of her as a child. The Nazis seized the painting during the occupation.",
+   "rec": {
+    "text": "In this enthralling history",
+    "by": "Publishers Weekly",
+    "url": "https://www.publishersweekly.com/9781538757550"
+   },
+   "url": "https://www.hbgacademic.com/titles/doreen-carvajal/the-girl-in-blue/9781538757550",
    "cover": ""
   },
   {
    "kind": "book",
-   "title": "Ferrari Design: Creative Journeys",
-   "author": "Flavio Manzoni and others",
-   "publisher": "Skira",
-   "isbn": "9788857255552",
-   "published": "2026-10-06",
+   "title": "Mesoamerican Modern: Ancient Ideas in Contemporary Mexican Homes",
+   "author": "Su Wu",
+   "publisher": "Phaidon",
+   "isbn": "9781837291137",
+   "published": "2026-10-21",
    "lang": "en",
    "interest": "Art & design",
-   "about": "Sketches, photos and models from Ferrari's Styling Centre since 2010, from LaFerrari to the F80.",
-   "rec": null,
-   "url": "https://www.artbook.com/9788857255552.html",
+   "about": "Sixteen houses across Mexico, from the 1970s to today, that draw on pre-Hispanic materials, forms and spatial ideas. With more than 400 photographs by Luis Garvan and a foreword by chef Elena Reygadas.",
+   "rec": {
+    "text": "A first-of-its-kind survey",
+    "by": "The Slowdown, via Phaidon",
+    "url": "https://www.phaidon.com/en-us/products/mesoamerican-modern-ancient-ideas-in-contemporary-mexican-homes"
+   },
+   "url": "https://www.phaidon.com/en-us/products/mesoamerican-modern-ancient-ideas-in-contemporary-mexican-homes",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Enter World",
+   "author": "Dalia Taha, tr. Sara Elkamel",
+   "publisher": "Graywolf Press",
+   "isbn": "9781644454251",
+   "published": "2026-11-03",
+   "lang": "en",
+   "interest": "Poetry",
+   "about": "Poems by a Palestinian poet, translated from Arabic, in verse and sometimes in prose. Rocks, petals and the natural world run through a landscape marked by violence.",
+   "rec": {
+    "text": "The poems, in verse and sometimes in prose, render a palpable geography",
+    "by": "Amandine Coquaz, Words Without Borders",
+    "url": "https://wordswithoutborders.org/book-reviews/toxic-flowers-dalia-tahas-enter-world-elkamel-coquaz"
+   },
+   "url": "https://www.graywolfpress.org/books/enter-world",
    "cover": ""
   },
   {
@@ -469,34 +543,20 @@
   },
   {
    "kind": "book",
-   "title": "Leap & Grow Feathers",
-   "author": "Yona Harvey",
-   "publisher": "Four Way Books",
-   "isbn": "9781961897960",
-   "published": "2026-09",
-   "lang": "en",
-   "interest": "Poetry",
-   "about": "Harvey's third collection attends to her predecessors, instincts and surroundings, bringing personal and historical experience together.",
-   "rec": null,
-   "url": "https://fourwaybooks.com/site/leap-grow-feathers/",
-   "cover": ""
-  },
-  {
-   "kind": "book",
-   "title": "All Hours",
-   "author": "Kwame Onwuachi, Joshua David Stein",
-   "publisher": "Knopf",
-   "isbn": "9780593802588",
-   "published": "2026-09-22",
+   "title": "Spiced: Recipes Celebrating Spices from Around the World",
+   "author": "Priya Mani",
+   "publisher": "Phaidon",
+   "isbn": "9781837292653",
+   "published": "2026-11",
    "lang": "en",
    "interest": "Food & cooking",
-   "about": "Recipes for any time of day, from bodega breakfast sandwiches to party snacks and weeknight dinners, with cross-cultural mash-ups.",
+   "about": "More than 300 recipes for home cooks, organized by the botanical families of the spices they use. Includes personal essays by other food writers and a foreword by Harold McGee.",
    "rec": {
-    "text": "Written with great verve and a disarming sense of charm.",
-    "by": "John Charles, Library Journal",
-    "url": "https://www.libraryjournal.com/review/all-hours-crazy-good-food-for-whatever-whenever-100013230"
+    "text": "Mani's book is easy to follow, both by the spices and the recipes.",
+    "by": "Susan Blumberg-Kason, Asian Review of Books",
+    "url": "https://asianreviewofbooks.com/spiced-recipes-celebrating-spices-from-around-the-world-by-priya-mani"
    },
-   "url": "https://www.penguinrandomhouse.com/books/753009/all-hours-by-kwame-onwuachi-and-joshua-david-stein",
+   "url": "https://www.phaidon.com/en-us/products/spiced-recipes-celebrating-spices-from-around-the-world",
    "cover": ""
   },
   {
@@ -519,6 +579,24 @@
   },
   {
    "kind": "book",
+   "title": "The Best Journey in the World: An Antarctic Story",
+   "author": "Kim Stanley Robinson",
+   "publisher": "Little, Brown",
+   "isbn": "9780316570725",
+   "published": "2026-12-01",
+   "lang": "en",
+   "interest": "Travel",
+   "about": "The science fiction writer turns to nonfiction with a mix of travelog, science and history about Antarctica. He argues that the continent has suddenly become important to all of us.",
+   "rec": {
+    "text": "An important place indeed, and wonderfully well interpreted in this smart, enjoyable book.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/kim-stanley-robinson/the-best-journey-in-the-world"
+   },
+   "url": "https://www.hachettebookgroup.com/titles/kim-stanley-robinson/the-best-journey-in-the-world/9780316570725",
+   "cover": ""
+  },
+  {
+   "kind": "book",
    "title": "The Wild Road Home",
    "author": "Simon Parker",
    "publisher": "Duckworth",
@@ -537,20 +615,56 @@
   },
   {
    "kind": "book",
-   "title": "True North",
-   "author": "Paul Theroux",
-   "publisher": "Mariner Books",
-   "isbn": "9780241516003",
-   "published": "2026-09-22",
+   "title": "Fate",
+   "author": "Zeruya Shalev, tr. Joanna Chen",
+   "publisher": "Other Press",
+   "isbn": "9781635425307",
+   "published": "2026-10-13",
    "lang": "en",
-   "interest": "Travel",
-   "about": "Theroux follows his Quebec roots on a road trip across Canada, asking what Canadian identity means beside its southern neighbour.",
+   "interest": "Israeli literature",
+   "about": "Atara, a preservation architect, tracks down the elderly Rachel to uncover her late father's past in the fight against the British. The novel alternates between pre-state and present-day Israel; first published in Hebrew in 2021.",
    "rec": {
-    "text": "Maybe he will, with this book.",
-    "by": "Blake Morrison, The Guardian",
-    "url": "https://www.theguardian.com/books/2026/nov/06/true-north-by-paul-theroux-review-an-americans-view-of-canada"
+    "text": "Zeruya Shalev's outstanding new novel",
+    "by": "Sandee Brawarsky, Hadassah Magazine",
+    "url": "https://www.hadassahmagazine.org/2026/11/02/review-fate"
    },
-   "url": "https://www.penguin.co.nz/books/true-north-9780241516003",
+   "url": "https://www.penguinrandomhouse.com/books/828257/fate-by-zeruya-shalev",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "House Arrest",
+   "author": "Noa Yedlin, tr. Shira Atik and Evan Fallenberg",
+   "publisher": "New Vessel Press",
+   "isbn": "9781954404434",
+   "published": "2026-10-13",
+   "lang": "en",
+   "interest": "Israeli literature",
+   "about": "A Jerusalem professor is placed under house arrest, suspected of embezzling 3.4 million shekels from her left-wing think tank. Her underachieving son Barak watches the family close ranks; first published in Hebrew in 2013.",
+   "rec": {
+    "text": "Yedlin's pungent satire still rings true.",
+    "by": "Alan D. Abbey, Hadassah Magazine",
+    "url": "https://www.hadassahmagazine.org/2026/11/02/review-house-arrest"
+   },
+   "url": "https://citylights.com/european-literature/house-arrest-tr-shira-atik",
+   "cover": ""
+  },
+  {
+   "kind": "book",
+   "title": "Rising Thunder",
+   "author": "Neal Shusterman",
+   "publisher": "Simon & Schuster Books for Young Readers",
+   "isbn": "9781665972086",
+   "published": "2026-12-01",
+   "lang": "en",
+   "interest": "Young adult",
+   "about": "A prequel to the Scythe series, set in a near future where science is close to curing fatal conditions. It begins to reveal the complicated origins of the Thunderhead.",
+   "rec": {
+    "text": "Timely and compelling.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/neal-shusterman/rising-thunder"
+   },
+   "url": "https://www.simonandschuster.com/books/Rising-Thunder/Neal-Shusterman/First-Blades/9781665972086",
    "cover": ""
   },
   {
@@ -573,21 +687,21 @@
   },
   {
    "kind": "book",
-   "title": "Everything New Again",
-   "author": "Renée Watson",
-   "publisher": "Bloomsbury YA",
-   "isbn": "9781547621668",
-   "published": "2026-10-13",
-   "lang": "en",
-   "interest": "Young adult",
-   "about": "Bliss, who works in her family's funeral home, finds first love with Solomon, visiting town to work at his mother's flower shop.",
+   "title": "אנטומיה של רעב",
+   "author": "אופיר טושה גפלה",
+   "publisher": "כתר",
+   "isbn": "",
+   "published": "2026-11",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "קובץ סיפורים ארוכים שעלילותיהם ודמויותיהם מצטלבות, על הגבול שבין ריאליזם לפנטזיה. בסיפור הפותח שוכב אדם לצד הכביש אחרי תאונת דרכים, חושב על אוכל ונזכר במעשה קונדס שהשתבש.",
    "rec": {
-    "text": "An intensely emotional and beautifully written narrative.",
-    "by": "Kirkus Reviews",
-    "url": "https://www.kirkusreviews.com/book-reviews/renee-watson/everything-new-again"
+    "text": "כל אחד מהסיפורים הוא טוב מאוד",
+    "by": "נטע גולדפיין, גלובס",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001568053"
    },
-   "url": "https://www.bloomsbury.com/us/everything-new-again-9781547621668/",
-   "cover": ""
+   "url": "https://simania.co.il/bookdetails.php?item_id=1029072",
+   "cover": "https://cdn.simania.co.il/bookimages/covers102/1029072.jpg"
   },
   {
    "kind": "book",
