@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "items": [
   {
    "kind": "book",
@@ -21,20 +21,20 @@
   },
   {
    "kind": "book",
-   "title": "The Brightness",
-   "author": "Chad Harbach",
-   "publisher": "Little, Brown",
-   "isbn": "9780316455695",
-   "published": "2026-10-27",
+   "title": "The Bridge",
+   "author": "Colm Tóibín",
+   "publisher": "Scribner",
+   "isbn": "9781668264041",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "Literary fiction",
-   "about": "Fifteen years after The Art of Fielding, Harbach returns to Westish College as its friends reunite for a wedding. A current student caught in a campus scandal joins the story.",
+   "about": "In a remote village in the Catalan Pyrenees, a new bridge is about to bring the modern world in. Miquel and his father turn to smuggling, are arrested and end up in a maximum security prison.",
    "rec": {
-    "text": "The Brightness brilliantly illuminates those hopes, loves, and fears.",
-    "by": "Malcolm Forbes, Christian Science Monitor",
-    "url": "https://www.csmonitor.com/Arts-Culture/Books/2026/1026/chad-harbach-brightness-book-review"
+    "text": "the short but potent novel succeeds in dramatizing the uneven effects of progress",
+    "by": "Harry Stecopoulos, Los Angeles Review of Books",
+    "url": "https://lareviewofbooks.org/article/the-bridge-colm-toibin-novel-progress-modernity-family"
    },
-   "url": "https://www.littlebrown.com/titles/chad-harbach/the-brightness/9780316455695",
+   "url": "https://www.simonandschuster.com/books/The-Bridge/Colm-Toibin/9781668264041",
    "cover": ""
   },
   {
@@ -129,38 +129,38 @@
   },
   {
    "kind": "book",
-   "title": "The Shadow Queen",
-   "author": "Mark A. Latham",
-   "publisher": "Orbit",
-   "isbn": "9780316574471",
+   "title": "Call Me Traitor",
+   "author": "Everina Maxwell",
+   "publisher": "Tor Books",
+   "isbn": "9781250362339",
    "published": "2026-12-01",
    "lang": "en",
    "interest": "Fantasy",
-   "about": "The sequel to The Last Vigilant: Enelda Drake and her guard Hawley face a noble strangled inside a vault locked from within.",
+   "about": "En is a human soldier turned into an obedient magical weapon, her memory wiped after each battle. She wakes on a distant island among the exiled traitors she is meant to capture.",
    "rec": {
-    "text": "The Shadow Queen is a solid sequel that expands the world and raises the stakes",
-    "by": "Kevin's Corner, reader review, Fable",
-    "url": "https://fable.co/book/the-shadow-queen-by-mark-a-latham-9780316574488"
+    "text": "an elegant, compelling, and compulsively readable fantasy novel",
+    "by": "Liz Bourke, Locus",
+    "url": "https://locusmag.com/review/call-me-traitor-by-everina-maxwell-review-by-liz-bourke"
    },
-   "url": "https://www.hachettebookgroup.com/titles/mark-a-latham/the-shadow-queen/9780316574471",
+   "url": "https://www.publishersweekly.com/978-1-250-36233-9",
    "cover": ""
   },
   {
    "kind": "book",
-   "title": "Peregrine Hill",
-   "author": "Nina de Gramont",
-   "publisher": "Simon & Schuster",
-   "isbn": "9781668214732",
-   "published": "2026-11-10",
+   "title": "The Three Daughters of Annam",
+   "author": "Phong Nguyen",
+   "publisher": "Grand Central Publishing",
+   "isbn": "9781538756195",
+   "published": "2026-12-08",
    "lang": "en",
    "interest": "Historical fiction",
-   "about": "In Gilded Age New York, a widow who lost her husband and children in a shipwreck fights to save her daughter from a forced marriage.",
+   "about": "Three best friends grow up in colonial Vietnam in the 1930s. The novel, inspired by the author's family, follows them down to grandchildren living on different continents.",
    "rec": {
-    "text": "PEREGRINE HILL reads not like historical fiction, but history itself.",
-    "by": "Rebecca Munro, Bookreporter",
-    "url": "https://www.bookreporter.com/reviews/peregrine-hill"
+    "text": "this is a book that shimmers with authentic detail and heart",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/phong-nguyen/the-three-daughters-of-annam"
    },
-   "url": "https://www.simonandschuster.com/books/Peregrine-Hill/Nina-de-Gramont/9781668214732",
+   "url": "https://www.kirkusreviews.com/book-reviews/phong-nguyen/the-three-daughters-of-annam",
    "cover": ""
   },
   {
@@ -201,20 +201,20 @@
   },
   {
    "kind": "book",
-   "title": "What Happens at Nightfall",
-   "author": "Lauren Willig",
-   "publisher": "Morrow",
-   "isbn": "9780063306172",
-   "published": "2026-10-06",
+   "title": "What Light Breaks",
+   "author": "Falon Ballard",
+   "publisher": "G.P. Putnam's Sons",
+   "isbn": "9780593854693",
+   "published": "2026-12-29",
    "lang": "en",
    "interest": "Romance",
-   "about": "Separated from a tour in Brooklyn's Green-Wood Cemetery, Jess is drawn to the arborist Adam as a threat tied to the cemetery's past closes in.",
+   "about": "Lia, who can implant memories, marries Maro, the playboy son of a rival family, to secure the presidency. A political fantasy romance loosely based on Romeo and Juliet.",
    "rec": {
-    "text": "Lauren Willig expertly blends romance, mystery and history in this spooky love story.",
-    "by": "Alice Cary, BookPage",
-    "url": "https://www.bookpage.com/reviews/what-happens-at-nightfall-lauren-willig-book-review"
+    "text": "A nicely balanced mix of political drama and spicy romance.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/falon-ballard/what-light-breaks"
    },
-   "url": "https://www.bookpage.com/reviews/what-happens-at-nightfall-lauren-willig-book-review",
+   "url": "https://www.kirkusreviews.com/book-reviews/falon-ballard/what-light-breaks",
    "cover": ""
   },
   {
@@ -237,20 +237,20 @@
   },
   {
    "kind": "book",
-   "title": "Between the River and the Railroad Tracks",
-   "author": "Nicole R. Fleetwood",
-   "publisher": "Little, Brown",
-   "isbn": "9780316564304",
-   "published": "2026-11-17",
+   "title": "The Fair Fields: My Way to Words",
+   "author": "Rosanna Warren",
+   "publisher": "W. W. Norton",
+   "isbn": "9781324124153",
+   "published": "2026-12-08",
    "lang": "en",
    "interest": "Biography & memoir",
-   "about": "Fleetwood revisits her childhood in Hamilton, Ohio, and the Black neighborhood shaped by redlining that raised her family.",
+   "about": "The poet looks back on growing up in a Connecticut farmhouse as the daughter of the writers Robert Penn Warren and Eleanor Clark. Essays trace how painting, travel and her parents' circle led her to writing.",
    "rec": {
-    "text": "A brilliant counternarrative to the 'Hillbilly Elegy' version of southwestern Ohio.",
-    "by": "Kirkus Reviews",
-    "url": "https://www.kirkusreviews.com/book-reviews/nicole-r-fleetwood/between-the-river-and-the-railroad-tracks/"
+    "text": "evocative and insightful memoir-in-essays",
+    "by": "Publishers Weekly",
+    "url": "https://www.publishersweekly.com/9781324124153"
    },
-   "url": "https://www.kirkusreviews.com/book-reviews/nicole-r-fleetwood/between-the-river-and-the-railroad-tracks/",
+   "url": "https://www.publishersweekly.com/9781324124153",
    "cover": ""
   },
   {
@@ -417,20 +417,20 @@
   },
   {
    "kind": "book",
-   "title": "The Fall of the West",
-   "author": "Owen Jones",
-   "publisher": "Allen Lane",
-   "isbn": "9780241740644",
-   "published": "2026-10-01",
+   "title": "The Realist: Hans Morgenthau and the Purpose of American Power",
+   "author": "David M. Sacks",
+   "publisher": "Henry Holt",
+   "isbn": "9781250385314",
+   "published": "2026-11-10",
    "lang": "en",
    "interest": "Politics & society",
-   "about": "Jones blames Western decline on its own elites, tracing it through Iraq, Afghanistan, the 2008 crash and Gaza.",
+   "about": "A study of Hans Morgenthau, the thinker behind the realist school of foreign policy. It asks what his ideas say about how America should use its power.",
    "rec": {
-    "text": "it is bracing to see what was once the news cycle take its place in the sweep of history",
-    "by": "Houman Barekat, The Guardian",
-    "url": "https://www.theguardian.com/books/2026/sep/29/the-fall-of-the-west-by-owen-jones-review-a-bracing-history-of-the-changing-world-order"
+    "text": "Essential for students and practitioners of geopolitics.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/david-m-sacks/the-realist"
    },
-   "url": "https://www.penguin.co.uk/books/468587/the-fall-of-the-west-by-jones-owen/9780241740644",
+   "url": "https://us.macmillan.com/books/9781250385314/therealist",
    "cover": ""
   },
   {
@@ -453,20 +453,20 @@
   },
   {
    "kind": "book",
-   "title": "What Could Possibly Go Right?",
-   "author": "Danny Meyer",
-   "publisher": "Random House",
-   "isbn": "9780593731772",
-   "published": "2026-09-29",
+   "title": "The Civilization of Commerce: Invisible Hands and the Pursuit of Happiness",
+   "author": "Samuel Gregg",
+   "publisher": "Encounter Books",
+   "isbn": "9781641775304",
+   "published": "2026-10-13",
    "lang": "en",
    "interest": "Business",
-   "about": "The founder of Shake Shack looks back on 27 restaurants opened and 10 closed. He sets out the principles for growing a company without losing its culture.",
+   "about": "A moral rather than statistical case for markets, drawing on Adam Smith, the Scottish Enlightenment and Friedrich Hayek. Gregg argues that commerce helps people cooperate, specialize and flourish.",
    "rec": {
-    "text": "Worthy reading for budding entrepreneurs.",
-    "by": "Kirkus Reviews",
-    "url": "https://www.kirkusreviews.com/book-reviews/danny-meyer/what-could-possibly-go-right"
+    "text": "a major reference work for readers with great powers of concentration",
+    "by": "Diana Furchtgott-Roth, The Wall Street Journal",
+    "url": "https://www.wsj.com/arts-culture/books/the-civilization-of-commerce-review-defending-the-invisible-hand-1be166e9"
    },
-   "url": "https://www.penguinrandomhouse.com/books/746504/what-could-possibly-go-right-by-danny-meyer",
+   "url": "https://www.encounterbooks.com/books/the-civilization-of-commerce",
    "cover": ""
   },
   {
@@ -489,20 +489,20 @@
   },
   {
    "kind": "book",
-   "title": "Mesoamerican Modern: Ancient Ideas in Contemporary Mexican Homes",
-   "author": "Su Wu",
-   "publisher": "Phaidon",
-   "isbn": "9781837291137",
-   "published": "2026-10-21",
+   "title": "Bohemians on the Breadline: The Radical Women Artists of Roosevelt's New Deal",
+   "author": "Lauren Arrington",
+   "publisher": "St. Martin's Press",
+   "isbn": "9781250286918",
+   "published": "2026-12-08",
    "lang": "en",
    "interest": "Art & design",
-   "about": "Sixteen houses across Mexico, from the 1970s to today, that draw on pre-Hispanic materials, forms and spatial ideas. With more than 400 photographs by Luis Garvan and a foreword by chef Elena Reygadas.",
+   "about": "The women artists who were paid to work by the Federal Art Project during the Great Depression. Arrington follows their art and activism, and the sexism, racism and political suspicion they met.",
    "rec": {
-    "text": "A first-of-its-kind survey",
-    "by": "The Slowdown, via Phaidon",
-    "url": "https://www.phaidon.com/en-us/products/mesoamerican-modern-ancient-ideas-in-contemporary-mexican-homes"
+    "text": "A refreshing perspective on a progressive program.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/lauren-arrington/bohemians-on-the-breadline"
    },
-   "url": "https://www.phaidon.com/en-us/products/mesoamerican-modern-ancient-ideas-in-contemporary-mexican-homes",
+   "url": "https://read.macmillan.com/lp/bohemians-on-the-breadline-9781250286918",
    "cover": ""
   },
   {
@@ -561,20 +561,20 @@
   },
   {
    "kind": "book",
-   "title": "The Big Book of Dinner",
-   "author": "Melissa Clark",
-   "publisher": "Clarkson Potter",
-   "isbn": "9780593580363",
-   "published": "2026-11-17",
+   "title": "Cha Chaan Teng: Comfort Food from Hong Kong's Iconic Diners",
+   "author": "Lucas Sin",
+   "publisher": "Artisan",
+   "isbn": "9781648294136",
+   "published": "2026-12-01",
    "lang": "en",
    "interest": "Food & cooking",
-   "about": "175 dinner recipes and 150 variations, with the techniques behind them and encouragement to adapt.",
+   "about": "Recipes from Hong Kong's all-day diners: breakfast sets, lunch stir-fries, afternoon snacks, breads and drinks. Sin adds the history of the diners and explains how their fast, compact kitchens work.",
    "rec": {
-    "text": "there's something for every cook.",
-    "by": "Sarah Tansley, Library Journal",
-    "url": "https://www.libraryjournal.com/review/the-big-book-of-dinner-recipes-and-rules-and-how-to-break-them-100014518"
+    "text": "there is a superb level of detail in the instruction and discussion",
+    "by": "fort & field, book blog",
+    "url": "https://fortandfield.blogspot.com/2026/12/book-review-cha-chaan-teng-by-lucas-sin.html"
    },
-   "url": "https://www.penguinrandomhouse.com/books/720824/the-big-book-of-dinner-by-melissa-clark/",
+   "url": "https://www.hachettebookgroup.com/titles/lucas-sin/cha-chaan-teng/9781648294136",
    "cover": ""
   },
   {
@@ -597,20 +597,20 @@
   },
   {
    "kind": "book",
-   "title": "The Wild Road Home",
-   "author": "Simon Parker",
-   "publisher": "Duckworth",
-   "isbn": "9780715656594",
-   "published": "2026-10-15",
+   "title": "The Rootless Elysium: America at 250, A Journey",
+   "author": "Aatish Taseer",
+   "publisher": "Catapult",
+   "isbn": "9781646223961",
+   "published": "2026-11-24",
    "lang": "en",
    "interest": "Travel",
-   "about": "Parker cycles through all 15 UK national parks, meeting the landscapes and communities that use and care for them.",
+   "about": "A new American citizen drives west along Route 66 before the 2024 election. Taseer mixes the road trip with his own story and questions about belonging.",
    "rec": {
-    "text": "A lively portrait of our strange little island.",
-    "by": "Greg Dickinson, The Telegraph",
-    "url": "https://simonwparker.co.uk/testimonial/greg-dickinson-the-telegraph"
+    "text": "Highly literate and philosophical reflections on the meaning of home.",
+    "by": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/aatish-taseer/the-rootless-elysium"
    },
-   "url": "https://duckworthbooks.co.uk/products/the-wild-road-home",
+   "url": "https://www.penguinrandomhouse.com/books/842267/the-rootless-elysium-by-aatish-taseer",
    "cover": ""
   },
   {
@@ -669,20 +669,20 @@
   },
   {
    "kind": "book",
-   "title": "The Queen of the Spirit Woods",
-   "author": "Sharon Choe",
-   "publisher": "Atheneum",
-   "isbn": "9798347106462",
-   "published": "2026-11-03",
+   "title": "Slow Burn",
+   "author": "Trinity Nguyen",
+   "publisher": "Henry Holt",
+   "isbn": "9781250410351",
+   "published": "2026-12-29",
    "lang": "en",
    "interest": "Young adult",
-   "about": "A royal kitchen maid becomes the vessel of ten thousand spirits and is pulled into palace intrigue to unmask a traitor.",
+   "about": "Lizzie, 18, joins a televised cooking competition to win back her confidence and honor her late mother. One of her rivals is Ethan, the food blogger whose bad review crushed her two years earlier.",
    "rec": {
-    "text": "A striking and refreshingly entertaining blend of history and mythology.",
-    "by": "Kirkus Reviews",
-    "url": "https://www.kirkusreviews.com/book-reviews/sharon-choe/the-queen-of-the-spirit-woods"
+    "text": "This delicious rom-com has all the right ingredients",
+    "by": "Publishers Weekly",
+    "url": "https://www.publishersweekly.com/9781250410351"
    },
-   "url": "https://www.simonandschuster.com/books/The-Queen-of-the-Spirit-Woods/Sharon-Choe/9798347106462",
+   "url": "https://www.publishersweekly.com/9781250410351",
    "cover": ""
   },
   {
@@ -768,9 +768,9 @@
    "interest": "Israeli literature",
    "about": "יאיר קולמן, אינטלקטואל ספרותי לקראת גיל חמישים, מתמודד עם חרדות מוות ומעמד על רקע מגפה, מהפכה ומלחמה.",
    "rec": {
-    "text": "זה אחד הספרים הכי מדויקים וכנים שקראתי על החיים שלנו כאן בשנים האחרונות",
-    "by": "ביקורת קוראים, סימניה",
-    "url": "https://simania.co.il/showReview.php?reviewId=138274"
+    "text": "ספרו השלישי מצליח להפתיע",
+    "by": "רן יגיל, ישראל היום",
+    "url": "https://www.israelhayom.co.il/culture/books/article/22079164"
    },
    "url": "https://simania.co.il/bookdetails.php?item_id=1029109",
    "cover": "https://cdn.simania.co.il/bookimages/covers102/1029109.jpg"
@@ -795,39 +795,75 @@
   },
   {
    "kind": "book",
-   "title": "התלמיד",
-   "author": "מאיה בנבנישתי",
-   "publisher": "פטל",
-   "isbn": "",
-   "published": "2026-10",
-   "lang": "he",
-   "interest": "Israeli literature",
-   "about": "אודרי לא תכננה להתאהב בתלמיד החדש שלה. רומן על תשוקה ואיסור ביחסים בין מורים לתלמידים.",
-   "rec": {
-    "text": "ספר מעולה, המעלה שאלות מוסריות ובוחן את תפקידה של התשוקה בבית ספר תיכון",
-    "by": "ביקורת קוראים, סימניה",
-    "url": "https://simania.co.il/showReview.php?reviewId=137896"
-   },
-   "url": "https://simania.co.il/bookdetails.php?item_id=1028837",
-   "cover": "https://cdn.simania.co.il/bookimages/covers102/1028837.jpg"
-  },
-  {
-   "kind": "book",
-   "title": "למה לקרוא",
-   "author": "יובל פלוטקין",
-   "publisher": "רדיקל",
+   "title": "מתחת למקום",
+   "author": "יוסי סוכרי",
+   "publisher": "עם עובד",
    "isbn": "",
    "published": "2026-11",
    "lang": "he",
-   "interest": "Philosophy",
-   "about": "ספר עיון על הסיבות לקרוא ספרים ועל ההשראה שאפשר למצוא בקריאה.",
+   "interest": "Israeli literature",
+   "about": "קיץ 1982, מלחמת לבנון ברקע, וסטודנט לפילוסופיה מבלה את לילותיו במועדון הפינגווין בתל אביב. שם הוא נמשך לצעירה מסתורית שרוקדת לבדה מול המראה.",
    "rec": {
-    "text": "בעיניי סגנון הכתיבה מאוד פשטני ומסבירני כאילו הוא פונה לילדים",
-    "by": "ביקורת קוראים, סימניה",
-    "url": "https://www.simania.co.il/showReview.php?reviewId=138237"
+    "text": "רומן דחוס ויפה על חבורת צעירים בתל אביב של 1982",
+    "by": "שירי לב-ארי, כלכליסט",
+    "url": "https://www.calcalist.co.il/style/article/h10ksjjbxl"
    },
-   "url": "https://www.simania.co.il/showReview.php?reviewId=138237",
-   "cover": ""
+   "url": "https://simania.co.il/bookdetails.php?item_id=1029075",
+   "cover": "https://cdn.simania.co.il/bookimages/covers102/1029075.jpg"
+  },
+  {
+   "kind": "book",
+   "title": "כשסבא־רבא נעלם מהדיוקן שלו",
+   "author": "יואל הופמן",
+   "publisher": "יצירה עברית",
+   "isbn": "",
+   "published": "2026-11",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "נובלה של 27 סיפורים קצרצרים שהופמן כתב בגיל 25, רואה אור לראשונה בשלמותה. חלקה הראשון עוסק בילדות המספר וחלקה השני דמיוני, בעריכת יגאל שוורץ.",
+   "rec": {
+    "text": "אפשר למצוא פה את ההומור הדק, הפריכות של הסיטואציות והרגעים מכמירי הלב",
+    "by": "שירי לב-ארי, כלכליסט",
+    "url": "https://www.calcalist.co.il/style/article/h10ksjjbxl"
+   },
+   "url": "https://simania.co.il/bookdetails.php?item_id=1029042",
+   "cover": "https://cdn.simania.co.il/bookimages/covers102/1029042.jpg"
+  },
+  {
+   "kind": "book",
+   "title": "לא רואים עליה",
+   "author": "גלית דהן קרליבך",
+   "publisher": "אחוזת בית",
+   "isbn": "",
+   "published": "2026-11",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "מאשה פרץ, צעירה דעתנית מנתיבות שמאובחנת בהפרעה דו-קוטבית, מאושפזת לאחר התקף מאני. בטיפול אצל הפסיכיאטר שהיא מכנה דוקטור יוהן היא נאבקת על חירותה ועל אהבה.",
+   "rec": {
+    "text": "הספר היפה הזה נוגע בהרבה נקודות רגישות, יש בו המון הומור",
+    "by": "ביקורת קוראים, סימניה",
+    "url": "https://simania.co.il/showReview.php?reviewId=138246"
+   },
+   "url": "https://simania.co.il/bookdetails.php?item_id=1029003",
+   "cover": "https://cdn.simania.co.il/bookimages/covers102/1029003.jpg"
+  },
+  {
+   "kind": "book",
+   "title": "זאב זאב",
+   "author": "ננו שבתאי",
+   "publisher": "בבל",
+   "isbn": "",
+   "published": "2026-11",
+   "lang": "he",
+   "interest": "Israeli literature",
+   "about": "זאב ואיילת מתאהבים ונבלעים זה בזה, עד שהקשר נעשה הרסני. רומן על זוגיות מתעללת, מניפולציה ותלות.",
+   "rec": {
+    "text": "בסוף הספר הבנתי שקראתי יצירת מופת",
+    "by": "ביקורת קוראים, סימניה",
+    "url": "https://simania.co.il/showReview.php?reviewId=138235"
+   },
+   "url": "https://simania.co.il/bookdetails.php?item_id=1029021",
+   "cover": "https://cdn.simania.co.il/bookimages/covers102/1029021.jpg"
   }
  ]
 }
