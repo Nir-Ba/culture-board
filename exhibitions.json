@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "items": [
   {
    "kind": "exhibition",
@@ -79,15 +79,15 @@
   {
    "kind": "exhibition",
    "museum": "tam",
-   "title": "טום וסלמן: בגדול / מאוסף מרי וחוזה מוגרבי",
+   "title": "עבד עאבדי: הווה ללא זמן",
    "sub": "",
-   "curator": "שחר מולכו",
-   "about": "טום וֶסֶלמן (2004–1931) , מדמויות המפתח של הפופ־ארט האמריקאי בשנות ה־60, יצר דימויים נועזים וישירים כמו התרבות שהם שיקפו. באמצעות תיאורי טבע דומם ועירום – מקוטעים, שטוחים ומונומנטליים – הוא דמיין מחדש את מסורת הציור בעידן רווי בפרסום ובמופעי מדיה.",
-   "start": "2026-06-11",
-   "end": "2026-12-26",
+   "curator": "קובי בן-מאיר",
+   "about": "התערוכה סוקרת את הקריירה האמנותית של עבד עאבדי (נולד בחיפה ב־1942), מגדולי האמנים הפלסטינים בדור שאחרי 1948. במהלך שישה עשורים של יצירה בציור, בהדפס, באיור, בעיצוב ובפיסול הטביע עאבדי חותם בל יימחה על התרבות המקומית.",
+   "start": "2027-01-12",
+   "end": "2027-07-03",
    "rec": null,
-   "url": "https://www.tamuseum.org.il/he/exhibition/tom-wesselmann-all-out-marie-and-jose-mugrabi-collection/",
-   "image": "https://storage.googleapis.com/tama-static/images/Wesselmann_Main.2e16d0ba.fill-1200x630.jpg",
+   "url": "https://www.tamuseum.org.il/he/exhibition/abed-abdi-present-without-time/",
+   "image": "https://storage.googleapis.com/tama-static/images/Abed_Abdi_009.2e16d0ba.fill-1200x630.jpg",
    "lang": "he"
   },
   {
@@ -116,6 +116,48 @@
    "rec": null,
    "url": "https://www.tamuseum.org.il/he/exhibition/merav-shacham-are-you-still-there-human-intimacy-machine/",
    "image": "https://storage.googleapis.com/tama-static/images/Merav-Shacham_Main.2e16d0ba.fill-1200x630.jpg",
+   "lang": "he"
+  },
+  {
+   "kind": "exhibition",
+   "museum": "muza",
+   "title": "עדות מקומית 2026",
+   "sub": "תערוכת צילום העיתונות והצילום הדוקומנטרי הגדולה בישראל",
+   "curator": "איליה יפימוביץ'",
+   "about": "עדות מקומית, תערוכת צילום העיתונות והצילום הדוקומנטרי הגדולה בישראל, מוצגת השנה בפעם ה־23 במוז\"א, מוזיאון ארץ־ישראל, תל אביב.",
+   "start": "2026-12-04",
+   "end": "2027-02-06",
+   "rec": null,
+   "url": "https://www.eretzmuseum.org.il/exhibitions/%d7%a2%d7%93%d7%95%d7%aa-%d7%9e%d7%a7%d7%95%d7%9e%d7%99%d7%aa-2026/",
+   "image": "https://www.eretzmuseum.org.il/wp-content/uploads/2026/11/62_elibasriצילום-אלי-בצרי_עדות-מקומית-2026.jpg",
+   "lang": "he"
+  },
+  {
+   "kind": "exhibition",
+   "museum": "muza",
+   "title": "חשיפה קצרה",
+   "sub": "תערוכת פופ אפ",
+   "curator": "גלעד בר-שלו",
+   "about": "המצלמה החד־פעמית היא כלי צנוע ומוגבל. היא אינה מאפשרת שליטה על המיקוד או על החשיפה, ואין בה מסך שמאפשר לבחון את התוצאה ולצלם שוב. כל לחיצה היא הכרעה, כל פריים הוא בלתי הפיך. מתוך רצון לבחון מה מאפשרת מצלמה כזו, פורסם קול קורא פתוח לצלמות ולצלמים.",
+   "start": "2026-12-15",
+   "end": "2027-01-16",
+   "rec": null,
+   "url": "https://www.eretzmuseum.org.il/exhibitions/%d7%97%d7%a9%d7%99%d7%a4%d7%94-%d7%a7%d7%a6%d7%a8%d7%94/",
+   "image": "https://www.eretzmuseum.org.il/wp-content/uploads/2026/12/חשיפה-קצרה_נועם-רחמילביץ׳.jpg",
+   "lang": "he"
+  },
+  {
+   "kind": "exhibition",
+   "museum": "muza",
+   "title": "דיאלוג עכשווי",
+   "sub": "אמנים חוקרים את אוסף מוז\"א",
+   "curator": "ילנה אלגרט-שרון, אנריאטה אליעזר ברונר, רחל בונפיל, מאיה כהן-מוסק, ד\"ר אלי כהן ששון, ד\"ר יואב פרחי",
+   "about": "רוח החקירה והיצירה של הביאנלה השלישית ממשיכה להתקיים בביתני הקבע של המוזיאון, בהם מוצגים פרויקטים ייחודיים שנוצרו בשיתוף פעולה בין אוצרות ואוצרי המוזיאון ליוצרות ויוצרים מתחומים שונים.",
+   "start": "2026-04-20",
+   "end": "2027-01-31",
+   "rec": null,
+   "url": "https://www.eretzmuseum.org.il/exhibitions/%d7%93%d7%99%d7%90%d7%9c%d7%95%d7%92-%d7%a2%d7%9b%d7%a9%d7%95%d7%95%d7%99/",
+   "image": "https://www.eretzmuseum.org.il/wp-content/uploads/2026/07/RoniYeheskel_Biennale26_MUZA-DanielHanochPhotographer-12-scaled.jpg",
    "lang": "he"
   },
   {
@@ -177,6 +219,20 @@
   {
    "kind": "exhibition",
    "museum": "muza",
+   "title": "יהודית שדור, מגזרות נייר, 1970-1980",
+   "sub": "תצוגה מיוחדת בביתן לתרבות יהודית ולפולקלור",
+   "curator": "מאיה מוסק",
+   "about": "אמנות מגזרת הנייר עתיקת יומין ומוכרת בארצות המזרח הרחוק בשימוש בתיאטרון צלליות, לקישוט ונוי.",
+   "start": "2025-03-10",
+   "end": "2027-01-30",
+   "rec": null,
+   "url": "https://www.eretzmuseum.org.il/exhibitions/%d7%aa%d7%a6%d7%95%d7%92%d7%94-%d7%9e%d7%99%d7%95%d7%97%d7%93%d7%aa-%d7%91%d7%91%d7%99%d7%aa%d7%9f-%d7%9c%d7%aa%d7%a8%d7%91%d7%95%d7%aa-%d7%99%d7%94%d7%95%d7%93%d7%99%d7%aa-%d7%95%d7%9c%d7%a4%d7%95/",
+   "image": "https://www.eretzmuseum.org.il/wp-content/uploads/2025/03/מגזרת-נייר2-רות-שדור.jpg",
+   "lang": "he"
+  },
+  {
+   "kind": "exhibition",
+   "museum": "muza",
    "title": "מוצג מיוחד: גלויות ללא גבולות",
    "sub": "גלויות מאוספי המוזיאון, 1930-1870",
    "curator": "רחל בונפיל",
@@ -195,7 +251,7 @@
    "sub": "תצוגה מיוחדת",
    "curator": "מאיה כהן-מוסק",
    "about": "מגזרת נייר נוצרת על ידי חיתוך מדויק וגריעת חומר היוצרים דימויים ועיטורים מורכבים. אמנות מגזרות הנייר עתיקת יומין ומוכרת בארצות המזרח הרחוק בשימוש בתיאטרון צלליות ולקישוט בחגיגות ובטקסים.",
-   "start": "2027-01-01",
+   "start": "2027-02-01",
    "end": "2027-06-01",
    "rec": null,
    "url": "https://www.eretzmuseum.org.il/exhibitions/%d7%99%d7%95%d7%a1%d7%a3-%d7%95%d7%99%d7%96%d7%a0%d7%99%d7%a6%d7%a8-%d7%9e%d7%92%d7%96%d7%a8%d7%95%d7%aa-%d7%a0%d7%99%d7%99%d7%a8/",
