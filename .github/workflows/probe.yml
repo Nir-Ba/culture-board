@@ -1,0 +1,14 @@
+name: probe
+on:
+  push:
+    branches: [claude/project-thread-y1w1bl]
+    paths: [tools/probe.js]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm i --no-save --no-package-lock linkedom@0.18.15
+      - run: node tools/probe.js
