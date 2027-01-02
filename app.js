@@ -163,6 +163,8 @@ $("grid").addEventListener("click",e=>{
   if(x){const k=x.dataset.visit,s=prefs.visit;if(s[k])delete s[k];else{const it=exhibits.items.find(i=>exKey(i)===k);if(it){s[k]=it;lastSaved=k}}save();renderBoard();return}
   const v=e.target.closest("[data-see]");
   if(v){const k=v.dataset.see,s=prefs.seen;if(s[k])delete s[k];else{const it=shows.items.find(x=>showKey(x)===k);if(it){s[k]=it;lastSaved=k}}save();renderBoard();return}
+  const sc=e.target.closest("[data-sched]");if(sc){openSchedule(sc.dataset.sched);return}
+  const card=e.target.closest("[data-show]");if(card&&!e.target.closest("a,button")){openSchedule(card.dataset.show);return}
   const b=e.target.closest("[data-save]");if(!b)return;const k=b.dataset.save,s=prefs.saved;
   if(s[k])delete s[k];else{const it=(since?explore.items:feed.items).find(x=>keyOf(x)===k);if(it){s[k]=Object.assign({},it,coverCache[k]||{});lastSaved=k}}
   save();renderBoard();
@@ -177,7 +179,8 @@ const fmtDate=d=>{if(!d)return "";const [y,m,dd]=d.split("-");return `${+dd}.${+
 function showCard(s){
   const k=showKey(s),on=!!prefs.seen[k],rec=s.rec&&s.rec.text?s.rec:null,recUrl=rec&&safeUrl(rec.url),url=safeUrl(s.url);
   const credits=[s.by&&`מאת ${s.by}`,s.director&&`בימוי ${s.director}`].filter(Boolean).join(" · ");
-  return `<article class="card" dir="rtl" lang="he">
+  const n=upcoming(s).length;
+  return `<article class="card" dir="rtl" lang="he" data-show="${esc(k)}" title="לוח ההצגות">
   <div class="head">
     <div class="cov" style="background:${COLORS[hash(k)%COLORS.length]}">${posterTag(s,"פוסטר "+s.title)||esc(s.title)}</div>
     <div>
@@ -191,9 +194,29 @@ function showCard(s){
   ${rec?`<blockquote class="rec"><q>${esc(rec.text)}</q><span class="by">${recUrl?`<a href="${esc(recUrl)}" target="_blank" rel="noopener">${esc(rec.by)}</a>`:esc(rec.by)}${rec.via?` · מצוטט באתר התיאטרון`:""}</span></blockquote>`:`<p class="why"><b>ביקורת:</b> NA</p>`}
   <div class="acts">
     <button data-see="${esc(k)}" class="${on?"on":""}" aria-pressed="${on}">${on?"Saved":"Want to see"}</button>
+    ${n?`<button data-sched="${esc(k)}">לוח הצגות (${n})</button>`:""}
     ${url?`<a href="${esc(url)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:""}
   </div></article>`;
 }
+// ---------- full schedule of one show, opened by tapping its card ----------
+const todayISO=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
+function upcoming(s){const t=todayISO();return (Array.isArray(s.dates)?s.dates:[]).filter(p=>p&&p.d>=t)}
+const HEB_DAYS=["ראשון","שני","שלישי","רביעי","חמישי","שישי","שבת"];
+function openSchedule(k){
+  const s=shows.items.find(x=>showKey(x)===k)||prefs.seen[k];if(!s)return;
+  const list=upcoming(s),url=safeUrl(s.url);let mo="",rows="";
+  for(const p of list){
+    const dt=new Date(p.d+"T12:00:00"),m=dt.toLocaleDateString("he-IL",{month:"long",year:"numeric"});
+    if(m!==mo){mo=m;rows+=`<li class="mo">${esc(m)}</li>`}
+    const buy=safeUrl(p.buy);
+    rows+=`<li><span class="dd">יום ${HEB_DAYS[dt.getDay()]}, ${esc(fmtDate(p.d))}</span><span class="tt">${esc(p.t||"")}</span><span class="nt">${esc(p.note||"")}</span>${buy?`<a href="${esc(buy)}" target="_blank" rel="noopener">לרכישה</a>`:""}</li>`;
+  }
+  const d=$("sched");
+  d.innerHTML=`<div class="sh"><div style="flex:1"><h2 id="schedTitle">${esc(s.title)}</h2><div class="sub">${esc(theatreName(s.theatre))} · ${list.length?`${list.length} הצגות מתוכננות`:"אין מועדים"}</div></div><button class="x" data-close aria-label="סגירה">✕</button></div>
+  ${list.length?`<ol>${rows}</ol>`:`<p class="none">${s.dates?"אין הצגות מתוכננות כרגע.":"לוח ההצגות ייטען בעדכון השבועי הבא."}${url?` <a href="${esc(url)}" target="_blank" rel="noopener">לאתר התיאטרון</a>`:""}</p>`}`;
+  if(typeof d.showModal==="function")d.showModal();else d.setAttribute("open","");
+}
+$("sched").addEventListener("click",e=>{const d=$("sched");if(e.target.closest("[data-close]")||e.target===d){d.close?d.close():d.removeAttribute("open")}});
 function renderTheatre(){
   const seenList=Object.values(prefs.seen||{});
   $("status").textContent=shows.updated?`${shows.items.length} shows at Habima, Cameri and Gesher`:"Theatre in Tel Aviv";

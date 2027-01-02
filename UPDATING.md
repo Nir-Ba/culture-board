@@ -70,3 +70,8 @@ If a site can't be read, its items from the last update are kept. Parsers: `tool
 Notes: TAM `og:image` links are signed and expire in days, so the parser strips the query string (the plain URL works).
 TAM labels write "אוצרוּת" with the presentation-form letter U+FB35, so labels are matched on bare Hebrew letters.
 Reviews: never invent a quote, critic or URL; new items get `rec: null` (the app shows "ביקורת: NA") until a real review is added by hand.
+
+### Performance schedule (`dates`)
+Each show has `dates`: every upcoming performance the theatre lists, at most a year ahead, sorted:
+`[{"d":"2027-01-27","t":"19:00","note":"כתוביות בעברית","buy":"https://tickets.cameri.co.il/order/46029"}]`
+(`note` and `buy` are optional). The app hides past dates and shows the list when a show card is tapped.

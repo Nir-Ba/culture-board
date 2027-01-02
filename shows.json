@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "items": [
   {
    "kind": "show",
@@ -17,7 +17,84 @@
     "רונית אפל"
    ],
    "about": "עיבוד בימתי לסרט הקאלט \"הרפתקאותיה של פריסילה מלכת המדבר\". המחזמר עוקב אחר חבורה צבעונית במיוחד- 3 מלכות דראג שיוצאות באוטובוס ורוד שאותו הן מכנות \"פריסילה\" למסע מצחיק ומרגש בדרכן להעלות מופע דראג בקצה העולם.",
-   "next": "2026-12-31",
+   "next": "2027-01-02",
+   "dates": [
+    {
+     "d": "2027-01-02",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51188"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51189"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51190"
+    },
+    {
+     "d": "2027-01-05",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51191"
+    },
+    {
+     "d": "2027-01-06",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51192"
+    },
+    {
+     "d": "2027-01-07",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51193"
+    },
+    {
+     "d": "2027-02-01",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51309"
+    },
+    {
+     "d": "2027-02-02",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51310"
+    },
+    {
+     "d": "2027-02-03",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51311"
+    },
+    {
+     "d": "2027-02-04",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51312"
+    },
+    {
+     "d": "2027-02-05",
+     "t": "12:30",
+     "buy": "https://tickets.habima.co.il/order/51313"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51314"
+    },
+    {
+     "d": "2027-02-08",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51315"
+    },
+    {
+     "d": "2027-02-09",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51316"
+    },
+    {
+     "d": "2027-02-10",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51317"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%D7%A4%D7%A8%D7%99%D7%A1%D7%99%D7%9C%D7%94-%D7%9E%D7%9C%D7%9B%D7%AA-%D7%94%D7%9E%D7%93%D7%91%D7%A8/",
    "image": "https://www.habima.co.il/wp-content/uploads/2024/12/345X465-פריסילה-עידו-223x300.jpg",
@@ -40,6 +117,43 @@
    ],
    "about": "הקומדיה הקלאסית של ז׳ורז׳ פדו חוזרת לבמה בגרסה בועטת, מהירה וסוערת, בתרגום חדש וקולח של אלי ביז׳אווי. חשד קטן בין בני זוג מצית תגובת שרשרת מטורפת: מכתב פיתוי אנונימי, זהות כפולה מפתיעה, ומלון ׳רונדוו׳ אחד שבו הכול משתבש.",
    "next": "2027-01-10",
+   "dates": [
+    {
+     "d": "2027-01-10",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51166"
+    },
+    {
+     "d": "2027-01-11",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51167"
+    },
+    {
+     "d": "2027-01-12",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51168"
+    },
+    {
+     "d": "2027-01-13",
+     "t": "21:00",
+     "buy": "https://tickets.habima.co.il/order/51169"
+    },
+    {
+     "d": "2027-02-21",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51292"
+    },
+    {
+     "d": "2027-02-22",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51293"
+    },
+    {
+     "d": "2027-02-23",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51170"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%D7%99%D7%AA%D7%95%D7%A9-%D7%91%D7%A8%D7%90%D7%A9/",
    "image": "https://www.habima.co.il/wp-content/uploads/2026/05/496X818-יתוש-בראש-NEW-1-182x300.jpg",
@@ -62,6 +176,18 @@
    ],
    "about": "בימים סוערים של הפיכה אלימה ועקובה מדם, בעלי השררה נמלטים ומותירים מאחור תינוק חסר ישע - בנו של המושל שהודח. גרושה, נערת המטבח הפשוטה מוצאת את התינוק ובמעשה חסד אמיץ, מחליטה להצילו ולהימלט למקום מבטחים.",
    "next": "2027-01-19",
+   "dates": [
+    {
+     "d": "2027-01-19",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51176"
+    },
+    {
+     "d": "2027-01-20",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51177"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%D7%9E%D7%A2%D7%92%D7%9C-%D7%94%D7%92%D7%99%D7%A8/",
    "image": "https://www.habima.co.il/wp-content/uploads/2025/04/496X818-מעגל-הגיר-הקווקזי-182x300.jpg",
@@ -84,6 +210,58 @@
    ],
    "about": "אחרי חמישים שנה של זוגיות מאושרת ושלושה ילדים, מחליטים איזי ותיקי לסיים את החיים יחד בשלווה ובנחת, בתאריך ובשעה שנקבעו מראש, עם ערכת ״קלין אקזיט״. הבית כולו ערוך לשבעה, הכיבוד כבר מוכן ומכתבי הפרידה מסודרים על השולחן.",
    "next": "2027-01-21",
+   "dates": [
+    {
+     "d": "2027-01-21",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51178"
+    },
+    {
+     "d": "2027-01-22",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51179"
+    },
+    {
+     "d": "2027-01-23",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51233"
+    },
+    {
+     "d": "2027-02-11",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51300"
+    },
+    {
+     "d": "2027-02-12",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51301"
+    },
+    {
+     "d": "2027-02-13",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51302"
+    },
+    {
+     "d": "2027-03-06",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51417"
+    },
+    {
+     "d": "2027-03-07",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51418"
+    },
+    {
+     "d": "2027-03-08",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51419"
+    },
+    {
+     "d": "2027-03-09",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51420"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%D7%9C%D7%94%D7%AA%D7%A8%D7%90%D7%95%D7%AA-%D7%95%D7%AA%D7%95%D7%93%D7%94-%D7%A2%D7%9C-%D7%94%D7%A7%D7%A8%D7%9E%D7%A9%D7%A0%D7%99%D7%98/",
    "image": "https://www.habima.co.il/wp-content/uploads/2025/11/496X818-להתראות-ותודה-על-הקרמשניט-חדש-א-182x300.jpg",
@@ -106,6 +284,68 @@
    ],
    "about": "סוף שנות התשעים. מוצב מושלג על גבול לבנון. קבוצת לוחמים לכודים בשגרת מלחמה מתמשכת, בעוד הם חולמים על אהבה, סקס ואינטימיות, ומשתוקקים לחיים אחרים נורמליים של צעירים בני גילם.",
    "next": "2027-01-14",
+   "dates": [
+    {
+     "d": "2027-01-14",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51171"
+    },
+    {
+     "d": "2027-01-15",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51172"
+    },
+    {
+     "d": "2027-01-16",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51173"
+    },
+    {
+     "d": "2027-01-17",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51174"
+    },
+    {
+     "d": "2027-01-18",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51175"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51303"
+    },
+    {
+     "d": "2027-02-15",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51304"
+    },
+    {
+     "d": "2027-02-16",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51373"
+    },
+    {
+     "d": "2027-02-16",
+     "t": "20:30",
+     "buy": "https://tickets.habima.co.il/order/51305"
+    },
+    {
+     "d": "2027-02-17",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51306"
+    },
+    {
+     "d": "2027-03-30",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51437"
+    },
+    {
+     "d": "2027-03-31",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51438"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%99%d7%95%d7%a1%d7%99-%d7%95%d7%92%d7%90%d7%92%d7%a8/",
    "image": "https://www.habima.co.il/wp-content/uploads/2026/05/496X818-יוסי-וגאגר-NEW-1-182x300.jpg",
@@ -127,6 +367,78 @@
    ],
    "about": "לאחר כמעט שלושים שנות נתק, חמישה חברי ילדות נפגשים מחדש. המפגש מציף זיכרונות משותפים, ובפרט אירוע מטלטל אחד שהחבורה בחרה להדחיק. כעת, לאחר שנים של התעלמות ובריחה, הם נאלצים לשוב ולהתעמת עם סוד מהעבר ועם המחיר שכל אחד מהם שילם ומשלם בחייו.",
    "next": "2027-01-27",
+   "dates": [
+    {
+     "d": "2027-01-27",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51160"
+    },
+    {
+     "d": "2027-01-28",
+     "t": "19:30",
+     "buy": "https://tickets.habima.co.il/order/51161"
+    },
+    {
+     "d": "2027-01-29",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51162"
+    },
+    {
+     "d": "2027-01-30",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51163"
+    },
+    {
+     "d": "2027-01-31",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51164"
+    },
+    {
+     "d": "2027-02-01",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51273"
+    },
+    {
+     "d": "2027-02-19",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51451"
+    },
+    {
+     "d": "2027-02-20",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51289"
+    },
+    {
+     "d": "2027-02-21",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51290"
+    },
+    {
+     "d": "2027-03-17",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51426"
+    },
+    {
+     "d": "2027-03-18",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51427"
+    },
+    {
+     "d": "2027-03-19",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51428"
+    },
+    {
+     "d": "2027-03-20",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51429"
+    },
+    {
+     "d": "2027-03-21",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51430"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%94%d7%97%d7%91%d7%95%d7%a8%d7%94/",
    "image": "https://www.habima.co.il/wp-content/uploads/2026/08/496X818-החבורה-חדש-1-182x300.jpg",
@@ -149,6 +461,83 @@
    ],
    "about": "לסייה הכריזמטי סוחף אחריו קבוצת צעירים, שמחליטה לנטוש את בית ההורים ולהקים חברה שיתופית בארץ רחוקה. אלא שלצד התשוקה והאידיאולוגיה, הולכים ומתרחבים הסדקים שבין הקבוצה לבין הפרט: קלרה ולסייה נקרעים בין אהבתם לבין המשימה הגדולה שלקחו על עצמם.",
    "next": "2027-01-15",
+   "dates": [
+    {
+     "d": "2027-01-15",
+     "t": "12:00",
+     "buy": "https://tickets.habima.co.il/order/51148"
+    },
+    {
+     "d": "2027-01-16",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51232"
+    },
+    {
+     "d": "2027-01-17",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51149"
+    },
+    {
+     "d": "2027-01-18",
+     "t": "17:00",
+     "buy": "https://tickets.habima.co.il/order/51150"
+    },
+    {
+     "d": "2027-01-18",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51151"
+    },
+    {
+     "d": "2027-02-07",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51279"
+    },
+    {
+     "d": "2027-02-08",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51280"
+    },
+    {
+     "d": "2027-02-09",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51281"
+    },
+    {
+     "d": "2027-02-09",
+     "t": "21:00",
+     "buy": "https://tickets.habima.co.il/order/51282"
+    },
+    {
+     "d": "2027-03-27",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51431"
+    },
+    {
+     "d": "2027-03-28",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51432"
+    },
+    {
+     "d": "2027-03-29",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51433"
+    },
+    {
+     "d": "2027-03-30",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51434"
+    },
+    {
+     "d": "2027-03-30",
+     "t": "21:00",
+     "buy": "https://tickets.habima.co.il/order/51435"
+    },
+    {
+     "d": "2027-03-31",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51436"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%94%d7%91%d7%99%d7%aa%d7%94/",
    "image": "https://www.habima.co.il/wp-content/uploads/2026/10/496X818-הביתה-NEW-182x300.jpg",
@@ -169,7 +558,64 @@
     "מיקי פלג רוטשטיין"
    ],
    "about": "על רקע תל אביב הקטנה - בין החולות, הכרמים והים - מסתובב הדוד פרץ וליבו הומה. פרץ נשוי ליונה, אישה עם פני ירח ולב טוב. אבל מושא תשוקתו היא גאולה, אישה עם עיניים של נמר ורצון לטרוף את העולם.",
-   "next": "2026-12-31",
+   "next": "2027-01-02",
+   "dates": [
+    {
+     "d": "2027-01-02",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51132"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51133"
+    },
+    {
+     "d": "2027-02-13",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51263"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51264"
+    },
+    {
+     "d": "2027-02-15",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51265"
+    },
+    {
+     "d": "2027-02-16",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51266"
+    },
+    {
+     "d": "2027-03-07",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51396"
+    },
+    {
+     "d": "2027-03-08",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51401"
+    },
+    {
+     "d": "2027-03-09",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51402"
+    },
+    {
+     "d": "2027-03-10",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51403"
+    },
+    {
+     "d": "2027-03-12",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51404"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%94%d7%93%d7%95%d7%93-%d7%a4%d7%a8%d7%a5-%d7%9e%d7%9e%d7%a8%d7%99%d7%90/",
    "image": "https://www.habima.co.il/wp-content/uploads/2026/08/496X818-הדוד-פרץ-TEXT-1-182x300.jpg",
@@ -189,6 +635,98 @@
    ],
    "about": "יוחנן, רווק מזדקן צמא לאהבה, נכנס לקנות קונדומים בבית המרקחת של בלה, רווקה מזדקנת צמאה לאהבה. משני צידי הדלפק מתפתח בינו לבינה רגע נדיר של קרבה. הרומנטיקה נקטעת כשלבית המרקחת נכנס שמואל, רווק וסוחר קונדומים שנחוש להיפטר מהסחורה, ומציע ליוחנן עסקה משתלמת.",
    "next": "2027-01-11",
+   "dates": [
+    {
+     "d": "2027-01-11",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51137"
+    },
+    {
+     "d": "2027-01-12",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51138"
+    },
+    {
+     "d": "2027-01-13",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51197"
+    },
+    {
+     "d": "2027-01-16",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51139"
+    },
+    {
+     "d": "2027-01-17",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51208"
+    },
+    {
+     "d": "2027-01-18",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51209"
+    },
+    {
+     "d": "2027-02-18",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51327"
+    },
+    {
+     "d": "2027-02-19",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51267"
+    },
+    {
+     "d": "2027-02-20",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51268"
+    },
+    {
+     "d": "2027-02-21",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51269"
+    },
+    {
+     "d": "2027-02-22",
+     "t": "19:30",
+     "buy": "https://tickets.habima.co.il/order/51270"
+    },
+    {
+     "d": "2027-03-21",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51408"
+    },
+    {
+     "d": "2027-03-22",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51409"
+    },
+    {
+     "d": "2027-03-23",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51410"
+    },
+    {
+     "d": "2027-03-25",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51411"
+    },
+    {
+     "d": "2027-03-26",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51412"
+    },
+    {
+     "d": "2027-03-27",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51413"
+    },
+    {
+     "d": "2027-03-28",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51414"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%a1%d7%95%d7%97%d7%a8%d7%99-%d7%92%d7%95%d7%9e%d7%99/",
    "image": "https://www.habima.co.il/wp-content/uploads/2026/06/496X818-סוחרי-גומי-1-1-182x300.jpg",
@@ -209,6 +747,83 @@
    ],
    "about": "בחנות פרחים קטנה נובט לו סוד מפוקפק: צמח אקזוטי עם תיאבון בלתי נשלט... לבני אדם. סימור, מוכר פרחים תמים וחסר מזל, מאוהב בסתר באודרי, חברתו היפהפייה לעבודה, שחולמת על חיים טובים יותר. הכול משתנה כשסימור מוצא ברחוב צמח מסתורי מזן שאיש לא ראה מעולם.",
    "next": "2027-03-13",
+   "dates": [
+    {
+     "d": "2027-03-13",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51458"
+    },
+    {
+     "d": "2027-03-14",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51459"
+    },
+    {
+     "d": "2027-03-15",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51219"
+    },
+    {
+     "d": "2027-03-16",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51460"
+    },
+    {
+     "d": "2027-03-17",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51254"
+    },
+    {
+     "d": "2027-03-20",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51195"
+    },
+    {
+     "d": "2027-03-21",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51470"
+    },
+    {
+     "d": "2027-03-25",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51386"
+    },
+    {
+     "d": "2027-04-19",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51354"
+    },
+    {
+     "d": "2027-04-20",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51355"
+    },
+    {
+     "d": "2027-04-23",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51462"
+    },
+    {
+     "d": "2027-04-24",
+     "t": "21:00",
+     "buy": "https://tickets.habima.co.il/order/51463"
+    },
+    {
+     "d": "2027-04-25",
+     "t": "17:00",
+     "buy": "https://tickets.habima.co.il/order/51464"
+    },
+    {
+     "d": "2027-04-26",
+     "t": "17:00",
+     "buy": "https://tickets.habima.co.il/order/51465"
+    },
+    {
+     "d": "2027-04-28",
+     "t": "21:00",
+     "buy": "https://tickets.habima.co.il/order/51466"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%97%d7%a0%d7%95%d7%aa-%d7%a7%d7%98%d7%a0%d7%94-%d7%95%d7%9e%d7%98%d7%a8%d7%99%d7%a4%d7%94/",
    "image": "https://www.habima.co.il/wp-content/uploads/2026/11/LSOH-Web2-223x300.jpg",
@@ -229,6 +844,78 @@
    ],
    "about": "אלה, פסיכולוגית בת 42 ואם חד-הורית לילד על הרצף האוטיסטי, מקבלת שיחת טלפון דחופה מ-א', מטופל מסתורי שנואש לפגישה מיידית. כשהוא מגיע, מתברר שהמטופל אינו אלא אלוהים, בורא עולם בכבודו ובעצמו, הסובל מדיכאון עמוק.",
    "next": "2027-01-21",
+   "dates": [
+    {
+     "d": "2027-01-21",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51165"
+    },
+    {
+     "d": "2027-01-22",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51328"
+    },
+    {
+     "d": "2027-01-23",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51154"
+    },
+    {
+     "d": "2027-01-23",
+     "t": "21:00",
+     "buy": "https://tickets.habima.co.il/order/51155"
+    },
+    {
+     "d": "2027-02-10",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51278"
+    },
+    {
+     "d": "2027-02-11",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51283"
+    },
+    {
+     "d": "2027-02-13",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51284"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51285"
+    },
+    {
+     "d": "2027-02-15",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51286"
+    },
+    {
+     "d": "2027-03-22",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51446"
+    },
+    {
+     "d": "2027-03-23",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51447"
+    },
+    {
+     "d": "2027-03-24",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51448"
+    },
+    {
+     "d": "2027-03-25",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51449"
+    },
+    {
+     "d": "2027-03-25",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51450"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%90%d7%95%d7%99-%d7%90%d7%9c%d7%95%d7%94%d7%99%d7%9d/",
    "image": "https://www.habima.co.il/wp-content/uploads/2026/02/345X465-אוי-אלוהים-223x300.jpg",
@@ -251,6 +938,73 @@
    ],
    "about": "עיבוד בימתי מרהיב לאחד הרומאנים האהובים בכל הזמנים, פרי עטו של הסופר והעיתונאי היהודי-אוסטרי שטפן צוויג, מגיע לתיאטרון הבימה בבכורה עולמית, בעיבוד מפתיע של אחד הבמאים הוותיקים והמוערכים ביותר בישראל, חנן שניר.",
    "next": "2027-01-24",
+   "dates": [
+    {
+     "d": "2027-01-24",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51156"
+    },
+    {
+     "d": "2027-01-25",
+     "t": "20:30",
+     "buy": "https://tickets.habima.co.il/order/51157"
+    },
+    {
+     "d": "2027-01-26",
+     "t": "17:00",
+     "buy": "https://tickets.habima.co.il/order/51158"
+    },
+    {
+     "d": "2027-01-26",
+     "t": "20:30",
+     "buy": "https://tickets.habima.co.il/order/51159"
+    },
+    {
+     "d": "2027-02-04",
+     "t": "18:00",
+     "buy": "https://tickets.habima.co.il/order/51274"
+    },
+    {
+     "d": "2027-02-04",
+     "t": "21:00",
+     "buy": "https://tickets.habima.co.il/order/51275"
+    },
+    {
+     "d": "2027-02-05",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51276"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51277"
+    },
+    {
+     "d": "2027-03-10",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51421"
+    },
+    {
+     "d": "2027-03-11",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51422"
+    },
+    {
+     "d": "2027-03-12",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51423"
+    },
+    {
+     "d": "2027-03-13",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51424"
+    },
+    {
+     "d": "2027-03-14",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51425"
+    }
+   ],
    "rec": {
     "text": "זוהי הצגה טובה מאוד, אלגנטית, מעודנת ובקצב מדויק",
     "by": "דפנה הראל כפיר, פואנטה",
@@ -278,6 +1032,33 @@
    ],
    "about": "מה היא משפחה ישראלית? אילו פעולות מגדירות אותה: הקידוש, הצפייה בחדשות, ההומור, הבישולים, חידון הטריוויה?",
    "next": "2027-01-19",
+   "dates": [
+    {
+     "d": "2027-01-19",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51152"
+    },
+    {
+     "d": "2027-01-20",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51153"
+    },
+    {
+     "d": "2027-02-16",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51287"
+    },
+    {
+     "d": "2027-02-17",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51288"
+    },
+    {
+     "d": "2027-03-15",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51444"
+    }
+   ],
    "rec": {
     "text": "הצגה שכל ישראלי צריך לראות. שחקנים נהדרים.",
     "by": "דפנה הראל כפיר, פואנטה",
@@ -305,6 +1086,13 @@
    ],
    "about": "דרמת מתח רפואית העוקבת אחר יחידת IVF בבית חולים, בעולם שבו רפואת פריון ושחיתות מצטלבים. ד״ר אלכס גולד, רופאה מתמחה בבית החולים ״השקמה״, מתקשה לעכל את התאבדותו של בעלה, ד״ר יונתן גולד, מנהל יחידת ה-IVF, ששם קץ לחייו בין כותלי בית החולים.",
    "next": "2027-03-04",
+   "dates": [
+    {
+     "d": "2027-03-04",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51443"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%9e%d7%9c%d7%90%d7%9b%d7%99%d7%9d-%d7%91%d7%9c%d7%91%d7%9f/",
    "image": "https://www.habima.co.il/wp-content/uploads/2025/09/496X818-A-מלאכים-בלבן-1-182x300.jpg",
@@ -327,6 +1115,28 @@
    ],
    "about": "אודי ותמר הם זוג רגיל, עם אוברדרפט רגיל ומשכנתא מפלצתית באופן רגיל. כשהם נקלעים למצוקה כלכלית ופונים לבנק לבקשת עזרה, הם מגלים שהדרך היחידה להיפטר מהמשכנתא כרוכה במוות של אחד מבני הזוג.",
    "next": "2027-01-28",
+   "dates": [
+    {
+     "d": "2027-01-28",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51183"
+    },
+    {
+     "d": "2027-01-29",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51184"
+    },
+    {
+     "d": "2027-01-30",
+     "t": "19:00",
+     "buy": "https://tickets.habima.co.il/order/51185"
+    },
+    {
+     "d": "2027-02-27",
+     "t": "21:00",
+     "buy": "https://tickets.habima.co.il/order/51299"
+    }
+   ],
    "rec": {
     "text": "יובל סגל ויעל לבנטל הלכו קצת רחוק מדי",
     "by": "דפנה הראל כפיר, פואנטה",
@@ -351,6 +1161,43 @@
    ],
    "about": "במהלך שנה יוצאת דופן, הן חוות אהבה ואובדן, אכזבה והתפקחות, אבל יודעות שלשלושתן יש, אחרי הכל, גם משהו טוב ביד... דרמה קומית מרגשת, שהפכה להיט בינלאומי, אודות גברים ונשים, לידה ומוות, סקס ושיעורי ריקוד.",
    "next": "2027-01-21",
+   "dates": [
+    {
+     "d": "2027-01-21",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51141"
+    },
+    {
+     "d": "2027-01-22",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51142"
+    },
+    {
+     "d": "2027-01-23",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51143"
+    },
+    {
+     "d": "2027-02-27",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51272"
+    },
+    {
+     "d": "2027-03-18",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51405"
+    },
+    {
+     "d": "2027-03-19",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51406"
+    },
+    {
+     "d": "2027-03-20",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51407"
+    }
+   ],
    "rec": {
     "text": "…והן עושות את זה מושלם – כל אחת מהן.",
     "by": "דפנה הראל כפיר, פואנטה",
@@ -377,6 +1224,23 @@
    ],
    "about": "הן מזמן לא הילדות שהיו, ואפילו כבר לא ממש חברות, אבל כוח משיכה בלתי נראה שואב אותן לאותה מערבולת של פעם. תיבת פנדורה של סודות, כעסים, וזכרונות מודחקים נפתחת בזמן שהן מתאמצות לשחזר את הנאמבר הנוסטלגי של הספייסגירלז שעשו בתיכון.",
    "next": "2027-02-28",
+   "dates": [
+    {
+     "d": "2027-02-28",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51291"
+    },
+    {
+     "d": "2027-03-01",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51415"
+    },
+    {
+     "d": "2027-03-02",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51416"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%9e%d7%99-%d7%90%d7%aa-%d7%97%d7%95%d7%a9%d7%91%d7%aa-%d7%a9%d7%90%d7%aa/",
    "image": "https://www.habima.co.il/wp-content/uploads/2025/08/345X465-מי-את-חושבת-שאת-1-223x300.jpg",
@@ -398,7 +1262,14 @@
     "וונינה פנרס"
    ],
    "about": "נורה חיה כביכול את החלום- יש לה בעל עשיר ומצליח, בית מפואר וילדים מקסימים. אבל הופעתן של דמויות מן העבר מאיימת לחשוף סודות ושקרים שהתאמצה להסתיר, ולערער את יסודות חיי הנישואין שלה; נישואין שניסתה לטפח ולהציל באופן נואש, נישואין שהם מרכז קיומה.",
-   "next": "2026-12-31",
+   "next": "2027-01-02",
+   "dates": [
+    {
+     "d": "2027-01-02",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51147"
+    }
+   ],
    "rec": {
     "text": "אל תוותרו על ההצגה \"בית הבובות\", בעיקר בשל מי שמגלמת את התפקיד הראשי, השחקנית הנפלאה שני כהן.",
     "by": "משה נסטלבאום, מעריב",
@@ -424,6 +1295,33 @@
    ],
    "about": "ההתרגשות מתחלפת בייאוש כשמתחוור לה שקשיים כלכליים מאיימים על קיומו של האירוע. רחל בלוך, כוכבת במה לשעבר ומי שהייתה המאהבת של המנוח, מציעה לעדה מימון מלא של האירוע, ובתמורה היא דורשת לעמוד במרכזו.",
    "next": "2027-01-05",
+   "dates": [
+    {
+     "d": "2027-01-05",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51134"
+    },
+    {
+     "d": "2027-01-06",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51135"
+    },
+    {
+     "d": "2027-01-08",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51136"
+    },
+    {
+     "d": "2027-02-07",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51261"
+    },
+    {
+     "d": "2027-02-08",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51262"
+    }
+   ],
    "rec": {
     "text": "קניג היא שחקנית ממגנטת שלא מפסיקה להפנט את הקהל לרגע.",
     "by": "דפנה הראל כפיר, פואנטה",
@@ -449,6 +1347,33 @@
    ],
    "about": "נינה היא רומנטיקנית חסרת תקנה. היא מכורה לניקיון ולקומדיות רומנטיות. אבל יש לה בעיה - היא לא יצאה מהבית כבר שלוש שנים. יום אחד קורה הגרוע מכל – בנה המרושש והחתיך של בעלת הבית, חוזר מחו\"ל במפתיע ודורש להוציא את נינה.",
    "next": "2027-01-26",
+   "dates": [
+    {
+     "d": "2027-01-26",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51144"
+    },
+    {
+     "d": "2027-01-27",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51145"
+    },
+    {
+     "d": "2027-02-04",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51258"
+    },
+    {
+     "d": "2027-02-05",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51259"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51260"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%9e%d7%a2%d7%91%d7%a8-%d7%9c%d7%93%d7%9c%d7%aa/",
    "image": "https://www.habima.co.il/wp-content/uploads/2023/01/מעבר-לדלת-חדש-תמונת-שער-למובייל-182x300.jpg",
@@ -468,6 +1393,38 @@
    ],
    "about": "ההצגה מגוללת את סיפורם של תושבי שיכון רעוע ביפו ובמרכזם עולה ממרוקו מנהיג חבורת גברים יפואית העונה לשם קזבלן (ובקיצור, מכונה קזה). קזבלן מתאהב בבתו של ראש השיכון, עולה מפולין, המתנגד בתוקף למערכת היחסים בין בתו לבין קזבלן בשל תדמיתו של קזבלן כחסר תרבות.",
    "next": "2027-01-24",
+   "dates": [
+    {
+     "d": "2027-01-24",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51180"
+    },
+    {
+     "d": "2027-01-25",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51181"
+    },
+    {
+     "d": "2027-01-25",
+     "t": "19:00",
+     "buy": "https://tickets.habima.co.il/order/51182"
+    },
+    {
+     "d": "2027-02-24",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51294"
+    },
+    {
+     "d": "2027-02-24",
+     "t": "17:00",
+     "buy": "https://tickets.habima.co.il/order/51296"
+    },
+    {
+     "d": "2027-02-25",
+     "t": "11:00",
+     "buy": "https://tickets.habima.co.il/order/51297"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%a7%d7%96%d7%91%d7%9c%d7%9f/",
    "image": "https://www.habima.co.il/wp-content/uploads/2022/08/קזבלן-עמוד-הבית-למובייל-A-182x300.jpg",
@@ -490,6 +1447,18 @@
    ],
    "about": "המחזמר מבוסס על לחנים מתוך אנתולוגיה לחזנות ספרדית וספר הרומנסות של יצחק לוי. המחזה מתאר הווי של שכונה ספרדית בירושלים של הימים ההם, בשימו דגש על משפחה אחת, משפחת קסטל.",
    "next": "2027-02-18",
+   "dates": [
+    {
+     "d": "2027-02-18",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51307"
+    },
+    {
+     "d": "2027-02-20",
+     "t": "20:00",
+     "buy": "https://tickets.habima.co.il/order/51308"
+    }
+   ],
    "rec": null,
    "url": "https://www.habima.co.il/shows/%d7%91%d7%95%d7%a1%d7%aa%d7%9f-%d7%a1%d7%a4%d7%a8%d7%93%d7%99-2021/",
    "image": "https://www.habima.co.il/wp-content/uploads/2021/11/תמונת-שער-מובייל-בוסתן-ספרדי-1-182x300.jpg",
@@ -511,6 +1480,54 @@
    ],
    "about": "שלושה זוגות מגיעים לקליניקה לטיפול זוגי, ומופתעים לגלות שהם הוזמנו לטיפול קבוצתי. הלם ראשוני, דחף מיידי להסתובב וללכת – והפסיכולוגית? בכלל לא הגיעה. במקומה מחכות להם מעטפות עם משימות, המזמינות אותם לחשוף את מה שבדרך כלל נשאר בין ארבעה קירות.",
    "next": "2027-02-26",
+   "dates": [
+    {
+     "d": "2027-02-26",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46210"
+    },
+    {
+     "d": "2027-02-27",
+     "t": "17:00",
+     "buy": "https://tickets.cameri.co.il/order/46211"
+    },
+    {
+     "d": "2027-02-27",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46212"
+    },
+    {
+     "d": "2027-02-28",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46213"
+    },
+    {
+     "d": "2027-03-01",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46227"
+    },
+    {
+     "d": "2027-03-02",
+     "t": "20:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46228"
+    },
+    {
+     "d": "2027-03-28",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46334"
+    },
+    {
+     "d": "2027-03-29",
+     "t": "11:00",
+     "buy": "https://tickets.cameri.co.il/order/46379"
+    },
+    {
+     "d": "2027-03-29",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/46335"
+    }
+   ],
    "rec": null,
    "url": "https://www.cameri.co.il/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%96%d7%95%d7%92%d7%99/",
    "image": "https://s-cameri-pull-zone.b-cdn.net/wp-content/uploads/2026/11/Untitled-Design-2026-12-23T124043.897.png",
@@ -533,6 +1550,96 @@
    ],
    "about": "במשך שלושים שנה היו סופי, תרצה וללי, החברות הכי טובות. הבסטיות. בטוב וברע, באש ובמים. עוד מאז התיכון, כשהחלומות היו גדולים והעתיד נראה מבטיח. שנה וקצת אחרי סיומה הפתאומי והכואב של החברות ביניהן, הן נפגשות שוב.",
    "next": "2027-01-28",
+   "dates": [
+    {
+     "d": "2027-01-28",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46045"
+    },
+    {
+     "d": "2027-01-29",
+     "t": "12:00",
+     "buy": "https://tickets.cameri.co.il/order/46046"
+    },
+    {
+     "d": "2027-01-29",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46047"
+    },
+    {
+     "d": "2027-01-30",
+     "t": "17:00",
+     "buy": "https://tickets.cameri.co.il/order/46048"
+    },
+    {
+     "d": "2027-01-30",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46049"
+    },
+    {
+     "d": "2027-01-31",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/46050"
+    },
+    {
+     "d": "2027-02-01",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46146"
+    },
+    {
+     "d": "2027-02-02",
+     "t": "16:30",
+     "buy": "https://tickets.cameri.co.il/order/46147"
+    },
+    {
+     "d": "2027-02-02",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46148"
+    },
+    {
+     "d": "2027-02-03",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/46149"
+    },
+    {
+     "d": "2027-03-17",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46371"
+    },
+    {
+     "d": "2027-03-18",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46372"
+    },
+    {
+     "d": "2027-03-19",
+     "t": "12:00",
+     "buy": "https://tickets.cameri.co.il/order/46292"
+    },
+    {
+     "d": "2027-03-19",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46293"
+    },
+    {
+     "d": "2027-03-20",
+     "t": "17:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46294"
+    },
+    {
+     "d": "2027-03-20",
+     "t": "21:00",
+     "buy": "https://tickets.cameri.co.il/order/46295"
+    },
+    {
+     "d": "2027-03-21",
+     "t": "20:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46373"
+    }
+   ],
    "rec": null,
    "url": "https://www.cameri.co.il/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99/%d7%97%d7%91%d7%a8%d7%95%d7%aa-%d7%94%d7%9b%d7%99-%d7%98%d7%95%d7%91%d7%95%d7%aa/",
    "image": "https://s-cameri-pull-zone.b-cdn.net/wp-content/uploads/2026/10/Untitled-Design-2026-11-05T120602.151.png",
@@ -555,6 +1662,100 @@
    ],
    "about": "בעתיד הלא רחוק, הארץ בוערת במלחמת אחים אכזרית שגובה קורבנות רבים. הנשים מודרות לחלוטין ממוקדי השליטה ותפקידיהן מצטמצמים לייצור סדרתי של דור הלוחמים הבא.",
    "next": "2027-01-14",
+   "dates": [
+    {
+     "d": "2027-01-14",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/45980"
+    },
+    {
+     "d": "2027-01-15",
+     "t": "12:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45981"
+    },
+    {
+     "d": "2027-01-15",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/45982"
+    },
+    {
+     "d": "2027-01-16",
+     "t": "17:30",
+     "buy": "https://tickets.cameri.co.il/order/45983"
+    },
+    {
+     "d": "2027-01-16",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/45984"
+    },
+    {
+     "d": "2027-01-17",
+     "t": "11:00",
+     "buy": "https://tickets.cameri.co.il/order/46052"
+    },
+    {
+     "d": "2027-01-17",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45985"
+    },
+    {
+     "d": "2027-02-18",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46189"
+    },
+    {
+     "d": "2027-02-19",
+     "t": "12:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46190"
+    },
+    {
+     "d": "2027-02-19",
+     "t": "20:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46191"
+    },
+    {
+     "d": "2027-02-20",
+     "t": "17:30",
+     "buy": "https://tickets.cameri.co.il/order/46221"
+    },
+    {
+     "d": "2027-02-20",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46222"
+    },
+    {
+     "d": "2027-03-18",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46319"
+    },
+    {
+     "d": "2027-03-19",
+     "t": "12:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46320"
+    },
+    {
+     "d": "2027-03-19",
+     "t": "20:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46321"
+    },
+    {
+     "d": "2027-03-20",
+     "t": "17:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46322"
+    },
+    {
+     "d": "2027-03-20",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46323"
+    }
+   ],
    "rec": null,
    "url": "https://www.cameri.co.il/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99/%d7%a1%d7%95%d7%92%d7%a8%d7%95%d7%aa-%d7%aa%d7%91%d7%a1%d7%98%d7%94/",
    "image": "https://s-cameri-pull-zone.b-cdn.net/wp-content/uploads/2026/09/Untitled-design-2026-10-13T164757.733.png",
@@ -576,6 +1777,98 @@
    ],
    "about": "ולריה מגיעה לארץ מאוקראינה כדי להינשא לגבר ישראלי ולקבל סיכוי לחיים חדשים. האחראים לשידוך הם אחותה הגדולה, כריסטינה ובעלה הישראלי, מיכאל, שהפכו את ייבוא הכלות מאוקראינה לעסק משגשג. החתן הנרגש ממתין בלבוש חגיגי וזר פרחים ביד.",
    "next": "2027-01-29",
+   "dates": [
+    {
+     "d": "2027-01-29",
+     "t": "12:30",
+     "buy": "https://tickets.cameri.co.il/order/45998"
+    },
+    {
+     "d": "2027-01-29",
+     "t": "20:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45999"
+    },
+    {
+     "d": "2027-01-30",
+     "t": "17:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46000"
+    },
+    {
+     "d": "2027-01-30",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46001"
+    },
+    {
+     "d": "2027-01-31",
+     "t": "18:00",
+     "buy": "https://tickets.cameri.co.il/order/46382"
+    },
+    {
+     "d": "2027-01-31",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46136"
+    },
+    {
+     "d": "2027-02-07",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46176"
+    },
+    {
+     "d": "2027-02-08",
+     "t": "18:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46177"
+    },
+    {
+     "d": "2027-02-08",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46178"
+    },
+    {
+     "d": "2027-02-09",
+     "t": "11:00",
+     "buy": "https://tickets.cameri.co.il/order/46251"
+    },
+    {
+     "d": "2027-02-09",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46179"
+    },
+    {
+     "d": "2027-03-12",
+     "t": "12:30",
+     "buy": "https://tickets.cameri.co.il/order/46311"
+    },
+    {
+     "d": "2027-03-12",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46312"
+    },
+    {
+     "d": "2027-03-13",
+     "t": "17:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46313"
+    },
+    {
+     "d": "2027-03-13",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46314"
+    },
+    {
+     "d": "2027-03-14",
+     "t": "11:00",
+     "buy": "https://tickets.cameri.co.il/order/46375"
+    },
+    {
+     "d": "2027-03-14",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46315"
+    }
+   ],
    "rec": null,
    "url": "https://www.cameri.co.il/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99/%d7%95%d7%9c%d7%a8%d7%99%d7%94-%d7%9e%d7%aa%d7%97%d7%aa%d7%a0%d7%aa/",
    "image": "https://s-cameri-pull-zone.b-cdn.net/wp-content/uploads/2026/09/Untitled-design-2026-10-19T094458.287.png",
@@ -598,6 +1891,104 @@
    ],
    "about": "לביאה, שהתאלמנה רק לפני שנה, חוגגת את יום הולדתה ה-92 בחיק משפחתה – ושכנתה החטטנית. אלא שדווקא אז, בנה היחיד דורון מחליט להפתיע אותה עם מתנה מקורית ושנויה במחלוקת: פנטהאוז מפואר בדיור המוגן הקרוב לביתו.",
    "next": "2027-01-10",
+   "dates": [
+    {
+     "d": "2027-01-10",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/45977"
+    },
+    {
+     "d": "2027-01-11",
+     "t": "17:30",
+     "buy": "https://tickets.cameri.co.il/order/46252"
+    },
+    {
+     "d": "2027-01-11",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46135"
+    },
+    {
+     "d": "2027-01-12",
+     "t": "11:00",
+     "buy": "https://tickets.cameri.co.il/order/46253"
+    },
+    {
+     "d": "2027-01-12",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/45979"
+    },
+    {
+     "d": "2027-01-13",
+     "t": "18:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46027"
+    },
+    {
+     "d": "2027-01-13",
+     "t": "21:00",
+     "buy": "https://tickets.cameri.co.il/order/46028"
+    },
+    {
+     "d": "2027-02-03",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46171"
+    },
+    {
+     "d": "2027-02-04",
+     "t": "14:00",
+     "buy": "https://tickets.cameri.co.il/order/46282"
+    },
+    {
+     "d": "2027-02-04",
+     "t": "20:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46220"
+    },
+    {
+     "d": "2027-02-05",
+     "t": "12:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46172"
+    },
+    {
+     "d": "2027-02-05",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46173"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "17:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46174"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46175"
+    },
+    {
+     "d": "2027-03-09",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/46368"
+    },
+    {
+     "d": "2027-03-10",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46369"
+    },
+    {
+     "d": "2027-03-11",
+     "t": "18:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46310"
+    },
+    {
+     "d": "2027-03-31",
+     "t": "20:30",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46302"
+    }
+   ],
    "rec": null,
    "url": "https://www.cameri.co.il/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99/%d7%a9%d7%9c%d7%95%d7%9d-%d7%91%d7%99%d7%aa/",
    "image": "https://s-cameri-pull-zone.b-cdn.net/wp-content/uploads/2026/08/אתר4.png",
@@ -620,6 +2011,123 @@
    ],
    "about": "8 שחקנים ושחקניות | 4 מחזות קצרים | 25 אנשים בקהל קבוצת הצעירים החדשה של הקאמרי בערב שכולו מחזות קצרים במקומות שונים ומשונים ברחבי התיאטרון. תלכו אחריהם וכבר תבינו הכל. שימו לב: ההצגה כוללת הליכה בין החללים השונים ברחבי התיאטרון.",
    "next": "2027-01-05",
+   "dates": [
+    {
+     "d": "2027-01-05",
+     "t": "19:10",
+     "buy": "https://tickets.cameri.co.il/order/46030"
+    },
+    {
+     "d": "2027-01-05",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46032"
+    },
+    {
+     "d": "2027-01-05",
+     "t": "20:50",
+     "buy": "https://tickets.cameri.co.il/order/46031"
+    },
+    {
+     "d": "2027-01-05",
+     "t": "21:50",
+     "buy": "https://tickets.cameri.co.il/order/46033"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "18:30",
+     "buy": "https://tickets.cameri.co.il/order/46236"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "19:20",
+     "buy": "https://tickets.cameri.co.il/order/46237"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "20:10",
+     "buy": "https://tickets.cameri.co.il/order/46238"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "21:10",
+     "buy": "https://tickets.cameri.co.il/order/46239"
+    },
+    {
+     "d": "2027-02-28",
+     "t": "18:30",
+     "buy": "https://tickets.cameri.co.il/order/46240"
+    },
+    {
+     "d": "2027-02-28",
+     "t": "19:20",
+     "buy": "https://tickets.cameri.co.il/order/46241"
+    },
+    {
+     "d": "2027-02-28",
+     "t": "20:10",
+     "buy": "https://tickets.cameri.co.il/order/46242"
+    },
+    {
+     "d": "2027-02-28",
+     "t": "21:10",
+     "buy": "https://tickets.cameri.co.il/order/46243"
+    },
+    {
+     "d": "2027-03-09",
+     "t": "18:00",
+     "buy": "https://tickets.cameri.co.il/order/46359"
+    },
+    {
+     "d": "2027-03-09",
+     "t": "18:50",
+     "buy": "https://tickets.cameri.co.il/order/46360"
+    },
+    {
+     "d": "2027-03-09",
+     "t": "19:40",
+     "buy": "https://tickets.cameri.co.il/order/46361"
+    },
+    {
+     "d": "2027-03-09",
+     "t": "20:40",
+     "buy": "https://tickets.cameri.co.il/order/46362"
+    },
+    {
+     "d": "2027-03-29",
+     "t": "18:00",
+     "buy": "https://tickets.cameri.co.il/order/46363"
+    },
+    {
+     "d": "2027-03-29",
+     "t": "18:50",
+     "buy": "https://tickets.cameri.co.il/order/46364"
+    },
+    {
+     "d": "2027-03-29",
+     "t": "19:40",
+     "buy": "https://tickets.cameri.co.il/order/46365"
+    },
+    {
+     "d": "2027-03-29",
+     "t": "20:40",
+     "buy": "https://tickets.cameri.co.il/order/46366"
+    },
+    {
+     "d": "2027-03-30",
+     "t": "09:30",
+     "buy": "https://tickets.cameri.co.il/order/46376"
+    },
+    {
+     "d": "2027-03-30",
+     "t": "10:20",
+     "buy": "https://tickets.cameri.co.il/order/46377"
+    },
+    {
+     "d": "2027-03-30",
+     "t": "11:10",
+     "buy": "https://tickets.cameri.co.il/order/46378"
+    }
+   ],
    "rec": null,
    "url": "https://www.cameri.co.il/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99/%d7%a1%d7%98%d7%a0%d7%93-%d7%91%d7%99%d7%99/",
    "image": "https://s-cameri-pull-zone.b-cdn.net/wp-content/uploads/2026/07/Artboard-4.jpg",
@@ -642,6 +2150,85 @@
    ],
    "about": "אגממנון, מנהיג אתונה, ממריא לסיציליה כדי לבנות קואליציה אזורית רחבה נגד טרויה ולהבטיח סיוע צבאי, בתקווה להכריע סוף-סוף את המלחמה הממושכת עם טרויה. באמצע הטיסה המשחק משתנה: מנהיג טרויה מציע לאגממנון עסקה מצמררת.",
    "next": "2027-01-07",
+   "dates": [
+    {
+     "d": "2027-01-07",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/45960"
+    },
+    {
+     "d": "2027-01-08",
+     "t": "11:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45961"
+    },
+    {
+     "d": "2027-01-08",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/45962"
+    },
+    {
+     "d": "2027-01-09",
+     "t": "17:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/45963"
+    },
+    {
+     "d": "2027-02-04",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46150"
+    },
+    {
+     "d": "2027-02-05",
+     "t": "11:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46151"
+    },
+    {
+     "d": "2027-02-05",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46152"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "17:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46153"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46154"
+    },
+    {
+     "d": "2027-02-07",
+     "t": "20:30",
+     "note": "Субтитрына русском",
+     "buy": "https://tickets.cameri.co.il/order/46155"
+    },
+    {
+     "d": "2027-03-11",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46286"
+    },
+    {
+     "d": "2027-03-12",
+     "t": "11:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46287"
+    },
+    {
+     "d": "2027-03-12",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46288"
+    },
+    {
+     "d": "2027-03-13",
+     "t": "17:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46289"
+    }
+   ],
    "rec": {
     "text": "הצגה חזקה, עוצמתית, איכותית. שחקנים מצוינים.",
     "by": "עודד בן עמי, חדשות 12",
@@ -669,6 +2256,47 @@
    ],
    "about": "מה קורה כשהאדם הלא נכון לוחץ על הכפתור הלא נכון? גנרל אמריקאי תמהוני נותן על דעת עצמו פקודה לצאת למתקפה גרעינית על ברית המועצות. נשיא ארה\"ב המבוהל מכנס בדחיפות את ראשי הצבא, כדי לעצור את הטירוף ולמנוע את האסון.",
    "next": "2027-01-24",
+   "dates": [
+    {
+     "d": "2027-01-24",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/45993"
+    },
+    {
+     "d": "2027-01-25",
+     "t": "19:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/45994"
+    },
+    {
+     "d": "2027-01-26",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45995"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "18:00",
+     "buy": "https://tickets.cameri.co.il/order/46187"
+    },
+    {
+     "d": "2027-02-15",
+     "t": "20:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46188"
+    },
+    {
+     "d": "2027-03-24",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46328"
+    },
+    {
+     "d": "2027-03-25",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46329"
+    }
+   ],
    "rec": null,
    "url": "https://www.cameri.co.il/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99/%d7%93%d7%a8-%d7%a1%d7%98%d7%a8%d7%99%d7%99%d7%a0%d7%92%d7%9c%d7%90%d7%91/",
    "image": "https://s-cameri-pull-zone.b-cdn.net/wp-content/uploads/2026/05/Untitled-design-31.png",
@@ -691,6 +2319,13 @@
    ],
    "about": "'רינגו' חוגגים הצגה מיוחדת של 'שיכורינגו'!",
    "next": "2027-01-10",
+   "dates": [
+    {
+     "d": "2027-01-10",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46244"
+    }
+   ],
    "rec": null,
    "url": "https://www.cameri.co.il/%D7%94%D7%A6%D7%92%D7%95%D7%AA_%D7%94%D7%A7%D7%90%D7%9E%D7%A8%D7%99/%d7%a9%d7%99%d7%9b%d7%95%d7%a8%d7%99%d7%a0%d7%92%d7%95/",
    "image": "",
@@ -712,7 +2347,74 @@
     "נדב עדר"
    ],
    "about": "שנה אחרי הפרידה רז עדיין לא מצליח לשחרר מאביגיל. לילה אחד על חוף הים הוא מנסה סוף-סוף לפגוש מישהי חדשה, אבל הלב נשאר שבור.",
-   "next": "2026-12-31",
+   "next": "2027-01-27",
+   "dates": [
+    {
+     "d": "2027-01-27",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46029"
+    },
+    {
+     "d": "2027-01-28",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46023"
+    },
+    {
+     "d": "2027-01-29",
+     "t": "21:00",
+     "buy": "https://tickets.cameri.co.il/order/46024"
+    },
+    {
+     "d": "2027-01-30",
+     "t": "18:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46026"
+    },
+    {
+     "d": "2027-02-23",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46206"
+    },
+    {
+     "d": "2027-02-25",
+     "t": "20:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46207"
+    },
+    {
+     "d": "2027-02-27",
+     "t": "17:00",
+     "buy": "https://tickets.cameri.co.il/order/46208"
+    },
+    {
+     "d": "2027-02-27",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46209"
+    },
+    {
+     "d": "2027-03-10",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46343"
+    },
+    {
+     "d": "2027-03-11",
+     "t": "20:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46344"
+    },
+    {
+     "d": "2027-03-12",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46345"
+    },
+    {
+     "d": "2027-03-13",
+     "t": "17:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46346"
+    }
+   ],
    "rec": {
     "text": "קבוצת הצעירים של הקאמרי סומנה כהבטחה עוד לפני שעלתה לבמה, ו\"האשליה\", ההפקה הראשונה שלה, מוכיחה שהציפיות לא היו לשווא. …",
     "by": "מאיה נחום שחל, כלכליסט",
@@ -736,6 +2438,36 @@
    ],
    "about": "שרון היא פנסיונרית גרושה, בשנות השישים לחייה, שחיה בעיירה קטנה בארה\"ב. היא חובבת בישול, והבילוי האולטימטיבי מבחינתה הוא ערב מועדון הספר. כששרון מחפשת שותפה לדירה, מופיעה רובין, ניו-יורקית פרועה, לסבית, טבעונית, שמסתירה בארון שלד או שניים.",
    "next": "2027-01-08",
+   "dates": [
+    {
+     "d": "2027-01-08",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/45974"
+    },
+    {
+     "d": "2027-01-09",
+     "t": "17:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45975"
+    },
+    {
+     "d": "2027-03-15",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46316"
+    },
+    {
+     "d": "2027-03-16",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46317"
+    },
+    {
+     "d": "2027-03-17",
+     "t": "19:30",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46318"
+    }
+   ],
    "rec": {
     "text": "מפגש בימתי מרהיב בין שתי ענקיות, שיוצקות לדמויותיהן הססגוניות חיים מלאים וצבעוניים.",
     "by": "מאיה כהן, ישראל היום",
@@ -763,6 +2495,30 @@
    ],
    "about": "אחת הקומדיות השנונות והחריפות שכתב חנוך לוין, בלווי שירי אהבה על-זמניים. אמא של לָצֶ'ק מתה. הוא – מתכוון להודיע לבני משפחתו, ולקיים הלוויה ראויה. הם – מתכננים את חתונת בתם הקטנה, וֶלְוֶוצְיָה, שאמורה להתקיים בערב למחרת.",
    "next": "2027-02-21",
+   "dates": [
+    {
+     "d": "2027-02-21",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46161"
+    },
+    {
+     "d": "2027-02-22",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46162"
+    },
+    {
+     "d": "2027-03-09",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46285"
+    },
+    {
+     "d": "2027-03-10",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46284"
+    }
+   ],
    "rec": {
     "text": "חנוך לוין מוכיח שהוא אלמותי וראוי לתואר נביא. וגם יש הוכחה שריצה לא מוסיפה חיים :).",
     "by": "אבי בניהו, מעריב",
@@ -790,6 +2546,142 @@
    ],
    "about": "אצלנו הבנות יפות (וגם הבנים). ואתם יכולים לראות אותם מקרוב. מאוד מקרוב. מוזמנים ומוזמנות לאזור ה-VIP של הקיט קאט קלאב, שימו לב! קוד לבוש שחור אלגנטי. זה לא עוד ערב בתיאטרון.",
    "next": "2027-01-11",
+   "dates": [
+    {
+     "d": "2027-01-11",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46036"
+    },
+    {
+     "d": "2027-01-12",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46037"
+    },
+    {
+     "d": "2027-01-13",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/46038"
+    },
+    {
+     "d": "2027-01-14",
+     "t": "19:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46039"
+    },
+    {
+     "d": "2027-01-15",
+     "t": "11:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46040"
+    },
+    {
+     "d": "2027-01-15",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46041"
+    },
+    {
+     "d": "2027-01-16",
+     "t": "17:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46042"
+    },
+    {
+     "d": "2027-01-17",
+     "t": "19:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46043"
+    },
+    {
+     "d": "2027-01-18",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/46044"
+    },
+    {
+     "d": "2027-02-16",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/46129"
+    },
+    {
+     "d": "2027-02-17",
+     "t": "19:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46130"
+    },
+    {
+     "d": "2027-02-18",
+     "t": "19:00",
+     "note": "Sous-titres français",
+     "buy": "https://tickets.cameri.co.il/order/46131"
+    },
+    {
+     "d": "2027-02-19",
+     "t": "11:30",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46132"
+    },
+    {
+     "d": "2027-02-19",
+     "t": "20:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46133"
+    },
+    {
+     "d": "2027-02-20",
+     "t": "17:00",
+     "buy": "https://tickets.cameri.co.il/order/46134"
+    },
+    {
+     "d": "2027-03-01",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46384"
+    },
+    {
+     "d": "2027-03-02",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46385"
+    },
+    {
+     "d": "2027-03-03",
+     "t": "19:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46386"
+    },
+    {
+     "d": "2027-03-04",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/46387"
+    },
+    {
+     "d": "2027-03-05",
+     "t": "12:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46388"
+    },
+    {
+     "d": "2027-03-05",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46389"
+    },
+    {
+     "d": "2027-03-06",
+     "t": "17:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46390"
+    },
+    {
+     "d": "2027-03-07",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/46391"
+    },
+    {
+     "d": "2027-03-08",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46392"
+    }
+   ],
    "rec": {
     "text": "תאמינו להייפ: קברט הוא חווייה שאסור לפספס.",
     "by": "עמית אטיאס, N12",
@@ -817,6 +2709,58 @@
    ],
    "about": "ביני חיכה חמישים שנה לרגע שבו יוכל להתאחד שוב עם רותה, אהובת נעוריו, ולחזור איתה לשכונה שבה גדלו בדוברובניק שבקרואטיה. כשרותה מתאלמנת, ביני מבין שהגיע הרגע. הוא רוכש כרטיס טיסה זוגי לכיוון אחד, אוזר אומץ ומגיע הביתה במטרה להודיע לנעמי, אשתו, שהוא עומד לעזוב.",
    "next": "2027-01-22",
+   "dates": [
+    {
+     "d": "2027-01-22",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/45990"
+    },
+    {
+     "d": "2027-01-23",
+     "t": "17:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45991"
+    },
+    {
+     "d": "2027-01-23",
+     "t": "19:30",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/45992"
+    },
+    {
+     "d": "2027-02-10",
+     "t": "18:00",
+     "buy": "https://tickets.cameri.co.il/order/46180"
+    },
+    {
+     "d": "2027-02-10",
+     "t": "20:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46181"
+    },
+    {
+     "d": "2027-03-26",
+     "t": "12:00",
+     "buy": "https://tickets.cameri.co.il/order/46330"
+    },
+    {
+     "d": "2027-03-26",
+     "t": "20:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46331"
+    },
+    {
+     "d": "2027-03-27",
+     "t": "17:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46332"
+    },
+    {
+     "d": "2027-03-27",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46333"
+    }
+   ],
    "rec": {
     "text": "'לא הייתם צריכים' היא בדיוק מה שהיינו צריכים. אחת ההצגות המרגשות של השנה.",
     "by": "עדי קורן, מעריב",
@@ -844,6 +2788,36 @@
    ],
    "about": "הבחירות המקומיות באופק וראש העיר הכוחני והוותיק, משה שוורצמן, מודאג מכך שאף מועמד לא מעז להתמודד מולו. בלי יריב – אין קמפיין, ובלי קמפיין – הארנקים של התורמים נשארים סגורים. חוץ מזה, עוד עלולים להגיד עליו שהוא דיקטטור, והוא – הדמוקרטיה היא נר לרגליו.",
    "next": "2027-01-20",
+   "dates": [
+    {
+     "d": "2027-01-20",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/45988"
+    },
+    {
+     "d": "2027-01-21",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45989"
+    },
+    {
+     "d": "2027-02-02",
+     "t": "18:00",
+     "buy": "https://tickets.cameri.co.il/order/46169"
+    },
+    {
+     "d": "2027-02-02",
+     "t": "20:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46170"
+    },
+    {
+     "d": "2027-03-22",
+     "t": "18:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46296"
+    }
+   ],
    "rec": {
     "text": "שעה וחצי של אסקפיזם חכם, עם לב חברתי פועם המזכיר לנו את כוחה של הפשטות והשפיות האנושית.",
     "by": "חנה דרורי קאשי, מה כדאי",
@@ -870,7 +2844,75 @@
     "כינרת לימוני"
    ],
    "about": "יוני ברמן, מיליונר עם עבר מפוקפק, מזמין את חבריו הקרובים לריטריט מדברי בווילה מבודדת, לכבוד יום הולדתו, כחלק מהמהפך הרוחני שהוא עובר. החברים, שמפקפקים ביכולת של יוני להשתנות, מעלים את האירוע על שרטון כבר בדקותיו הראשונות, ומחליטים להתפזר איש-איש לביתו.",
-   "next": "2026-12-31",
+   "next": "2027-01-02",
+   "dates": [
+    {
+     "d": "2027-01-02",
+     "t": "17:30",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/45967"
+    },
+    {
+     "d": "2027-02-11",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46182"
+    },
+    {
+     "d": "2027-02-12",
+     "t": "12:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46183"
+    },
+    {
+     "d": "2027-02-12",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46184"
+    },
+    {
+     "d": "2027-02-13",
+     "t": "17:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46185"
+    },
+    {
+     "d": "2027-02-13",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46186"
+    },
+    {
+     "d": "2027-03-03",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46303"
+    },
+    {
+     "d": "2027-03-04",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46304"
+    },
+    {
+     "d": "2027-03-05",
+     "t": "12:30",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46305"
+    },
+    {
+     "d": "2027-03-05",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46306"
+    },
+    {
+     "d": "2027-03-06",
+     "t": "17:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46307"
+    },
+    {
+     "d": "2027-03-06",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46308"
+    }
+   ],
    "rec": {
     "text": "'הריטריט' מתחיל כקומדיה קלילה על היפים וטבעונים, אבל הופך למותחן אפל ומפתיע.",
     "by": "כליל חיון, מעריב",
@@ -897,7 +2939,49 @@
     "אבי טרמין"
    ],
    "about": "אחרי ששרד את אושוויץ, פיטר זינגר מגיע ללונדון כפליט חסר כל. זינגר מחליט להיאחז בחיים, למחוק את העבר ולהמציא את עצמו מחדש. אט-אט הוא מצליח לבנות אימפריית נדל\"ן משגשגת, נשים נכבשות בקסמיו ודלתות החברה הגבוהה באנגליה נפתחות בפניו.",
-   "next": "2027-01-01",
+   "next": "2027-01-02",
+   "dates": [
+    {
+     "d": "2027-01-02",
+     "t": "17:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45955"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "19:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/45956"
+    },
+    {
+     "d": "2027-02-24",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46164"
+    },
+    {
+     "d": "2027-02-26",
+     "t": "12:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46165"
+    },
+    {
+     "d": "2027-02-26",
+     "t": "20:30",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46166"
+    },
+    {
+     "d": "2027-03-14",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46290"
+    },
+    {
+     "d": "2027-03-15",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46291"
+    }
+   ],
    "rec": {
     "text": "כשהשחקנים עלו לבמה בסוף של \"זינגר\", כל מה שהצלחנו להגיד זה \"וואו",
     "by": "איה חיות, YNET",
@@ -925,6 +3009,41 @@
    ],
    "about": "זוכת פרס הבימוי לשיר גולדברג ופרס המוזיקה לליאור רונן בטקס פרסי התיאטרון של תל אביב-יפו לשנת 2025. לאחר שאיבדה את ביתה ואת מקום עבודתה, נוסעת בלאנש למצוא קצת שלווה אצל אחותה הצעירה סטלה ובעלה סטנלי.",
    "next": "2027-01-27",
+   "dates": [
+    {
+     "d": "2027-01-27",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/45996"
+    },
+    {
+     "d": "2027-01-28",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45997"
+    },
+    {
+     "d": "2027-02-16",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46224"
+    },
+    {
+     "d": "2027-02-17",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46192"
+    },
+    {
+     "d": "2027-03-21",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46324"
+    },
+    {
+     "d": "2027-03-22",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46325"
+    }
+   ],
    "rec": {
     "text": "עיבוד חדש ומצוין למחזה האיקוני. בימוי מבריק של שיר גולדברג, משחק מרהיב של השחקנים כולם, ובראשם קרן מור האדירה כבלאנש כפי שלא ראיתם אף פעם.",
     "by": "מאיה שחל, כלכליסט",
@@ -952,6 +3071,36 @@
    ],
    "about": "אסיפת דיירים בבניין. על הפרק: שיפוץ המקלט, פתרון לבעיית שקיות הזבל בכניסה ושאר נושאים ברומו של בניין. כשהפגישה מתקרבת לסיומה אחד מבעלי הדירות מספר – כבדרך אגב – שהוא מתכוון להשכיר את דירתו לאדם מתמודד נפש. הכוונה למשוגע? שואל אחד הדיירים. לא, מתמודד נפש.",
    "next": "2027-01-03",
+   "dates": [
+    {
+     "d": "2027-01-03",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/45969"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45970"
+    },
+    {
+     "d": "2027-02-23",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46163"
+    },
+    {
+     "d": "2027-03-07",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46309"
+    },
+    {
+     "d": "2027-03-08",
+     "t": "14:00",
+     "buy": "https://tickets.cameri.co.il/order/46367"
+    }
+   ],
    "rec": {
     "text": "זו הצגה שהצפייה בה היא הנאה צרופה ופרצי צחוק מהקהל מלווים אותה, ובו בזמן התוכן מעורר מחשבה ואנחנו נדרשים לחשבון נפש אישי.",
     "by": "רפי קרסו, מעריב",
@@ -979,6 +3128,30 @@
    ],
    "about": "מדיאה ויאסון הם זוג מוצלח, \"פאוור קאפל\" אמיתי. יש להם ילד מושלם, בית מושלם, והסטארט-אפ האקולוגי שלהם הולך לשנות את העולם. אבל יום בהיר אחד, ללא כל אזהרה, יאסון מודיע למדיאה שהוא עוזב את הבית בשביל אשה צעירה, אותה הכניס להריון.",
    "next": "2027-01-05",
+   "dates": [
+    {
+     "d": "2027-01-05",
+     "t": "19:00",
+     "buy": "https://tickets.cameri.co.il/order/45971"
+    },
+    {
+     "d": "2027-01-06",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45972"
+    },
+    {
+     "d": "2027-03-30",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46336"
+    },
+    {
+     "d": "2027-03-31",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46337"
+    }
+   ],
    "rec": {
     "text": "מדובר בחוויה תיאטרונית מטלטלת, שמציבה בפני הצופה מראה בת זמנינו. חוויה רגשית יוצאת דופן.",
     "by": "משה נסטלבאום, מעריב",
@@ -1006,6 +3179,41 @@
    ],
    "about": "השף נועם אמיר, מטאור בשמי הקולינריה המקומית, נקלע לחובות רגע לפני פתיחת הביסטרו החדש שלו בפריז. אביו המנוח של נועם, מושיקו – הבעלים של \"חומוסיית מושיקו הגדול\" האגדית, מופיע בפניו ומציע לו הצעה שלה הוא לא יוכל לסרב.",
    "next": "2027-01-07",
+   "dates": [
+    {
+     "d": "2027-01-07",
+     "t": "17:00",
+     "buy": "https://tickets.cameri.co.il/order/46103"
+    },
+    {
+     "d": "2027-01-07",
+     "t": "20:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45973"
+    },
+    {
+     "d": "2027-02-01",
+     "t": "18:00",
+     "buy": "https://tickets.cameri.co.il/order/46167"
+    },
+    {
+     "d": "2027-02-01",
+     "t": "21:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46168"
+    },
+    {
+     "d": "2027-03-23",
+     "t": "17:30",
+     "buy": "https://tickets.cameri.co.il/order/46326"
+    },
+    {
+     "d": "2027-03-23",
+     "t": "20:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46327"
+    }
+   ],
    "rec": {
     "text": "ביצוע אנרגטי ומלא חן של צוות שחקנים איכותי, בבימויו הקצבי והבוטח של עירד רובינשטיין.",
     "by": "שי בר יעקב, ידיעות אחרונות",
@@ -1033,6 +3241,65 @@
    ],
    "about": "יהודה וחיים צמד אחים תאומים בני 23 מכפר חב\"ד, הראשון – גאון בתורה והשני – לא גאון ובטח שלא בתורה, חייבים למצוא שידוך.",
    "next": "2027-01-05",
+   "dates": [
+    {
+     "d": "2027-01-05",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45958"
+    },
+    {
+     "d": "2027-01-06",
+     "t": "11:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46102"
+    },
+    {
+     "d": "2027-01-06",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45959"
+    },
+    {
+     "d": "2027-02-11",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46257"
+    },
+    {
+     "d": "2027-02-12",
+     "t": "11:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46158"
+    },
+    {
+     "d": "2027-02-12",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46159"
+    },
+    {
+     "d": "2027-02-13",
+     "t": "16:30",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46160"
+    },
+    {
+     "d": "2027-03-26",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46297"
+    },
+    {
+     "d": "2027-03-27",
+     "t": "17:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46298"
+    },
+    {
+     "d": "2027-03-28",
+     "t": "19:00",
+     "note": "English subtitles",
+     "buy": "https://tickets.cameri.co.il/order/46299"
+    }
+   ],
    "rec": {
     "text": "המחזמר החדש של הקאמרי נושא פוטנציאל התמכרותי ויכול לזכות להצלחה כשהוא נוצץ בתפאורה, בתלבושות, בתאורה ובנאמברים המושקעים שלו. …",
     "by": "YNET",
@@ -1060,6 +3327,25 @@
    ],
    "about": "ערב בחירות. מול השחיתות שפותחת כל מהדורת חדשות, המועמד אדיפוס הוא התקווה הגדולה. מחויב ל״פוליטיקה חדשה״ אדיפוס מודיע שיחקור פרשיות עבר אפלות המעיבות על תדמיתה המוסרית של המדינה. על מנת לשמש דוגמה, הוא מצהיר שהתהליך יחל בחקירת עברו שלו. טעות.",
    "next": "2027-01-04",
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45957"
+    },
+    {
+     "d": "2027-02-08",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46156"
+    },
+    {
+     "d": "2027-02-09",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46157"
+    }
+   ],
    "rec": {
     "text": "עמוס תמם הוא אדיפוס מושלם. …",
     "by": "רון שוורץ, MAKO",
@@ -1087,6 +3373,19 @@
    ],
    "about": "אגדה על מוות. אי שם, בירכתי ארץ גדולה, בכפר נידח, חיו שני זקנים, בעל ואישה. הם חלו ומתו, כשהם מצטערים על חייהם. אם צעירה עם בנה התינוק גוסס בזרועותיה, הלכה בשדות וחיפשה לו מרפא. אחר כך התינוק מת.",
    "next": "2027-03-29",
+   "dates": [
+    {
+     "d": "2027-03-29",
+     "t": "18:00",
+     "buy": "https://tickets.cameri.co.il/order/46300"
+    },
+    {
+     "d": "2027-03-29",
+     "t": "21:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46301"
+    }
+   ],
    "rec": {
     "text": "אחת ההצגות היפות שראיתי, וגם אחת הנוראות ביותר. ההצגה היא שירה תיאטרונית מופלאה שצומחת מהבמה, מהתלבושות הנפלאות, מהמוסיקה ומהמשחק היפה עד כאב של צוות השחקנים.",
     "by": "ידיעות אחרונות",
@@ -1114,6 +3413,61 @@
    ],
    "about": "דקות ספורות לאחר שדני דינגוט מציע נישואים למיקה הוא מגלה שאיבר המין שלו נעלם. באותה העת, האיבר שלו – 'רינגו' – כבר חוגג את עצמאותו ברחבי העיר. מיקה נסחפת לרומן עם רינגו, משטרת ישראל פותחת בחקירה, שלמה ארצי נרתם לעזור, והכל הולך ומסתבך כשרינגו מתגייס לצה\"ל.",
    "next": "2027-01-07",
+   "dates": [
+    {
+     "d": "2027-01-07",
+     "t": "21:00",
+     "buy": "https://tickets.cameri.co.il/order/46005"
+    },
+    {
+     "d": "2027-01-08",
+     "t": "21:00",
+     "buy": "https://tickets.cameri.co.il/order/46006"
+    },
+    {
+     "d": "2027-01-09",
+     "t": "18:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46007"
+    },
+    {
+     "d": "2027-02-05",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46196"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "17:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46197"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46198"
+    },
+    {
+     "d": "2027-03-04",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46339"
+    },
+    {
+     "d": "2027-03-05",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46340"
+    },
+    {
+     "d": "2027-03-06",
+     "t": "17:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46341"
+    },
+    {
+     "d": "2027-03-06",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46342"
+    }
+   ],
    "rec": {
     "text": "הצגה משוחררת ועליזה, עם נגיעות קלות בנושאים עכשוויים, מותאמת באופן מושלם לקאסט הצעיר, האנרגטי והמקסים של \"צעירי הקאמרי\". …",
     "by": "הארץ",
@@ -1140,6 +3494,19 @@
    ],
    "about": "הצגות אחרונות! יש להם ילד משותף, יש להם עבר משותף, אבל כל אחד מהם במקום אחר היום. זוג גרוש צולל באומץ אל מעמקי מערכת היחסים המורכבת שלהם, ומגלה שחברות אמיתית בין בני זוג היא ברית שאף גט לא יכול לפרק. זה מרגש, זה מצחיק, זה אמיתי – וזה קורה מטר מהאף שלכם!",
    "next": "2027-01-03",
+   "dates": [
+    {
+     "d": "2027-01-03",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46003"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46004"
+    }
+   ],
    "rec": {
     "text": "נולד ז'אנר חדש.. האפקט של האינטימיות עם הקהל מדהים.",
     "by": "ישראל היום",
@@ -1167,6 +3534,36 @@
    ],
    "about": "מופע הסטנד אפ של דובלה גִ'י במרתף באזור התעשייה בנתניה יוצא משליטה ותופס תפנית מצמררת, מול הקהל, שבו יושבים גם שני חברי ילדות, הוא עורך חשבון נפש נוקב. רכבת השדים נעה במהירות בין הומור שחור לסאטירה ארסית, בין אהבות לבגידות, געגועים וחרטה.",
    "next": "2027-01-15",
+   "dates": [
+    {
+     "d": "2027-01-15",
+     "t": "20:30",
+     "buy": "https://tickets.cameri.co.il/order/46013"
+    },
+    {
+     "d": "2027-01-16",
+     "t": "20:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46014"
+    },
+    {
+     "d": "2027-02-03",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46195"
+    },
+    {
+     "d": "2027-03-15",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/46347"
+    },
+    {
+     "d": "2027-03-16",
+     "t": "19:30",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/46348"
+    }
+   ],
    "rec": {
     "text": "זהו תפקיד חייו של דרור קרן. הוא חי אותו בכל גופו ונשמתו. בראבו! חוויה אנושית חריפה ועמוקה ביותר. כך הופכים ספרות מופת להצגה בלתי נשכחת!",
     "by": "ידיעות אחרונות",
@@ -1194,6 +3591,29 @@
    ],
    "about": "אביו של צ'ארלי מת והדבר היחיד שהוא מוריש לו זה… מכונית משומשת. בחיפושיו אחרי כספי הירושה האבודים, צ'ארלי מגלה להפתעתו שיש לו אח גדול על הספקטרום האוטיסטי בשם ריימונד, ושכל כספו של האב עבר למוסד שבו שוהה האח.",
    "next": "2027-01-18",
+   "dates": [
+    {
+     "d": "2027-01-18",
+     "t": "19:30",
+     "buy": "https://tickets.cameri.co.il/order/45986"
+    },
+    {
+     "d": "2027-01-19",
+     "t": "19:00",
+     "note": "כתוביות בעברית",
+     "buy": "https://tickets.cameri.co.il/order/45987"
+    },
+    {
+     "d": "2027-02-10",
+     "t": "17:30",
+     "buy": "https://tickets.cameri.co.il/order/46218"
+    },
+    {
+     "d": "2027-02-10",
+     "t": "20:00",
+     "buy": "https://tickets.cameri.co.il/order/46219"
+    }
+   ],
    "rec": {
     "text": "הבמה של הקאמרי רעדה.",
     "by": "נטע-לי גרוסמן, מעריב",
@@ -1221,9 +3641,59 @@
    ],
    "about": "במועדון הלילה הצועני \"זינגארה\" נפגשים צוענים, מגדת עתידות, מאהבים, פליטים ורוצחים – ולכולם עבר שהם מנסים להשאיר מאחור. בימי השואה, במחנות, הבטיחו יהודי וצוענייה שאם ישרדו, ואם לאחד ייוולד בן ולשנייה בת – ילדיהם יתחתנו.",
    "next": "2027-02-04",
+   "dates": [
+    {
+     "d": "2027-02-04",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2955&DateID=7452"
+    },
+    {
+     "d": "2027-02-05",
+     "t": "20:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2955&DateID=7453"
+    },
+    {
+     "d": "2027-02-06",
+     "t": "18:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2955&DateID=7454"
+    },
+    {
+     "d": "2027-02-07",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2955&DateID=7455"
+    },
+    {
+     "d": "2027-03-10",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2955&DateID=7480"
+    },
+    {
+     "d": "2027-03-11",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2955&DateID=7481"
+    },
+    {
+     "d": "2027-03-12",
+     "t": "12:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2955&DateID=7482"
+    },
+    {
+     "d": "2027-03-13",
+     "t": "17:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2955&DateID=7483"
+    }
+   ],
    "rec": null,
    "url": "https://www.gesher-theatre.co.il/he/repertoire/a/view/?ContentID=2955",
-   "image": "https://1407132350.rsc.cdn77.org/Warehouse/content/pics/pic_2834_a.webp",
+   "image": "https://1407132350.rsc.cdn77.org/Warehouse/content/pics/pic_2857_a.webp",
    "lang": "he"
   },
   {
@@ -1243,6 +3713,92 @@
    ],
    "about": "פיודור קרמזוב, אב הולל ומושחת, רודה באכזריות בבניו. בכרוניקה של מוות ידוע מראש הוא נרצח, אבל השאלה איננה רק מי הרוצח, אלא מהם המניעים ומי הנושאים באחריות המוסרית.",
    "next": "2027-01-20",
+   "dates": [
+    {
+     "d": "2027-01-20",
+     "t": "19:00",
+     "note": "כתוביות: רוסית עברית ואנגלית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7440"
+    },
+    {
+     "d": "2027-01-21",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7427"
+    },
+    {
+     "d": "2027-01-22",
+     "t": "12:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7428"
+    },
+    {
+     "d": "2027-01-22",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7429"
+    },
+    {
+     "d": "2027-01-23",
+     "t": "18:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7430"
+    },
+    {
+     "d": "2027-02-10",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7436"
+    },
+    {
+     "d": "2027-02-11",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7437"
+    },
+    {
+     "d": "2027-02-12",
+     "t": "12:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7438"
+    },
+    {
+     "d": "2027-02-12",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7439"
+    },
+    {
+     "d": "2027-02-13",
+     "t": "18:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7459"
+    },
+    {
+     "d": "2027-03-02",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7476"
+    },
+    {
+     "d": "2027-03-03",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7477"
+    },
+    {
+     "d": "2027-03-04",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7478"
+    },
+    {
+     "d": "2027-03-06",
+     "t": "16:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2911&DateID=7479"
+    }
+   ],
    "rec": {
     "text": "אחת ההפקות המפעימות של השנה מעוררת המון גירויים איטלקטואליים. לא שמעתי את הקהל נושם. היה שם ריתוק והקשבה שהרבה זמן לא שמעתי בתיאטרון.",
     "by": "גם כן תרבות, כאן ב'",
@@ -1269,7 +3825,87 @@
     "אבי אזולאי"
    ],
    "about": "כשאיום גרעיני ממשי מרחף באוויר ומדינת ישראל מחשבת את קיצה לאחור, הממשלה מכריזה על תוכנית ההצלה הלאומית האחרונה: שמירת שבת המונית וקולקטיבית, שתביא את המשיח, ואיתו את אחרית הימים. מצב החירום, גודל השעה והפאניקה הכללית עושים את שלהם. כולם מתגייסים.",
-   "next": "2027-01-01",
+   "next": "2027-01-03",
+   "dates": [
+    {
+     "d": "2027-01-03",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7416"
+    },
+    {
+     "d": "2027-02-17",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7443"
+    },
+    {
+     "d": "2027-02-18",
+     "t": "19:30",
+     "note": "כתוביות: רוסית עברית ואנגלית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7444"
+    },
+    {
+     "d": "2027-02-19",
+     "t": "12:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7447"
+    },
+    {
+     "d": "2027-02-19",
+     "t": "20:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7448"
+    },
+    {
+     "d": "2027-02-20",
+     "t": "16:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7445"
+    },
+    {
+     "d": "2027-02-20",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7446"
+    },
+    {
+     "d": "2027-03-27",
+     "t": "12:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7487"
+    },
+    {
+     "d": "2027-03-27",
+     "t": "16:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7488"
+    },
+    {
+     "d": "2027-03-28",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7489"
+    },
+    {
+     "d": "2027-03-29",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7490"
+    },
+    {
+     "d": "2027-03-30",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7491"
+    },
+    {
+     "d": "2027-03-31",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2896&DateID=7492"
+    }
+   ],
    "rec": {
     "text": "\"אחרית הימים\" היא הצגה מהנה ומלאת כישרון, שמרעננת את הרפרטואר... הטקסט הסאטירי כתוב באופן אינטליגנטי, מהיר, קשוב לקלישאות השעה והעם.",
     "by": "הארץ",
@@ -1295,6 +3931,26 @@
    ],
    "about": "בתור לקופת חולים נפגשים אנשים מעולמות וזמנים שונים. ביניהם - שתי שחקניות המתכוננות לגלם את \"מריה סטיוארט\".",
    "next": "2027-01-05",
+   "dates": [
+    {
+     "d": "2027-01-05",
+     "t": "19:30",
+     "note": "כתוביות: עברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2890&DateID=7424"
+    },
+    {
+     "d": "2027-01-06",
+     "t": "19:30",
+     "note": "כתוביות: עברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2890&DateID=7425"
+    },
+    {
+     "d": "2027-01-07",
+     "t": "19:30",
+     "note": "כתוביות: עברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2890&DateID=7426"
+    }
+   ],
    "rec": null,
    "url": "https://www.gesher-theatre.co.il/he/repertoire/a/view/?ContentID=2890",
    "image": "https://1407132350.rsc.cdn77.org/Warehouse/content/galleries/3d246bc4-2372-44aa-92ea-89fc8f1d3b66.webp",
@@ -1317,6 +3973,14 @@
    ],
    "about": "אמא קוראז' (אמא אומץ), הוא כינויה של אנה פירלינג, רוכלת קשת יום המנסה לשרוד את ימי המלחמה ולהאכיל את ילדיה. היא שוקעת במעגל תלות אכזרי מאין כמוהו - החיילים תלויים בה, והיא תלויה בהמשך המלחמה.",
    "next": "2027-01-18",
+   "dates": [
+    {
+     "d": "2027-01-18",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2868&DateID=7404"
+    }
+   ],
    "rec": {
     "text": "הצגה מבריקה ורלוונטית באופן מצמרר. אירוע תרבותי חשוב, שהוא הרבה יותר מהפקה נוספת בתיאטרון.",
     "by": "הארץ",
@@ -1344,6 +4008,26 @@
    ],
    "about": "אסף בן ה-16 מתבקש לאתר את הבעלים של כלבה שנמצאה משוטטת ברחובות ירושלים. הכלבה מובילה אותו מתחנה לתחנה בסיפור חייה של תמר, נערה בודדה וסוערת, שיצאה למשימה מסוכנת כדי להציל את אחיה שהסתבך בסיפור אפל.",
    "next": "2027-01-10",
+   "dates": [
+    {
+     "d": "2027-01-10",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2857&DateID=7369"
+    },
+    {
+     "d": "2027-02-21",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2857&DateID=7462"
+    },
+    {
+     "d": "2027-02-22",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2857&DateID=7463"
+    }
+   ],
    "rec": {
     "text": "לא עוד עיבוד נוסטלגי: \"מישהו לרוץ איתו\" קיבל נשמה אחרת. ההצגה תפסה אותי ברגעי ההתאהבות, ברגעי הבדידות והרצון הבלתי נגמר שלנו להרגיש איזושהי שייכות.",
     "by": "מעריב",
@@ -1371,6 +4055,56 @@
    ],
    "about": "סיפורן של שתי נשמות בודדות, שהוא אלגוריה לסיפורו של עם שנע ונד בין חיים למוות, בחיפוש אחר תיקון. בגלגול הזה, גרישה גר עם אמא שלו ביפו, אבל נשמתו משוטטת בעולם כבר ארבע-מאות שנה.",
    "next": "2027-01-13",
+   "dates": [
+    {
+     "d": "2027-01-13",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2839&DateID=7432"
+    },
+    {
+     "d": "2027-01-14",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2839&DateID=7433"
+    },
+    {
+     "d": "2027-01-15",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2839&DateID=7434"
+    },
+    {
+     "d": "2027-01-16",
+     "t": "18:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2839&DateID=7435"
+    },
+    {
+     "d": "2027-02-24",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2839&DateID=7464"
+    },
+    {
+     "d": "2027-02-25",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2839&DateID=7465"
+    },
+    {
+     "d": "2027-02-26",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2839&DateID=7466"
+    },
+    {
+     "d": "2027-02-27",
+     "t": "18:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2839&DateID=7467"
+    }
+   ],
    "rec": {
     "text": "חיבור בין ענקים על סט מהמם! ההצגה הטובה ביותר שתראו השנה. אירוע נפלא! קאסט מדהים של שחקנים",
     "by": "כאן תרבות",
@@ -1398,6 +4132,26 @@
    ],
    "about": "הבמאי אלכסנדר מולוצ'ניקוב שהתפרסם בהצגותיו הנועזות והמקוריות מכניס את הקהל למופע קברט, קרנבל תוסס שבו קולותיהם של הגיבורים הקלאסיים מקבלים נימה מודרנית ומפתיעה. דוסטוייבסקי, גאון המותחן הפסיכולוגי, מזמין אותנו למבוך הסבוך של המודע והתת-מודע האנושי.",
    "next": "2027-01-09",
+   "dates": [
+    {
+     "d": "2027-01-09",
+     "t": "18:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2822&DateID=7418"
+    },
+    {
+     "d": "2027-02-15",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2822&DateID=7460"
+    },
+    {
+     "d": "2027-02-16",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2822&DateID=7461"
+    }
+   ],
    "rec": {
     "text": "חוויה צבעונית וסוחפת עם עושר בימתי שעובדת על כל החושים. הצגה פורצת דרך, שמנערת את העלילה הסבוכה של דוסטויבסקי ומעלה שאלות קיומיות על חוק וצדק, על טבע האדם והרוע האנושי.",
     "by": "ירמי עמיר, כאן ב'",
@@ -1425,6 +4179,14 @@
    ],
    "about": "לאנה קרנינה יש בעל מוערך, ילד מקסים, מעמד חברתי חסר דופי, אבל יום אחד היא פוגשת קצין יפה תואר בשם אלכסיי ורונסקי. ההתאהבות מערערת את חיי המשפחה שלה ואת נשמתה.",
    "next": "2027-03-08",
+   "dates": [
+    {
+     "d": "2027-03-08",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2659&DateID=7449"
+    }
+   ],
    "rec": {
     "text": "אחת ההצגות היותר חכמות ומעודנות שעלו לבמה בשנים האחרונות",
     "by": "מאקו",
@@ -1452,6 +4214,20 @@
    ],
    "about": "רוזנקרנץ וגילדנשטרן הם שתי דמויות משנה ב-\"המלט\" של שייקספיר. שני חבריו הטובים של הנסיך הדני מימי הלימודים שמגיעים לארמון כדי לרגל אחריו למען המלך - ומשלמים על כך מחיר כבד. המחזאי המודרני טום סטופארד הפך את הזוג השולי לגיבורים הראשיים.",
    "next": "2027-03-18",
+   "dates": [
+    {
+     "d": "2027-03-18",
+     "t": "19:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2622&DateID=7484"
+    },
+    {
+     "d": "2027-03-19",
+     "t": "12:00",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=2622&DateID=7485"
+    }
+   ],
    "rec": {
     "text": "אמנות מזוקקת, מדויקת, שפולחת את הקרביים בעוצמתה.",
     "by": "סופרת ספרים",
@@ -1479,6 +4255,41 @@
    ],
    "about": "במרכז לרפואת הנפש \"אורות\" מאושפזים חמישה בני נוער. הם ישנים יחד, אוכלים יחד ויוצרים יחד הצגה.על הנפש, כמובן.",
    "next": "2027-02-10",
+   "dates": [
+    {
+     "d": "2027-02-10",
+     "t": "19:30",
+     "note": "כתוביות: ללא כתוביות"
+    },
+    {
+     "d": "2027-02-11",
+     "t": "19:30",
+     "note": "כתוביות: ללא כתוביות"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "19:30",
+     "note": "כתוביות: ללא כתוביות"
+    },
+    {
+     "d": "2027-03-10",
+     "t": "19:30",
+     "note": "כתוביות: ללא כתוביות",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=306&DateID=7473"
+    },
+    {
+     "d": "2027-03-13",
+     "t": "18:00",
+     "note": "כתוביות: ללא כתוביות",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=306&DateID=7474"
+    },
+    {
+     "d": "2027-03-14",
+     "t": "19:30",
+     "note": "כתוביות: ללא כתוביות",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=306&DateID=7475"
+    }
+   ],
    "rec": {
     "text": "הצגה מפעימה, מרתקת ומרגשת. חמשת השחקנים הצעירים מגישים ביצועים חשופים ומדוייקים להפליא. 5 כוכבים",
     "by": "ידיעות אחרונות",
@@ -1506,6 +4317,14 @@
    ],
    "about": "סיפור אהבתם של חנן ולאה - חנן, בחור ישיבה עני, שומע שאהובת לבו, לאה בת הגביר, עומדת להתחתן עם אחר ומת. נשמתו, במקום לעבור לעולם הבא, ממשיכה לשהות בין שני העולמות, עד ליום החתונה - בו שב חנן אל לאה, כדיבוק המשתלט על נפש אהובתו. סיפור על אהבה גדולה מהחיים.",
    "next": "2027-01-04",
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "t": "19:30",
+     "note": "כתוביות: רוסית ועברית",
+     "buy": "https://www.gesher-theatre.co.il/he/checkout/a/payment/?ContentID=196&DateID=7293"
+    }
+   ],
    "rec": {
     "text": "תיאטרון גדול מהחיים... הדיבוק היא לא עוד הצגה, כך נראה תיאטרון ענק",
     "by": "גלובס",

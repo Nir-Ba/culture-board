@@ -58,6 +58,19 @@ input[type=text],input[type=password],select{font:inherit;font-size:16px;padding
 .prog{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:10px}
 .prog i{display:block;height:100%;width:0;background:var(--acc);border-radius:99px;transition:width .6s ease}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
+.card[data-show]{cursor:pointer}
+.sched{border:0;border-radius:18px;padding:0;width:min(560px,94vw);max-height:86vh;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.sched::backdrop{background:rgba(10,10,30,.55)}
+.sched .sh{display:flex;align-items:flex-start;gap:12px;padding:18px 18px 10px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg)}
+.sched .sh h2{margin:0;font-size:22px;flex:1}.sched .sh .sub{color:var(--mute);font-size:14px;margin-top:4px}
+.sched .x{border:0;background:var(--card);color:var(--ink);border-radius:99px;width:40px;height:40px;font-size:20px;flex:none}
+.sched ol{list-style:none;margin:0;padding:6px 18px 18px}
+.sched li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.sched .mo{font-weight:700;color:var(--band);padding:14px 0 4px;border:0}
+.sched .dd{min-width:118px;font-variant-numeric:tabular-nums}.sched .tt{font-weight:700;min-width:48px}
+.sched .nt{color:var(--mute);font-size:13px;flex:1}
+.sched li a{margin-inline-start:auto;font-size:14px;padding:6px 12px;border-radius:9px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;white-space:nowrap}
+.sched .none{color:var(--mute);padding:18px}
 .card{background:var(--card);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
 .head{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start}
 .cov{width:96px;aspect-ratio:2/3;border-radius:6px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;align-items:flex-end;padding:8px;color:#fff;font-family:"Instrument Serif",Georgia,serif;font-size:15px;line-height:1.05}
@@ -142,6 +155,7 @@ body.alt #prefs,body.alt .since,body.alt #msg,body.alt .note{display:none}
   <div class="grid" id="grid"></div>
   <p class="note">Books and reviews are gathered weekly by Claude searching the web; covers and publishers come from Open Library. Quotes link to their source.</p>
 </main>
-<script type="module" src="app.js?v=13"></script>
+<dialog class="sched" id="sched" dir="rtl" lang="he" aria-labelledby="schedTitle"></dialog>
+<script type="module" src="app.js?v=14"></script>
 </body>
 </html>

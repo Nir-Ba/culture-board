@@ -1,5 +1,5 @@
 // Refreshes shows.json from the Habima, Cameri and Gesher websites. No API keys.
-// Run by .github/workflows/update-shows.yml (the "Update shows" button in the app), or locally:
+// Run weekly by .github/workflows/update-shows.yml, or locally:
 //   npm i --no-save linkedom && node tools/update-shows.js
 const fs = require("fs");
 const path = require("path");
