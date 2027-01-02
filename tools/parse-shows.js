@@ -9,6 +9,18 @@ function nextISO(dates,today){
   for(const d of dates)if(d>=from&&d<=lim&&(!best||d<best))best=d;
   return best;
 }
+// every upcoming performance: [{d:"YYYY-MM-DD",t:"HH:MM",note,buy}], sorted, no duplicates, at most a year ahead
+function schedule(perfs,today){
+  const from=today.toISOString().slice(0,10),lim=new Date(today.getTime()+365*DAY).toISOString().slice(0,10),seen=new Set(),out=[];
+  for(const p of perfs){
+    if(!p||!p.d||p.d<from||p.d>lim)continue;
+    const k=p.d+" "+(p.t||"");if(seen.has(k))continue;seen.add(k);
+    const o={d:p.d,t:/^\d\d:\d\d$/.test(p.t||"")?p.t:""};const n=clean(p.note);if(n)o.note=n;
+    if(/^https:\/\//.test(p.buy||""))o.buy=p.buy;out.push(o);
+  }
+  return out.sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t));
+}
+const abs=(h,base)=>{try{return h?new URL(h.trim(),base).href:""}catch(e){return ""}};
 // two sentences, at most ~260 characters
 function short(t,n=260){
   t=clean(t).split(/\s(?:משך ההצגה|\*בהצגה|\*פוסטר|ההצגה מומלצת|ההצגה מכילה|מומלץ מגיל|קיימת תוספת)/)[0];
@@ -26,7 +38,8 @@ function habima(doc,url,today){
   const title=clean(doc.title.split(" - ")[0]);
   const sub=clean(doc.querySelector(".show-desc h2.content-title")?.textContent);
   const about=[...doc.querySelectorAll(".show-desc p.content-subtitle")].map(p=>p.textContent).join(" ");
-  const dates=[...doc.querySelectorAll("time[datetime]")].map(t=>t.getAttribute("datetime").slice(0,10));
+  const perfs=[...doc.querySelectorAll("time[datetime]")].map(t=>{const v=t.getAttribute("datetime");const li=t.closest("li");return {d:v.slice(0,10),t:v.slice(11,16),buy:abs(li&&li.querySelector("a[href]")?.getAttribute("href"),url)}});
+  const dates=perfs.map(p=>p.d);
   const credits=[...doc.querySelectorAll("ul.actors-names li")].map(li=>clean(li.textContent)).map(x=>{const i=x.indexOf(":");return i>0?[x.slice(0,i).trim(),x.slice(i+1).trim()]:["",x]});
   const by=(credits.find(([l])=>/מאת|מחזה|על פי|ע״פ/.test(l))||[])[1]||"";
   const director=(credits.find(([l])=>/בימוי/.test(l))||[])[1]||"";
@@ -34,7 +47,7 @@ function habima(doc,url,today){
   if(!cast.length)cast=credits.filter(([l])=>l&&!CREW.test(l)).map(([,n])=>n);
   const img=doc.querySelector("img.thumb-img");
   return {kind:"show",theatre:"habima",title,genre:sub.length<=90&&sub!==title?sub:"",by:clean(by),director:clean(director),cast:cast.filter(Boolean).slice(0,6),
-    about:short((sub.length>90?sub+" ":"")+about),next:nextISO(dates,today),hasDates:dates.length>0,rec:null,url,image:img?(img.getAttribute("src")||img.getAttribute("data-src")||""):"",lang:"he"};
+    about:short((sub.length>90?sub+" ":"")+about),next:nextISO(dates,today),hasDates:dates.length>0,dates:schedule(perfs,today),rec:null,url,image:img?(img.getAttribute("src")||img.getAttribute("data-src")||""):"",lang:"he"};
 }
 function cameri(doc,url,today){
   const title=clean((doc.title||"").split(/ [–-] /)[0]);
@@ -44,17 +57,24 @@ function cameri(doc,url,today){
   const about=[...doc.querySelectorAll("#about .show-content p")].map(p=>p.textContent).join(" ");
   const cast=[...doc.querySelectorAll(".actors-list p.actor-name")].map(p=>clean(p.textContent));
   const y=today.getFullYear(),m0=today.getMonth()+1;
-  const dates=[...doc.querySelectorAll("ul.events-of-this-show a span:first-child")].map(s=>{const m=clean(s.textContent).match(/^(\d\d)\.(\d\d)$/);if(!m)return null;const yy=+m[2]<m0-1?y+1:y;return `${yy}-${m[2]}-${m[1]}`}).filter(Boolean);
+  const perfs=[...doc.querySelectorAll("ul.events-of-this-show li")].map(li=>{
+    const sp=[...li.querySelectorAll("p span")].map(x=>clean(x.textContent));
+    const m=(sp[0]||"").match(/^(\d\d)\.(\d\d)$/);if(!m)return null;const yy=+m[2]<m0-1?y+1:y;
+    return {d:`${yy}-${m[2]}-${m[1]}`,t:sp.find(x=>/^\d\d:\d\d$/.test(x))||"",note:li.querySelector(".sbttls")?.textContent,buy:abs(li.querySelector("a[href]")?.getAttribute("href"),url)};
+  }).filter(Boolean);
+  const dates=perfs.map(p=>p.d);
   let rec=null;
   for(const li of doc.querySelectorAll(".reviews-list .review-inner")){const r=splitReview(li.querySelector(".review-quote")?.textContent,li.querySelector(".review-source")?.textContent);if(r){rec={...r,url,via:"cameri.co.il"};break}}
   const tidy=x=>clean(x).replace(/[\s,|]+$/,"");
-  return {kind:"show",theatre:"cameri",title,genre:"",by:tidy(by),director:/^ו/.test(director)?"":tidy(director),cast:[...new Set(cast)].slice(0,6),about:short(about),next:nextISO(dates,today),hasDates:dates.length>0,
+  return {kind:"show",theatre:"cameri",title,genre:"",by:tidy(by),director:/^ו/.test(director)?"":tidy(director),cast:[...new Set(cast)].slice(0,6),about:short(about),next:nextISO(dates,today),hasDates:dates.length>0,dates:schedule(perfs,today),
     rec,url,image:doc.querySelector('meta[property="og:image"]')?.getAttribute("content")||"",lang:"he"};
 }
 function gesher(doc,url,today){
   const title=clean(doc.querySelector("#headline h1")?.textContent);
   const sub=clean(doc.querySelector("#subheadline h2")?.textContent);
-  const dates=[...doc.querySelectorAll("span.fullDate")].map(s=>{const m=clean(s.textContent).match(/(\d\d)\/(\d\d)\/(\d{4})/);return m?`${m[3]}-${m[2]}-${m[1]}`:null}).filter(Boolean);
+  const perfs=[...doc.querySelectorAll("span.fullDate")].map(s=>{const m=clean(s.textContent).match(/(\d\d)\/(\d\d)\/(\d{4})/);if(!m)return null;const li=s.closest("li");
+    return {d:`${m[3]}-${m[2]}-${m[1]}`,t:clean(li&&li.querySelector(".DateTime")?.textContent),note:li&&li.querySelector(".subtitleShow")?.textContent,buy:abs(li&&li.querySelector(".purchaseLink a[href]")?.getAttribute("href"),url)}}).filter(Boolean);
+  const dates=perfs.map(p=>p.d);
   const body=doc.querySelector("#body");
   const paras=body?[...body.querySelectorAll("p")].map(p=>clean(p.textContent)).filter(t=>t.length>60&&!/^["״“]/.test(t)):[];
   const listAfter=word=>{const h=[...doc.querySelectorAll("h3")].find(h=>clean(h.textContent)===word);let e=h&&h.nextElementSibling;while(e&&e.tagName!=="UL")e=e.nextElementSibling;return e?[...e.querySelectorAll("li")]:[]};
@@ -65,7 +85,7 @@ function gesher(doc,url,today){
   for(const q of doc.querySelectorAll(".repertoire-quotes__item")){const r=splitReview(q.querySelector(".quotes-text")?.textContent,q.querySelector(".quotes-author")?.textContent);if(r){rec={...r,url,via:"gesher-theatre.co.il"};break}}
   const img=[...doc.querySelectorAll('a[href*="cdn77"],img[src*="cdn77"]')].map(e=>e.getAttribute("href")||e.getAttribute("src")).find(u=>/\.(webp|jpe?g|png)$/i.test(u))||"";
   return {kind:"show",theatre:"gesher",title,genre:sub!==title&&!/^(מאת|בימוי)/.test(sub)?sub:"",by:pick(/מאת|על פי|מחזה/),director:pick(/^בימוי/)||pick(/בימוי/),cast:[...new Set(cast)].slice(0,6),about:short(paras.slice(0,2).join(" ")),
-    next:nextISO(dates,today),hasDates:dates.length>0,rec,url,image:img,lang:"he"};
+    next:nextISO(dates,today),hasDates:dates.length>0,dates:schedule(perfs,today),rec,url,image:img,lang:"he"};
 }
 // links to show pages on each theatre's listing page; children's and guest shows left out
 function habimaLinks(doc,base){return [...new Set([...doc.querySelectorAll('a[href*="/shows/"]')].map(a=>new URL(a.getAttribute("href"),base).href.split("#")[0]).filter(u=>/\/shows\/[^/]+\/?$/.test(u)&&!/\/en\//.test(u)))]}
